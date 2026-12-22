@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "22.12.2026",
  "updateUrl": "https://raw.githubusercontent.com/Coolsurfin/leonida-guide/main/guide-data.json",
  "categories": [
@@ -70,6 +70,28 @@
    "icon": "📍"
   }
  ],
+ "chapters": {
+  "1": {
+   "name": "Kapitel 1",
+   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung."
+  },
+  "2": {
+   "name": "Kapitel 2",
+   "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr."
+  },
+  "3": {
+   "name": "Kapitel 3",
+   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup."
+  },
+  "4": {
+   "name": "Kapitel 4",
+   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende."
+  },
+  "5": {
+   "name": "Kapitel 5",
+   "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs."
+  }
+ },
  "synonyms": {
   "fahrzeug": [
    "auto",
@@ -546,7 +568,7 @@
    "chapter": 1,
    "title": "Prolog",
    "sub": "Kapitel 1 · Mission 1/22",
-   "text": "Lucias Vorgeschichte im Gefängnis, mit einer Rückblende auf den Überfall, der sie hinter Gitter gebracht hat.",
+   "text": "Lucia sitzt im Gefängnis. In einer Rückblende erlebst du den Überfall auf einen Payday-Loan-Laden, der sie hinter Gitter gebracht hat. Lucias Vorgeschichte im Gefängnis, mit einer Rückblende auf den Überfall, der sie hinter Gitter gebracht hat.",
    "tips": [
     "Den Laden aus dem Prolog kannst du später als Lucia erneut ausrauben und zu Fuß fliehen. Das gibt die Trophäe „Weil’s dumm gelaufen ist“."
    ],
@@ -606,7 +628,8 @@
    "pos": {
     "x": 72,
     "y": 92
-   }
+   },
+   "short": "Lucia sitzt im Gefängnis. In einer Rückblende erlebst du den Überfall auf einen Payday-Loan-Laden, der sie hinter Gitter gebracht hat."
   },
   {
    "id": "m2",
@@ -616,7 +639,7 @@
    "chapter": 1,
    "title": "Angeltour",
    "sub": "Kapitel 1 · Mission 2/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason sammelt mit Cal Drogenpakete aus Donnies Flugzeug ein und befreit Donnie aus dem Camp der Kingfishers.",
    "tips": [
     "Mit dem Fernglas kannst du hier schon Tiere studieren. 100 von 255 zählen für 100 %.",
     "Belohnung: Fernglas und Taschenlampe (Ausrüstung).",
@@ -680,7 +703,8 @@
    "pos": {
     "x": 56,
     "y": 106
-   }
+   },
+   "short": "Jason sammelt mit Cal Drogenpakete aus Donnies Flugzeug ein und befreit Donnie aus dem Camp der Kingfishers."
   },
   {
    "id": "m3",
@@ -690,7 +714,7 @@
    "chapter": 1,
    "title": "Zu den Waffen",
    "sub": "Kapitel 1 · Mission 3/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason kauft bei Ammu-Nation seine erste richtige Waffe und wehrt direkt danach einen Angriff der Kingfishers ab.",
    "tips": [
     "Hier gibt es keine Gold-Medaillen oder Bonusziele.",
     "Ammu-Nation-Rabatt in Kapitel 1: Moreland 850 (Schrotflinte) und Mediator günstiger."
@@ -750,7 +774,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jason kauft bei Ammu-Nation seine erste richtige Waffe und wehrt direkt danach einen Angriff der Kingfishers ab."
   },
   {
    "id": "m4",
@@ -760,7 +785,7 @@
    "chapter": 1,
    "title": "Nur ein Kratzer",
    "sub": "Kapitel 1 · Mission 4/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason lässt seinen ’70 Ganado bei Coastal Auto Care reparieren und neu lackieren.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -816,7 +841,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jason lässt seinen ’70 Ganado bei Coastal Auto Care reparieren und neu lackieren."
   },
   {
    "id": "m5",
@@ -826,7 +852,7 @@
    "chapter": 1,
    "title": "Laborgebühren",
    "sub": "Kapitel 1 · Mission 5/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason besorgt für Brian Säure aus einem Labor und bringt sie in Brians Lager.",
    "tips": [
     "Belohnung: Seesack (Duffel Bag) für Beute."
    ],
@@ -888,7 +914,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jason besorgt für Brian Säure aus einem Labor und bringt sie in Brians Lager."
   },
   {
    "id": "m6",
@@ -898,7 +925,7 @@
    "chapter": 1,
    "title": "Unerwünschte Aufmerksamkeit",
    "sub": "Kapitel 1 · Mission 6/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason stiehlt mit Cal einen Sportwagen vom Abschlepphof in Hamlet, schüttelt die Polizei ab und liefert ihn bei Brian ab.",
    "tips": [
     "Leise vorgehen. Schüsse auf die Wachen alarmieren die Streife.",
     "Danach ist die Garage „Mcclane“ in der offenen Welt verfügbar."
@@ -962,7 +989,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jason stiehlt mit Cal einen Sportwagen vom Abschlepphof in Hamlet, schüttelt die Polizei ab und liefert ihn bei Brian ab."
   },
   {
    "id": "m7",
@@ -972,7 +1000,7 @@
    "chapter": 1,
    "title": "Rohre verlegen",
    "sub": "Kapitel 1 · Mission 7/22",
-   "text": "Voraussetzung: „Zu den Waffen“, „Laborgebühren“, „Nur ein Kratzer“ und „Unerwünschte Aufmerksamkeit“ sind erledigt.",
+   "text": "Ein kleiner Gefallen für Mandy: Jason repariert ihr verstopftes Waschbecken. Voraussetzung: „Zu den Waffen“, „Laborgebühren“, „Nur ein Kratzer“ und „Unerwünschte Aufmerksamkeit“ sind erledigt.",
    "tips": [
     "Die flirtende Dialogoption hat keine Folgen."
    ],
@@ -1031,7 +1059,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Ein kleiner Gefallen für Mandy: Jason repariert ihr verstopftes Waschbecken."
   },
   {
    "id": "m8",
@@ -1041,7 +1070,7 @@
    "chapter": 1,
    "title": "Hey, Arnold!",
    "sub": "Kapitel 1 · Mission 8/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason und Cal jagen den Schuldner Arnold und seine Motorrad-Handlanger, bis er sich an den Docks ergibt.",
    "tips": [
     "Arnold töten oder verschonen: Das Ergebnis ist gleich, er verschwindet dauerhaft.",
     "Tipp (GIGA): Du kannst Arnold vor den Docks aus dem Auto ziehen und töten, dann endet die Mission früher. Verschonen gibt Punkte für „Beherrscht“ im Verbrecherprofil, Töten für „Gewalttätig“. Sonst ändert sich nichts."
@@ -1106,7 +1135,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jason und Cal jagen den Schuldner Arnold und seine Motorrad-Handlanger, bis er sich an den Docks ergibt."
   },
   {
    "id": "m9",
@@ -1116,7 +1146,7 @@
    "chapter": 1,
    "title": "Island Dreams",
    "sub": "Kapitel 1 · Mission 9/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Tauchausflug mit drei Junggesellen: Jason sucht mit dem Metalldetektor Schätze am Wrack und rettet Dobbs vor einem Hai.",
    "tips": [
     "Die Entscheidungen hier haben keine dauerhaften Folgen.",
     "Belohnung: Metalldetektor von Kenton. Er funktioniert auch unter Wasser, z. B. für Wrack-Schätze."
@@ -1177,7 +1207,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Tauchausflug mit drei Junggesellen: Jason sucht mit dem Metalldetektor Schätze am Wrack und rettet Dobbs vor einem Hai."
   },
   {
    "id": "m10",
@@ -1187,7 +1218,7 @@
    "chapter": 1,
    "title": "Feng Shui",
    "sub": "Kapitel 1 · Mission 10/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason richtet sein Haus ein und probiert Videospiele aus. Am Ende kommt die Nachricht, dass Lucia entlassen wird.",
    "tips": [
     "Die Videospiele zählen später für 100 % („Videospiele 4/4“)."
    ],
@@ -1245,7 +1276,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jason richtet sein Haus ein und probiert Videospiele aus. Am Ende kommt die Nachricht, dass Lucia entlassen wird."
   },
   {
    "id": "m11",
@@ -1255,7 +1287,7 @@
    "chapter": 1,
    "title": "Heimkehr",
    "sub": "Kapitel 1 · Mission 11/22",
-   "text": "Lucia kommt aus dem Gefängnis. Vorher kannst du optional das Haus vorbereiten. Alles zusammen ergibt die Beziehungswertung 3/4.",
+   "text": "Jason holt Lucia aus dem Gefängnis ab. Danach geht es in die Bar Rusty Anchor, wo es zur Schlägerei mit den Aviators kommt. Lucia kommt aus dem Gefängnis. Vorher kannst du optional das Haus vorbereiten. Alles zusammen ergibt die Beziehungswertung 3/4.",
    "tips": [
     "Am nächsten Morgen ruft Donnie an. Damit geht es weiter mit „Verwische Donnies Spuren“."
    ],
@@ -1318,7 +1350,8 @@
    "pos": {
     "x": 72,
     "y": 92
-   }
+   },
+   "short": "Jason holt Lucia aus dem Gefängnis ab. Danach geht es in die Bar Rusty Anchor, wo es zur Schlägerei mit den Aviators kommt."
   },
   {
    "id": "m13",
@@ -1328,7 +1361,7 @@
    "chapter": 1,
    "title": "Verwische Donnies Spuren",
    "sub": "Kapitel 1 · Mission 12/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason holt verlorenes Kokain aus einer Hütte am Fluss und bringt es zu Donnies Hehler.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -1386,7 +1419,8 @@
    "pos": {
     "x": 58,
     "y": 84
-   }
+   },
+   "short": "Jason holt verlorenes Kokain aus einer Hütte am Fluss und bringt es zu Donnies Hehler."
   },
   {
    "id": "m12",
@@ -1396,7 +1430,7 @@
    "chapter": 1,
    "title": "Buck mich",
    "sub": "Kapitel 1 · Mission 13/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason eröffnet bei der Fleeca-Bank ein BuckMe-Konto und legt Geld aufs Familiensparkonto.",
    "tips": [
     "Sparziele schalten Vorteile frei. Käufe über 1.000 $ laufen über BuckMe.",
     "WICHTIG für später: Vor „Neujustierung“ mindestens 5.000 $ aufs Familiensparkonto legen. Bargeld geht beim Kapitelwechsel verloren.",
@@ -1457,7 +1491,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jason eröffnet bei der Fleeca-Bank ein BuckMe-Konto und legt Geld aufs Familiensparkonto."
   },
   {
    "id": "m14",
@@ -1467,7 +1502,7 @@
    "chapter": 1,
    "title": "Boden der Tatsachen",
    "sub": "Kapitel 1 · Mission 14/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason und Lucia holen per Wasserflugzeug eine Drogenlieferung und erledigen Auslieferungen. Dann taucht Lucias Bewährungshelfer auf.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -1526,7 +1561,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jason und Lucia holen per Wasserflugzeug eine Drogenlieferung und erledigen Auslieferungen. Dann taucht Lucias Bewährungshelfer auf."
   },
   {
    "id": "m16",
@@ -1536,7 +1572,7 @@
    "chapter": 1,
    "title": "Freigang",
    "sub": "Kapitel 1 · Mission 15/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Lucias erster Ausflug auf Mattias Jacht mit Jetski-Rennen. Danach folgt ihr Mattia in den Club Nine1Nine.",
    "tips": [
     "Lucia kann mit Jason auf die Jacht (Beziehungsbonus) oder allein gehen.",
     "Händchenhalten kann die Beziehung verbessern. Handschlag und Kleiderwahl sind optional."
@@ -1601,7 +1637,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Lucias erster Ausflug auf Mattias Jacht mit Jetski-Rennen. Danach folgt ihr Mattia in den Club Nine1Nine."
   },
   {
    "id": "m15",
@@ -1611,7 +1648,7 @@
    "chapter": 1,
    "title": "Klarer Himmel",
    "sub": "Kapitel 1 · Mission 16/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jason eskortiert Pilot Petes Flugzeug zu einer Sumpf-Landebahn und rettet Donnie vor zwei Biker-Gangs.",
    "tips": [
     "Danach folgt die Mission „Ein Leben aufbauen“. Sie steht nicht in jeder Missionsliste."
    ],
@@ -1674,7 +1711,8 @@
    "pos": {
     "x": 56,
     "y": 106
-   }
+   },
+   "short": "Jason eskortiert Pilot Petes Flugzeug zu einer Sumpf-Landebahn und rettet Donnie vor zwei Biker-Gangs."
   },
   {
    "id": "m17",
@@ -1684,7 +1722,7 @@
    "chapter": 1,
    "title": "Unter aller Sau",
    "sub": "Kapitel 1 · Mission 17/22",
-   "text": "Voraussetzung: „Freigang“, „Klarer Himmel“ und „Ein Leben aufbauen“ sind erledigt.",
+   "text": "Großer Showdown mit den Kingfishers: Jason verfolgt Lori per Hubschrauber und Boot durch die Sümpfe. Voraussetzung: „Freigang“, „Klarer Himmel“ und „Ein Leben aufbauen“ sind erledigt.",
    "tips": [
     "Zuhause Lucia von Brians Ruhestand erzählen: empfohlen, das stärkt die Beziehung."
    ],
@@ -1746,7 +1784,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Großer Showdown mit den Kingfishers: Jason verfolgt Lori per Hubschrauber und Boot durch die Sümpfe."
   },
   {
    "id": "m18",
@@ -1756,7 +1795,7 @@
    "chapter": 1,
    "title": "Don ist weg",
    "sub": "Kapitel 1 · Mission 18/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Donnie ist verschwunden. Jason packt seine Sachen, wird von Aviators angegriffen und lässt Donnies Auto verschwinden.",
    "tips": [
     "Das optionale „Do one for Donnie“ ist eine Droge. Sie senkt die Gesundheit und erhöht kurz die Ausdauer.",
     "Danach folgt „Donnies verlorene Drogen“. Diese Mission steht nicht in jeder Missionsliste.",
@@ -1822,7 +1861,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Donnie ist verschwunden. Jason packt seine Sachen, wird von Aviators angegriffen und lässt Donnies Auto verschwinden."
   },
   {
    "id": "m19",
@@ -1832,7 +1872,7 @@
    "chapter": 1,
    "title": "Neujustierung",
    "sub": "Kapitel 1 · Mission 19/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Ein ruhiger Tag: Jason angelt mit Cal und grillt. Lucia will danach nach Hause.",
    "tips": [
     "⚠️ POINT OF NO RETURN: Das ist die letzte freie Spielphase in Kapitel 1. Danach verlierst du alles Bargeld und dauerhaft das Haus in Key Lento.",
     "Vorher einen manuellen Spielstand in einem eigenen Slot anlegen und mindestens 5.000 $ aufs Familiensparkonto (BuckMe) legen.",
@@ -1896,7 +1936,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Ein ruhiger Tag: Jason angelt mit Cal und grillt. Lucia will danach nach Hause."
   },
   {
    "id": "m20",
@@ -1906,7 +1947,7 @@
    "chapter": 1,
    "title": "Touristenfalle",
    "sub": "Kapitel 1 · Mission 20/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Eine Übergabe im Visitor Center geht schief: Der korrupte Captain Méndez taucht auf, Jason wird verletzt und Lucia flieht mit ihm übers Meer.",
    "tips": [
     "Polizisten zu töten schadet hier nicht deinem kriminellen Profil, das ist Teil der Story.",
     "Kentons Tauch-Quests verschwinden vorübergehend. Cals Angeln und die Kingfisher-Verstecke kommen später zurück.",
@@ -1971,7 +2012,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Eine Übergabe im Visitor Center geht schief: Der korrupte Captain Méndez taucht auf, Jason wird verletzt und Lucia flieht mit ihm übers Meer."
   },
   {
    "id": "m21",
@@ -1981,7 +2023,7 @@
    "chapter": 1,
    "title": "Trautes Heim",
    "sub": "Kapitel 1 · Mission 21/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Jasons Haus wurde verwüstet und angezündet. Lucia muss unbemerkt aus Key Lento entkommen.",
    "tips": [
     "Tipp (GIGA): Das Foto von Tomás steht im Regal links vom Ausgang.",
     "VERPASSBAR (GIGA): Andys Jacke bekommst du nur, wenn du Andy anrufst und sie unentdeckt über den nördlichen Weg erreichst (Mandys Haus, Gärten, Laderampe, über den Zaun zur Bootswerft). Meide das Wasser wegen der Polizeiboote."
@@ -2045,7 +2087,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Jasons Haus wurde verwüstet und angezündet. Lucia muss unbemerkt aus Key Lento entkommen."
   },
   {
    "id": "m22",
@@ -2055,7 +2098,7 @@
    "chapter": 1,
    "title": "Gegen ärztlichen Rat",
    "sub": "Kapitel 1 · Mission 22/22",
-   "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "text": "Lucia holt den verletzten Jason aus dem Krankenhaus. Die Flucht im Krankenwagen endet in einer Verfolgungsjagd mit der Polizei.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -2114,7 +2157,8 @@
    "pos": {
     "x": 79,
     "y": 78
-   }
+   },
+   "short": "Lucia holt den verletzten Jason aus dem Krankenhaus. Die Flucht im Krankenwagen endet in einer Verfolgungsjagd mit der Polizei."
   },
   {
    "id": "m23",
@@ -2124,7 +2168,7 @@
    "chapter": 2,
    "title": "Was ist in der Tasche?",
    "sub": "Kapitel 2 · Mission 1/13",
-   "text": "Kurzer Auftakt in Kapitel 2. Startet direkt nach „Gegen ärztlichen Rat“.",
+   "text": "Neuanfang im Motel in Port Gellhorn: Lucia findet unter einer Statue eine Notiz. Kurzer Auftakt in Kapitel 2. Startet direkt nach „Gegen ärztlichen Rat“.",
    "tips": [
     "Die Festplatte aus der Tasche lässt sich noch nicht nutzen, weil die beiden keinen Computer haben."
    ],
@@ -2182,7 +2226,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Neuanfang im Motel in Port Gellhorn: Lucia findet unter einer Statue eine Notiz."
   },
   {
    "id": "m25",
@@ -2192,7 +2237,7 @@
    "chapter": 2,
    "title": "Frisch eingezogen",
    "sub": "Kapitel 2 · Mission 2/13",
-   "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
+   "text": "Lucia kauft im Laden gegenüber dem Motel das Nötigste für Jason ein.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -2249,7 +2294,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Lucia kauft im Laden gegenüber dem Motel das Nötigste für Jason ein."
   },
   {
    "id": "m26",
@@ -2259,7 +2305,7 @@
    "chapter": 2,
    "title": "Girls-Trip",
    "sub": "Kapitel 2 · Mission 3/13",
-   "text": "Lucia braucht echte Schmerzmittel für Jason. Voraussetzung: „Frisch eingezogen“ erledigt. Bei PowerPyx heißt die Mission „Girl’s Trip (Find Painkillers)“.",
+   "text": "Lucia sucht für Jason echte Schmerzmittel und landet mit Motelnachbarin Vicki im Club Delights und bei Dunk. Lucia braucht echte Schmerzmittel für Jason. Voraussetzung: „Frisch eingezogen“ erledigt. Bei PowerPyx heißt die Mission „Girl’s Trip (Find Painkillers)“.",
    "tips": [
     "Entscheidung in der Waschanlage: Zweimal „Beruhigen“ wählen ist empfohlen. Die Kolts ziehen dann ohne Kampf ab, und du bekommst Profi-Ruf. „Provozieren“ oder Angreifen führt zum Kampf.",
     "Danach das Rolltor per Interaktion hochziehen."
@@ -2324,7 +2370,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Lucia sucht für Jason echte Schmerzmittel und landet mit Motelnachbarin Vicki im Club Delights und bei Dunk."
   },
   {
    "id": "m27",
@@ -2334,7 +2381,7 @@
    "chapter": 2,
    "title": "Moses",
    "sub": "Kapitel 2 · Mission 4/13",
-   "text": "Einführung ins Autoknacken, Scannen und Registrieren. Bei PowerPyx heißt die Mission „Moses (Take A Vehicle to Moses)“.",
+   "text": "Einführung ins Autoknacken: Lucia lernt bei Moses, Autos zu scannen, mit dem Slim Jim zu öffnen und zu verkaufen. Einführung ins Autoknacken, Scannen und Registrieren. Bei PowerPyx heißt die Mission „Moses (Take A Vehicle to Moses)“.",
    "tips": [
     "Tracker-Stufen: günstige Autos haben meist keinen, Mittelklasse einen normalen, Supersportwagen einen erweiterten.",
     "Ein normaler Tracker meldet der Polizei den Diebstahlort. Ein erweiterter ruft bei langsamer Fahrt die Polizei und braucht den Schlüsselkloner (Kapitel 3).",
@@ -2400,7 +2447,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Einführung ins Autoknacken: Lucia lernt bei Moses, Autos zu scannen, mit dem Slim Jim zu öffnen und zu verkaufen."
   },
   {
    "id": "m24",
@@ -2410,7 +2458,7 @@
    "chapter": 2,
    "title": "Kranke Jagd",
    "sub": "Kapitel 2 · Mission 5/13",
-   "text": "Der Krankenwagen, mit dem Jason und Lucia geflohen sind, muss verschwinden. Süchtige haben ihn entdeckt und fahren damit los.",
+   "text": "Der Krankenwagen von der Flucht muss weg. Lucia jagt ihn mit dem ATV und brennt ihn ab. Der Krankenwagen, mit dem Jason und Lucia geflohen sind, muss verschwinden. Süchtige haben ihn entdeckt und fahren damit los.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -2468,7 +2516,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Der Krankenwagen von der Flucht muss weg. Lucia jagt ihn mit dem ATV und brennt ihn ab."
   },
   {
    "id": "m29",
@@ -2478,7 +2527,7 @@
    "chapter": 2,
    "title": "Gott sei Dunk",
    "sub": "Kapitel 2 · Mission 6/13",
-   "text": "Startet nach einem Anruf von Dunk. Er ruft zweimal an, sobald alle vorherigen Hauptmissionen erledigt sind.",
+   "text": "Ein Deal mit Dunk und Dr. Bill geht schief. Lucia flieht vor den Kolts. Startet nach einem Anruf von Dunk. Er ruft zweimal an, sobald alle vorherigen Hauptmissionen erledigt sind.",
    "tips": [
     "Bei Bedarf mit Zombix heilen."
    ],
@@ -2542,7 +2591,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Ein Deal mit Dunk und Dr. Bill geht schief. Lucia flieht vor den Kolts."
   },
   {
    "id": "m28",
@@ -2552,7 +2602,7 @@
    "chapter": 2,
    "title": "Alltagsfahrer",
    "sub": "Kapitel 2 · Mission 7/13",
-   "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
+   "text": "Lucia stiehlt einen ’82 Crawler und bringt ihn in Moses’ Garage.",
    "tips": [
     "Unbeschädigt abliefern bringt 500 $ extra."
    ],
@@ -2611,7 +2661,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Lucia stiehlt einen ’82 Crawler und bringt ihn in Moses’ Garage."
   },
   {
    "id": "m30",
@@ -2621,7 +2672,7 @@
    "chapter": 2,
    "title": "Frühstück to go",
    "sub": "Kapitel 2 · Mission 8/13",
-   "text": "Startet nach Jasons Anruf, etwa einen halben Tag nach „Gott sei Dunk“.",
+   "text": "Lucia und Jason rauben hintereinander drei Läden aus und schütteln danach die Polizei ab. Startet nach Jasons Anruf, etwa einen halben Tag nach „Gott sei Dunk“.",
    "tips": [
     "Kleine Offroad-Wege eignen sich gut zum Abschütteln."
    ],
@@ -2683,7 +2734,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Lucia und Jason rauben hintereinander drei Läden aus und schütteln danach die Polizei ab."
   },
   {
    "id": "m31",
@@ -2693,7 +2745,7 @@
    "chapter": 2,
    "title": "Kaffeepause",
    "sub": "Kapitel 2 · Mission 9/13",
-   "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
+   "text": "Kurze Pause in der Motelküche. Wyman erwähnt den Mud Club.",
    "tips": [
     "Danach erscheinen 4 optionale Aufträge in beliebiger Reihenfolge: Thrillbillies, ein Pfandhaus-Überfall, Kingpin Bowling und Impounded Vehicle."
    ],
@@ -2753,7 +2805,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Kurze Pause in der Motelküche. Wyman erwähnt den Mud Club."
   },
   {
    "id": "m33",
@@ -2763,7 +2816,7 @@
    "chapter": 2,
    "title": "Thrillbillys",
    "sub": "Kapitel 2 · Mission 10/13",
-   "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
+   "text": "Beim Schlammrennen im Mud Club trittst du gegen Billys Crew an.",
    "tips": [
     "Die Sanchez statt der Manchez mieten. Sie ist teurer, aber schneller.",
     "Nicht in Autos rammen, sonst fliegst du vom Bike.",
@@ -2826,7 +2879,8 @@
    "pos": {
     "x": 42,
     "y": 40
-   }
+   },
+   "short": "Beim Schlammrennen im Mud Club trittst du gegen Billys Crew an."
   },
   {
    "id": "m34",
@@ -2836,7 +2890,7 @@
    "chapter": 2,
    "title": "Losbrettern, plattmachen, ausnehmen",
    "sub": "Kapitel 2 · Mission 11/13",
-   "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
+   "text": "Mit Billys Bikern überfällst du einen Geldtransporter.",
    "tips": [
     "Nicht auf den Transporter schießen, einfach dranbleiben.",
     "Die Sanchez eignet sich gut für Stuntsprünge. In die Garage stellen und bei Moses registrieren."
@@ -2900,7 +2954,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Mit Billys Bikern überfällst du einen Geldtransporter."
   },
   {
    "id": "m32",
@@ -2910,7 +2965,7 @@
    "chapter": 2,
    "title": "Afternoon Delight",
    "sub": "Kapitel 2 · Mission 12/13",
-   "text": "Ihr raubt Vickis Chef aus. Kommst du allein, wird der Partner automatisch dazugerufen.",
+   "text": "Lucia und Jason rauben am Ladies’ Night den Tresor im Club Delights aus und fliehen vor den Bikern. Ihr raubt Vickis Chef aus. Kommst du allein, wird der Partner automatisch dazugerufen.",
    "tips": [
     "Entscheidung: Mario bittet Jason, auf der Bühne mitzutanzen.",
     "Nicht helfen: Die Tänzerinnen hören auf, Jason schießt in die Decke, ihr plündert den Tresor und kämpft euch raus. Danach startest du direkt an den Docks bei Vicki.",
@@ -2973,7 +3028,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Lucia und Jason rauben am Ladies’ Night den Tresor im Club Delights aus und fliehen vor den Bikern."
   },
   {
    "id": "m35",
@@ -2983,7 +3039,7 @@
    "chapter": 2,
    "title": "Check-out",
    "sub": "Kapitel 2 · Mission 13/13",
-   "text": "Voraussetzung: alle Hauptmissionen von Kapitel 2 erledigt und mindestens 15.000 $. Startet nach dem Anruf über einen Artikel, den Cal geschickt hat.",
+   "text": "Korrupte Polizisten stürmen das Motel. Jason und Lucia kämpfen sich frei und verlassen Port Gellhorn. Voraussetzung: alle Hauptmissionen von Kapitel 2 erledigt und mindestens 15.000 $. Startet nach dem Anruf über einen Artikel, den Cal geschickt hat.",
    "tips": [
     "POINT OF NO RETURN: Das Starlet Motel ist danach endgültig nicht mehr dein Zuhause. Vorher Offenes in Port Gellhorn erledigen.",
     "Bekannter Fehler: Stirbst du auf der Motorradfahrt, kann Jason als Ziel verschwinden, und die Polizeisuche bleibt dauerhaft. Dann die Mission neu starten.",
@@ -3051,7 +3107,8 @@
    "pos": {
     "x": 20,
     "y": 38
-   }
+   },
+   "short": "Korrupte Polizisten stürmen das Motel. Jason und Lucia kämpfen sich frei und verlassen Port Gellhorn."
   },
   {
    "id": "m36",
@@ -3061,7 +3118,7 @@
    "chapter": 3,
    "title": "Welcome to Vice City",
    "sub": "Kapitel 3 · Mission 1/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Ankunft in Vice City: Ihr trefft Dre’Quan im Jack of Hearts und bezieht eure neue Wohnung.",
    "tips": [
     "Dre’Quans Geldangebot annehmen oder ablehnen. Laut Quelle hat das keine großen Folgen."
    ],
@@ -3121,7 +3178,8 @@
    "pos": {
     "x": 77,
     "y": 81
-   }
+   },
+   "short": "Ankunft in Vice City: Ihr trefft Dre’Quan im Jack of Hearts und bezieht eure neue Wohnung."
   },
   {
    "id": "m37",
@@ -3131,7 +3189,7 @@
    "chapter": 3,
    "title": "Dealerempfehlung",
    "sub": "Kapitel 3 · Mission 2/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Jason erledigt einen Drogendeal für Dre’Quan und entscheidet, ob die Ware gestreckt wird.",
    "tips": [
     "Gestreckte Ware: Der Käufer merkt es eventuell. Dann kannst du den halben Preis anbieten oder Ware und Geld zurückgeben.",
     "Reine Ware: Der Käufer zahlt ohne Probleme.",
@@ -3200,7 +3258,8 @@
    "pos": {
     "x": 77,
     "y": 81
-   }
+   },
+   "short": "Jason erledigt einen Drogendeal für Dre’Quan und entscheidet, ob die Ware gestreckt wird."
   },
   {
    "id": "m39",
@@ -3210,7 +3269,7 @@
    "chapter": 3,
    "title": "Dubiose Herkunft",
    "sub": "Kapitel 3 · Mission 3/26",
-   "text": "Die Mission hat 3 Teile. Teil 2 und 3 startest du über das optionale Ziel „Halifax anrufen“.",
+   "text": "Ärger mit Antiquitätenhändler Halifax: Ihr jagt ihn übers Wasser und an Land und entscheidet über sein Schicksal. Die Mission hat 3 Teile. Teil 2 und 3 startest du über das optionale Ziel „Halifax anrufen“.",
    "tips": [
     "VERPASSBAR: Das optionale Ziel „Halifax anrufen“ verfällt am Ende von Kapitel 3. Dann sind Teil 2 und 3 samt Belohnung weg (die Story läuft trotzdem weiter)."
    ],
@@ -3274,7 +3333,8 @@
    "pos": {
     "x": 79,
     "y": 78
-   }
+   },
+   "short": "Ärger mit Antiquitätenhändler Halifax: Ihr jagt ihn übers Wasser und an Land und entscheidet über sein Schicksal."
   },
   {
    "id": "m40",
@@ -3284,7 +3344,7 @@
    "chapter": 3,
    "title": "Mami weiß es am besten",
    "sub": "Kapitel 3 · Mission 4/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Lucia hilft ihrer Mutter Mia beim Aufräumen, erschießt einen Alligator und zerstört mit dem Bagger Eigentum der M7-Gang.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -3341,7 +3401,8 @@
    "pos": {
     "x": 77,
     "y": 85
-   }
+   },
+   "short": "Lucia hilft ihrer Mutter Mia beim Aufräumen, erschießt einen Alligator und zerstört mit dem Bagger Eigentum der M7-Gang."
   },
   {
    "id": "m43",
@@ -3351,7 +3412,7 @@
    "chapter": 3,
    "title": "Hier, Katzi, Katzi!",
    "sub": "Kapitel 3 · Mission 5/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Jason sucht Charles, verfolgt ihn durch ein Obdachlosenlager und findet eine Spur zu Kitty Litter.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -3410,7 +3471,8 @@
    "pos": {
     "x": 78,
     "y": 73
-   }
+   },
+   "short": "Jason sucht Charles, verfolgt ihn durch ein Obdachlosenlager und findet eine Spur zu Kitty Litter."
   },
   {
    "id": "m42",
@@ -3420,7 +3482,7 @@
    "chapter": 3,
    "title": "Tyrone",
    "sub": "Kapitel 3 · Mission 6/26",
-   "text": "Tyrones Strang hat 3 Teile: die 14 Labore zerstören (siehe „Kitty Litter Labs“), dann „Spin On This“, dann „Collect Tyrone’s Gift“.",
+   "text": "Tyrones Auftragsreihe: Drogenlabore von Kitty Litter zerstören und am Ende Rocky erledigen. Tyrones Strang hat 3 Teile: die 14 Labore zerstören (siehe „Kitty Litter Labs“), dann „Spin On This“, dann „Collect Tyrone’s Gift“.",
    "status": "unbestaetigt",
    "note": "Laut PowerPyx keine Pflicht-Story-Mission, sondern ein Nebenstrang von Tyrone (Fremde & Freaks). Player.One führt ihn als Hauptmission.",
    "tags": [
@@ -3486,7 +3548,8 @@
    "pos": {
     "x": 40,
     "y": 16
-   }
+   },
+   "short": "Tyrones Auftragsreihe: Drogenlabore von Kitty Litter zerstören und am Ende Rocky erledigen."
   },
   {
    "id": "m44",
@@ -3496,7 +3559,7 @@
    "chapter": 3,
    "title": "Kitty Litter Labs",
    "sub": "Kapitel 3 · Mission 7/26",
-   "text": "14 Drogenlabore in Balsero, Rockridge, Crosstown, Decor District, Little Cuba, Salton, Tequesta und Vice-Dale. Das erste („Story Lab“) zeigt dir Tyrone.",
+   "text": "In ganz Vice City zerstörst du 14 Drogenlabore für Tyrone. 14 Drogenlabore in Balsero, Rockridge, Crosstown, Decor District, Little Cuba, Salton, Tequesta und Vice-Dale. Das erste („Story Lab“) zeigt dir Tyrone.",
    "status": "unbestaetigt",
    "note": "Laut PowerPyx keine Pflicht-Story-Mission, sondern ein Nebenstrang von Tyrone (Fremde & Freaks). Player.One führt ihn als Hauptmission.",
    "tags": [
@@ -3555,7 +3618,8 @@
    "pos": {
     "x": 79,
     "y": 78
-   }
+   },
+   "short": "In ganz Vice City zerstörst du 14 Drogenlabore für Tyrone."
   },
   {
    "id": "m47",
@@ -3565,7 +3629,7 @@
    "chapter": 3,
    "title": "Boobie Time",
    "sub": "Kapitel 3 · Mission 8/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Jason fährt Boobie herum und holt eine gestohlene Geldtasche von Jetski-Dieben zurück.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -3622,7 +3686,8 @@
    "pos": {
     "x": 77,
     "y": 81
-   }
+   },
+   "short": "Jason fährt Boobie herum und holt eine gestohlene Geldtasche von Jetski-Dieben zurück."
   },
   {
    "id": "m38",
@@ -3632,7 +3697,7 @@
    "chapter": 3,
    "title": "Triff die Heders",
    "sub": "Kapitel 3 · Mission 9/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Mit Brian stehlt ihr ein Auto aus einem SCOOP-Container im Hafen und schüttelt die Polizei ab.",
    "tips": [
     "Im ersten Container liegen eine Zigarre und 600 $.",
     "Surf and Turf bestellen gibt einen Beziehungsbonus.",
@@ -3697,7 +3762,8 @@
    "pos": {
     "x": 79,
     "y": 78
-   }
+   },
+   "short": "Mit Brian stehlt ihr ein Auto aus einem SCOOP-Container im Hafen und schüttelt die Polizei ab."
   },
   {
    "id": "m45",
@@ -3707,7 +3773,7 @@
    "chapter": 3,
    "title": "Fahrdienst",
    "sub": "Kapitel 3 · Mission 10/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Lucia stiehlt einen Schafter V12 aus einem Chop-Shop und liefert ihn bei Leonida Auto World ab.",
    "tips": [
     "Wachen stehen an den Toren und auf dem Dach.",
     "Im Kofferraum liegen Blendgranaten und eine schallgedämpfte Pistole.",
@@ -3769,7 +3835,8 @@
    "pos": {
     "x": 79,
     "y": 78
-   }
+   },
+   "short": "Lucia stiehlt einen Schafter V12 aus einem Chop-Shop und liefert ihn bei Leonida Auto World ab."
   },
   {
    "id": "m46",
@@ -3779,7 +3846,7 @@
    "chapter": 3,
    "title": "Headliner",
    "sub": "Kapitel 3 · Mission 11/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Mit den Real Dimez geht es auf eine Hausparty. Dort schaltet ihr den Strom ab und Kamal aus.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -3837,7 +3904,8 @@
    "pos": {
     "x": 77,
     "y": 81
-   }
+   },
+   "short": "Mit den Real Dimez geht es auf eine Hausparty. Dort schaltet ihr den Strom ab und Kamal aus."
   },
   {
    "id": "m48",
@@ -3847,7 +3915,7 @@
    "chapter": 3,
    "title": "Erste Eindrücke",
    "sub": "Kapitel 3 · Mission 12/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Ihr befreit Raul aus einem Polizeitransport und bringt ihn nach Bayside.",
    "tips": [
     "Jasons Gesundheit im Blick behalten und rechtzeitig heilen."
    ],
@@ -3909,7 +3977,8 @@
    "pos": {
     "x": 84,
     "y": 86
-   }
+   },
+   "short": "Ihr befreit Raul aus einem Polizeitransport und bringt ihn nach Bayside."
   },
   {
    "id": "m49",
@@ -3919,7 +3988,7 @@
    "chapter": 3,
    "title": "Quer durch die Stadt",
    "sub": "Kapitel 3 · Mission 13/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Verfolgungsjagd per Boot und Zug: Ihr stellt einen der Guardia-Brüder und kapert sein Boot.",
    "tips": [
     "Zuerst das nähere Boot beschießen.",
     "Den Hubschrauberpiloten durch die Frontscheibe treffen.",
@@ -3982,7 +4051,8 @@
    "pos": {
     "x": 78,
     "y": 73
-   }
+   },
+   "short": "Verfolgungsjagd per Boot und Zug: Ihr stellt einen der Guardia-Brüder und kapert sein Boot."
   },
   {
    "id": "m50",
@@ -3992,7 +4062,7 @@
    "chapter": 3,
    "title": "Kreditwürdigkeit",
    "sub": "Kapitel 3 · Mission 14/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Euer erster Bank-Coup: Mit Masken raubt ihr nacheinander drei Fleeca-Filialen aus.",
    "tips": [
     "Wachen schnell bedrohen oder ihnen die Waffe aus der Hand schießen (Profi-Wertung). Schüsse ins Knie sind nicht tödlich.",
     "Haftbomben sind optional.",
@@ -4055,7 +4125,8 @@
    "pos": {
     "x": 77,
     "y": 81
-   }
+   },
+   "short": "Euer erster Bank-Coup: Mit Masken raubt ihr nacheinander drei Fleeca-Filialen aus."
   },
   {
    "id": "m51",
@@ -4065,7 +4136,7 @@
    "chapter": 3,
    "title": "Stiehl den Zorrusso für Randy",
    "sub": "Kapitel 3 · Mission 15/26",
-   "text": "Bei PowerPyx heißt die Mission „Clonin’ Keys, Makin’ Gs (Steal the Zorrusso for Randy)“.",
+   "text": "Mit dem neuen Schlüsselkloner stiehlst du für Randy einen Granforma Zorrusso. Bei PowerPyx heißt die Mission „Clonin’ Keys, Makin’ Gs (Steal the Zorrusso for Randy)“.",
    "tips": [
     "Ohne Kratzer abliefern bringt 10.000 $ extra.",
     "Startet Randys Wunschliste (siehe Fahrzeuge → Randys Wunschliste)."
@@ -4127,7 +4198,8 @@
    "pos": {
     "x": 88,
     "y": 82
-   }
+   },
+   "short": "Mit dem neuen Schlüsselkloner stiehlst du für Randy einen Granforma Zorrusso."
   },
   {
    "id": "m54",
@@ -4137,7 +4209,7 @@
    "chapter": 3,
    "title": "Ride or Die",
    "sub": "Kapitel 3 · Mission 16/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Jason besorgt DWNPLYs Sneaker, holt sich seinen Autoschlüssel und bringt das Auto zum Speedshop.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -4194,7 +4266,8 @@
    "pos": {
     "x": 77,
     "y": 81
-   }
+   },
+   "short": "Jason besorgt DWNPLYs Sneaker, holt sich seinen Autoschlüssel und bringt das Auto zum Speedshop."
   },
   {
    "id": "m52",
@@ -4204,7 +4277,7 @@
    "chapter": 3,
    "title": "Sinfrontera National Bank",
    "sub": "Kapitel 3 · Mission 17/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Lucia und Jason kundschaften die Sinfrontera National Bank für den großen Coup aus.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -4259,7 +4332,8 @@
    "pos": {
     "x": 76,
     "y": 74
-   }
+   },
+   "short": "Lucia und Jason kundschaften die Sinfrontera National Bank für den großen Coup aus."
   },
   {
    "id": "m53",
@@ -4269,7 +4343,7 @@
    "chapter": 3,
    "title": "Sicherheitsexpertin",
    "sub": "Kapitel 3 · Mission 18/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Ihr entführt die Sicherheitsexpertin Nicole Park aus ihrem Haus und bringt sie zum Planungsraum.",
    "tips": [
     "Direkt hinter Jason bleiben, dann sehen dich die Wachen nicht."
    ],
@@ -4329,7 +4403,8 @@
    "pos": {
     "x": 84,
     "y": 58
-   }
+   },
+   "short": "Ihr entführt die Sicherheitsexpertin Nicole Park aus ihrem Haus und bringt sie zum Planungsraum."
   },
   {
    "id": "m55",
@@ -4339,7 +4414,7 @@
    "chapter": 3,
    "title": "Firmeneigentum",
    "sub": "Kapitel 3 · Mission 19/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Mit Brian und Pete stehlt ihr Fracht von einem Flugplatz. Lucia verteidigt sie mit dem LMG, am Ende folgt eine Notlandung.",
    "tips": [
     "Alle Fracht behalten bringt Profi-Bonus und die meisten Sprengladungen.",
     "VERPASSBAR: Verlorene Fracht bedeutet weniger Sprengladungen und damit weniger Zeit beim Cartel Heist."
@@ -4402,7 +4477,8 @@
    "pos": {
     "x": 72,
     "y": 92
-   }
+   },
+   "short": "Mit Brian und Pete stehlt ihr Fracht von einem Flugplatz. Lucia verteidigt sie mit dem LMG, am Ende folgt eine Notlandung."
   },
   {
    "id": "m57",
@@ -4412,7 +4488,7 @@
    "chapter": 3,
    "title": "Safeword",
    "sub": "Kapitel 3 · Mission 20/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Jason schleicht sich in Gils Villa ein. Ihr reißt seinen Tresor per Seilwinde heraus und schleift ihn zu Felipe.",
    "tips": [
     "Mit dem Tresor keine Radfahrer und Grabsteine treffen, das gibt eine „Psycho“-Wertung.",
     "Bei Rodney nicht mitmachen, das ärgert Lucia sonst.",
@@ -4479,7 +4555,8 @@
    "pos": {
     "x": 77,
     "y": 85
-   }
+   },
+   "short": "Jason schleicht sich in Gils Villa ein. Ihr reißt seinen Tresor per Seilwinde heraus und schleift ihn zu Felipe."
   },
   {
    "id": "m56",
@@ -4489,7 +4566,7 @@
    "chapter": 3,
    "title": "Das fehlende Puzzleteil",
    "sub": "Kapitel 3 · Mission 21/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Lucia knockt den Fotografen Monty aus, kämpft sich aus der Hahnenkampf-Halle und bringt ihn zu Jason.",
    "tips": [
     "Am Ende: Monty an Land lassen oder in den Alligator-Pool.",
     "VERPASSBAR: Montys Pistole liegt im Fotoraum. Laut Quelle kannst du sie auch später noch holen."
@@ -4555,7 +4632,8 @@
    "pos": {
     "x": 52,
     "y": 92
-   }
+   },
+   "short": "Lucia knockt den Fotografen Monty aus, kämpft sich aus der Hahnenkampf-Halle und bringt ihn zu Jason."
   },
   {
    "id": "m58",
@@ -4565,7 +4643,7 @@
    "chapter": 3,
    "title": "Cooties",
    "sub": "Kapitel 3 · Mission 22/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Dreh eines Musikvideos, der in eine Flucht vor DWNPLY und seiner Crew übergeht.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -4620,7 +4698,8 @@
    "pos": {
     "x": 77,
     "y": 81
-   }
+   },
+   "short": "Dreh eines Musikvideos, der in eine Flucht vor DWNPLY und seiner Crew übergeht."
   },
   {
    "id": "m60",
@@ -4630,7 +4709,7 @@
    "chapter": 3,
    "title": "Explosiver Empfang",
    "sub": "Kapitel 3 · Mission 23/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Vorbereitung für den Bank-Coup: Ihr bringt Ladungen an drei Funkmasten an und flieht per Fallschirm.",
    "tips": [
     "Beide Figuren gleichzeitig Ladungen setzen lassen: schneller und Beziehungsbonus.",
     "Wie viele Ladungen du hast, hängt von der geretteten Fracht in „Firmeneigentum“ ab."
@@ -4692,7 +4771,8 @@
    "pos": {
     "x": 79,
     "y": 76
-   }
+   },
+   "short": "Vorbereitung für den Bank-Coup: Ihr bringt Ladungen an drei Funkmasten an und flieht per Fallschirm."
   },
   {
    "id": "m59",
@@ -4702,7 +4782,7 @@
    "chapter": 3,
    "title": "Ziegelhagel",
    "sub": "Kapitel 3 · Mission 24/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Ein Besuch bei Raymond wird zur Polizeifalle. Ihr kämpft euch aus den Venture Apartments.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -4762,7 +4842,8 @@
    "pos": {
     "x": 73,
     "y": 79
-   }
+   },
+   "short": "Ein Besuch bei Raymond wird zur Polizeifalle. Ihr kämpft euch aus den Venture Apartments."
   },
   {
    "id": "m41",
@@ -4772,7 +4853,7 @@
    "chapter": 3,
    "title": "South Leonida Real Estate",
    "sub": "Kapitel 3 · Mission 25/26",
-   "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
+   "text": "Lucia beschattet mit Mia ein Auto, beruhigt eine Gang und besichtigt drei Immobilien.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -4832,7 +4913,8 @@
    "pos": {
     "x": 72,
     "y": 92
-   }
+   },
+   "short": "Lucia beschattet mit Mia ein Auto, beruhigt eine Gang und besichtigt drei Immobilien."
   },
   {
    "id": "m61",
@@ -4842,7 +4924,7 @@
    "chapter": 3,
    "title": "Der Kartellüberfall",
    "sub": "Kapitel 3 · Mission 26/26",
-   "text": "Großer Coup auf die Sinfrontera National Bank. Voraussetzung: alle anderen Hauptmissionen von Kapitel 3. Vorher manuell speichern!",
+   "text": "Der große Coup auf die Sinfrontera National Bank, die dem Kartell gehört. Großer Coup auf die Sinfrontera National Bank. Voraussetzung: alle anderen Hauptmissionen von Kapitel 3. Vorher manuell speichern!",
    "tips": [
     "Bei einem perfekten Tresor-Lauf mit genug Zeit endet die Mission schon auf dem Geldtransporter.",
     "Leise raus, Nicole überlebt, keine bewaffneten Gegner töten: So bekommst du die Profi-Bewertung."
@@ -4909,7 +4991,8 @@
    "pos": {
     "x": 76,
     "y": 74
-   }
+   },
+   "short": "Der große Coup auf die Sinfrontera National Bank, die dem Kartell gehört."
   },
   {
    "id": "m62",
@@ -4919,7 +5002,7 @@
    "chapter": 4,
    "title": "Ocean Beach",
    "sub": "Kapitel 4 · Mission 1/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Nach dem Coup zieht ihr ins Y Hotel auf Vice Beach, Zimmer 701.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -4975,7 +5058,8 @@
    "pos": {
     "x": 88,
     "y": 82
-   }
+   },
+   "short": "Nach dem Coup zieht ihr ins Y Hotel auf Vice Beach, Zimmer 701."
   },
   {
    "id": "m63",
@@ -4985,7 +5069,7 @@
    "chapter": 4,
    "title": "Ein anderes Leben",
    "sub": "Kapitel 4 · Mission 2/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Rückblende: Lucia kümmert sich um ihren kleinen Sohn Tomás.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5043,7 +5127,8 @@
    "pos": {
     "x": 88,
     "y": 78
-   }
+   },
+   "short": "Rückblende: Lucia kümmert sich um ihren kleinen Sohn Tomás."
   },
   {
    "id": "m64",
@@ -5053,7 +5138,7 @@
    "chapter": 4,
    "title": "Firmenwagen",
    "sub": "Kapitel 4 · Mission 3/25",
-   "text": "Voraussetzung: „Pooltag“. Den Weg zum Autohaus übernimmt der kostenlose Fahrdienst des Hotels.",
+   "text": "Jason und Lucia suchen sich im Autohaus je ein eigenes Firmenauto aus. Voraussetzung: „Pooltag“. Den Weg zum Autohaus übernimmt der kostenlose Fahrdienst des Hotels.",
    "tips": [
     "Laut PowerPyx hat der Pfister Comet S2 die besten Grundwerte. Für Lucia gleicht ein Truck oder SUV das Paar aus.",
     "Schäden sind egal, die Autos gehören euch. Ihr könnt sie tunen oder verkaufen.",
@@ -5119,7 +5204,8 @@
    "pos": {
     "x": 88,
     "y": 78
-   }
+   },
+   "short": "Jason und Lucia suchen sich im Autohaus je ein eigenes Firmenauto aus."
   },
   {
    "id": "m65",
@@ -5129,7 +5215,7 @@
    "chapter": 4,
    "title": "Ein Anwalt muss her",
    "sub": "Kapitel 4 · Mission 4/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Termin bei Anwalt Abe Gonzalez in seiner Kanzlei in Downtown.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5184,7 +5270,8 @@
    "pos": {
     "x": 79,
     "y": 76
-   }
+   },
+   "short": "Termin bei Anwalt Abe Gonzalez in seiner Kanzlei in Downtown."
   },
   {
    "id": "m67",
@@ -5194,7 +5281,7 @@
    "chapter": 4,
    "title": "Schwerstarbeit",
    "sub": "Kapitel 4 · Mission 5/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Für Raul spioniert ihr im Ajax Gym die Bodybuilder rund um Nate aus.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5256,7 +5343,8 @@
    "pos": {
     "x": 77,
     "y": 81
-   }
+   },
+   "short": "Für Raul spioniert ihr im Ajax Gym die Bodybuilder rund um Nate aus."
   },
   {
    "id": "m66",
@@ -5266,7 +5354,7 @@
    "chapter": 4,
    "title": "Wilde Party",
    "sub": "Kapitel 4 · Mission 6/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Bei einer Feier in der Megamundo-Zentrale wird Andrés entführt. Ihr kämpft euch frei und holt ihn aus dem Hubschrauber zurück.",
    "tips": [
     "Die schallgedämpfte Pistole hat keine Ersatzmunition. Waffen von Gegnern aufheben."
    ],
@@ -5331,7 +5419,8 @@
    "pos": {
     "x": 70,
     "y": 76
-   }
+   },
+   "short": "Bei einer Feier in der Megamundo-Zentrale wird Andrés entführt. Ihr kämpft euch frei und holt ihn aus dem Hubschrauber zurück."
   },
   {
    "id": "m68",
@@ -5341,7 +5430,7 @@
    "chapter": 4,
    "title": "Photo/Shoot",
    "sub": "Kapitel 4 · Mission 7/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Lucia fotografiert die Real Dimez. Danach verfolgt ihr Dre’Quans Auto per Hubschrauber und Motorrad.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5400,7 +5489,8 @@
    "pos": {
     "x": 76,
     "y": 74
-   }
+   },
+   "short": "Lucia fotografiert die Real Dimez. Danach verfolgt ihr Dre’Quans Auto per Hubschrauber und Motorrad."
   },
   {
    "id": "m69",
@@ -5410,7 +5500,7 @@
    "chapter": 4,
    "title": "Alles für die Gainz",
    "sub": "Kapitel 4 · Mission 8/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Lucia trainiert mit Nate im Ajax Gym und kommt so an Kordells Trauma Floor heran.",
    "tips": [
     "ACHTUNG: Danach dürfen Jason und Lucia bis „VCIA-Showdown“ nicht zusammen in der Öffentlichkeit sein, nur im Hotelzimmer. Vorher eventuell andere gemeinsame Aktivitäten erledigen.",
     "Steroide: Standard ist Ablehnen. Annehmen verändert Lucias Körper für den Rest des Spiels."
@@ -5472,7 +5562,8 @@
    "pos": {
     "x": 88,
     "y": 78
-   }
+   },
+   "short": "Lucia trainiert mit Nate im Ajax Gym und kommt so an Kordells Trauma Floor heran."
   },
   {
    "id": "m74",
@@ -5482,7 +5573,7 @@
    "chapter": 4,
    "title": "Übergepäck",
    "sub": "Kapitel 4 · Mission 9/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Jason kundschaftet als Gepäckarbeiter den Flughafen aus und versteckt eine Wanze.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5542,7 +5633,8 @@
    "pos": {
     "x": 70,
     "y": 76
-   }
+   },
+   "short": "Jason kundschaftet als Gepäckarbeiter den Flughafen aus und versteckt eine Wanze."
   },
   {
    "id": "m70",
@@ -5552,7 +5644,7 @@
    "chapter": 4,
    "title": "Die Uhr tickt",
    "sub": "Kapitel 4 · Mission 10/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Jason begleitet Dre’Quan zu einem Uhrenhändler. Der Deal endet in einer Schießerei.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5611,7 +5703,8 @@
    "pos": {
     "x": 88,
     "y": 78
-   }
+   },
+   "short": "Jason begleitet Dre’Quan zu einem Uhrenhändler. Der Deal endet in einer Schießerei."
   },
   {
    "id": "m72",
@@ -5621,7 +5714,7 @@
    "chapter": 4,
    "title": "Schäferstündchen",
    "sub": "Kapitel 4 · Mission 11/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Lucia hilft Cisco, Geld von einem Wohnmobil-Fahrer einzutreiben.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5679,7 +5772,8 @@
    "pos": {
     "x": 88,
     "y": 78
-   }
+   },
+   "short": "Lucia hilft Cisco, Geld von einem Wohnmobil-Fahrer einzutreiben."
   },
   {
    "id": "m71",
@@ -5689,7 +5783,7 @@
    "chapter": 4,
    "title": "Geldspritzen",
    "sub": "Kapitel 4 · Mission 12/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Lucia hilft Nate bei einem Geldgeschäft, das in Schießereien und einer Verfolgungsjagd endet.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5748,7 +5842,8 @@
    "pos": {
     "x": 88,
     "y": 82
-   }
+   },
+   "short": "Lucia hilft Nate bei einem Geldgeschäft, das in Schießereien und einer Verfolgungsjagd endet."
   },
   {
    "id": "m73",
@@ -5758,7 +5853,7 @@
    "chapter": 4,
    "title": "Schmutzige Spielchen",
    "sub": "Kapitel 4 · Mission 13/25",
-   "text": "Voraussetzung: „Übergepäck“ und „Geldspritzen“.",
+   "text": "Ihr sammelt im Velvet Palm Motel kompromittierende Fotos von Raina. Voraussetzung: „Übergepäck“ und „Geldspritzen“.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5817,7 +5912,8 @@
    "pos": {
     "x": 76,
     "y": 74
-   }
+   },
+   "short": "Ihr sammelt im Velvet Palm Motel kompromittierende Fotos von Raina."
   },
   {
    "id": "m75",
@@ -5827,7 +5923,7 @@
    "chapter": 4,
    "title": "Nanny für eine Nacht",
    "sub": "Kapitel 4 · Mission 14/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Jason passt im Club The Vault auf Andrés auf. Die Nacht endet mit einer Flucht per Hubschrauber.",
    "tips": [
     "Tote Unbeteiligte verschlechtern dein kriminelles Profil.",
     "Drogen von Andrés annehmen oder ablehnen: Benebelt wirst du so oder so."
@@ -5894,7 +5990,8 @@
    "pos": {
     "x": 85,
     "y": 80
-   }
+   },
+   "short": "Jason passt im Club The Vault auf Andrés auf. Die Nacht endet mit einer Flucht per Hubschrauber."
   },
   {
    "id": "m76",
@@ -5904,7 +6001,7 @@
    "chapter": 4,
    "title": "Beweissicherung",
    "sub": "Kapitel 4 · Mission 15/25",
-   "text": "Voraussetzung: „Die Uhr tickt“ und „Nanny für eine Nacht“. Einbruch in Dante Freshs Villa auf Starfish Island.",
+   "text": "Jason bricht nachts in Dante Freshs Villa ein, um Beweise zu kopieren. Voraussetzung: „Die Uhr tickt“ und „Nanny für eine Nacht“. Einbruch in Dante Freshs Villa auf Starfish Island.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -5967,7 +6064,8 @@
    "pos": {
     "x": 85,
     "y": 80
-   }
+   },
+   "short": "Jason bricht nachts in Dante Freshs Villa ein, um Beweise zu kopieren."
   },
   {
    "id": "m78",
@@ -5977,7 +6075,7 @@
    "chapter": 4,
    "title": "Kinderspiel",
    "sub": "Kapitel 4 · Mission 16/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Rafa wurde entführt. Ihr befreit ihn aus einem Steinbruch und jagt danach Gustavo.",
    "tips": [
     "Die Karte zeigt ein Zeitlimit. Laut PowerPyx wird die Mission erzwungen, sobald die anderen Missionen vor „Machtspiel“ erledigt sind."
    ],
@@ -6043,7 +6141,8 @@
    "pos": {
     "x": 70,
     "y": 76
-   }
+   },
+   "short": "Rafa wurde entführt. Ihr befreit ihn aus einem Steinbruch und jagt danach Gustavo."
   },
   {
    "id": "m77",
@@ -6053,7 +6152,7 @@
    "chapter": 4,
    "title": "Machtspiel",
    "sub": "Kapitel 4 · Mission 17/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Lucia und Jason helfen Kordells Crew beim Überfall auf einen Geldtransporter.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -6115,7 +6214,8 @@
    "pos": {
     "x": 79,
     "y": 78
-   }
+   },
+   "short": "Lucia und Jason helfen Kordells Crew beim Überfall auf einen Geldtransporter."
   },
   {
    "id": "m80",
@@ -6125,7 +6225,7 @@
    "chapter": 4,
    "title": "Unter Beobachtung",
    "sub": "Kapitel 4 · Mission 18/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Jason belauscht die Bodybuilder per Drohne und versteckt Kameras in ihrer Wohnung.",
    "tips": [
     "VERPASSBAR: Profi-Bonus, wenn du die Drohne zurückbringst."
    ],
@@ -6191,7 +6291,8 @@
    "pos": {
     "x": 88,
     "y": 82
-   }
+   },
+   "short": "Jason belauscht die Bodybuilder per Drohne und versteckt Kameras in ihrer Wohnung."
   },
   {
    "id": "m81",
@@ -6201,7 +6302,7 @@
    "chapter": 4,
    "title": "Projekt Lieferung",
    "sub": "Kapitel 4 · Mission 19/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Als Essenslieferant verkleidet spielt Jason einen USB-Stick in die Flughafen-Sicherheit ein.",
    "tips": [
     "Nicht trödeln: Kommt jemand zurück, wirst du wegen Hausfriedensbruchs gemeldet.",
     "VERPASSBAR: Profi-Bonus, wenn du nicht erwischt wirst."
@@ -6265,7 +6366,8 @@
    "pos": {
     "x": 70,
     "y": 76
-   }
+   },
+   "short": "Als Essenslieferant verkleidet spielt Jason einen USB-Stick in die Flughafen-Sicherheit ein."
   },
   {
    "id": "m82",
@@ -6275,7 +6377,7 @@
    "chapter": 4,
    "title": "Teambuilding",
    "sub": "Kapitel 4 · Mission 20/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Lucia beweist sich bei Kordell in Käfigkämpfen.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -6332,7 +6434,8 @@
    "pos": {
     "x": 88,
     "y": 78
-   }
+   },
+   "short": "Lucia beweist sich bei Kordell in Käfigkämpfen."
   },
   {
    "id": "m83",
@@ -6342,7 +6445,7 @@
    "chapter": 4,
    "title": "Cateringservice",
    "sub": "Kapitel 4 · Mission 21/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Ihr stehlt einen Catering-Truck vom Flughafen und präpariert Taschen mit Falschgeld.",
    "tips": [
     "Wirst du drinnen gesehen, melden dich die Arbeiter wegen Hausfriedensbruchs."
    ],
@@ -6402,7 +6505,8 @@
    "pos": {
     "x": 70,
     "y": 76
-   }
+   },
+   "short": "Ihr stehlt einen Catering-Truck vom Flughafen und präpariert Taschen mit Falschgeld."
   },
   {
    "id": "m79",
@@ -6412,7 +6516,7 @@
    "chapter": 4,
    "title": "Headliners",
    "sub": "Kapitel 4 · Mission 22/25",
-   "text": "Voraussetzung: alle anderen Hauptmissionen von Kapitel 4 vor „VCIA-Showdown“.",
+   "text": "Launch-Party im Club VYB: Jason wählt die VIP-Gäste, Lucia legt auf, und am Ende gibt es Ärger mit DWNPLY. Voraussetzung: alle anderen Hauptmissionen von Kapitel 4 vor „VCIA-Showdown“.",
    "tips": [
     "VIP-Wahl laut PowerPyx: die Gruppe von Donatello Lambrinis Assistent (viele Follower), die Game Developers (höchstes Angebot) und KD (viele Follower).",
     "Rauswerfen: am besten die Game Developers, sie gehen ohne Ärger.",
@@ -6478,7 +6582,8 @@
    "pos": {
     "x": 88,
     "y": 78
-   }
+   },
+   "short": "Launch-Party im Club VYB: Jason wählt die VIP-Gäste, Lucia legt auf, und am Ende gibt es Ärger mit DWNPLY."
   },
   {
    "id": "m84",
@@ -6488,7 +6593,7 @@
    "chapter": 4,
    "title": "VCIA-Showdown",
    "sub": "Kapitel 4 · Mission 23/25",
-   "text": "Großer Flughafen-Coup. Voraussetzung: alle Vorbereitungen inklusive „Headliners“. Vorher manuell speichern!",
+   "text": "Der große Flughafen-Coup: Ihr raubt die Fracht eines Flugzeugs. Großer Flughafen-Coup. Voraussetzung: alle Vorbereitungen inklusive „Headliners“. Vorher manuell speichern!",
    "tips": [
     "VERPASSBAR: Francisco’s LMG-6 liegt am Boden. Nur wenn du es aufhebst, bekommst du es."
    ],
@@ -6560,7 +6665,8 @@
    "pos": {
     "x": 70,
     "y": 76
-   }
+   },
+   "short": "Der große Flughafen-Coup: Ihr raubt die Fracht eines Flugzeugs."
   },
   {
    "id": "m85",
@@ -6570,7 +6676,7 @@
    "chapter": 4,
    "title": "Sonnenuntergang",
    "sub": "Kapitel 4 · Mission 24/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Ihr trefft Raul auf seinem Hausboot. Ein Polizeiangriff zwingt euch zur Flucht übers Wasser.",
    "tips": [
     "⚠️ POINT OF NO RETURN: Damit beginnt Kapitel 5. Die freie Welt gibt es erst wieder, wenn die meisten Missionen von Kapitel 5 erledigt sind. Vorher manuell speichern und Offenes erledigen."
    ],
@@ -6630,7 +6736,8 @@
    "pos": {
     "x": 88,
     "y": 78
-   }
+   },
+   "short": "Ihr trefft Raul auf seinem Hausboot. Ein Polizeiangriff zwingt euch zur Flucht übers Wasser."
   },
   {
    "id": "m86",
@@ -6640,7 +6747,7 @@
    "chapter": 4,
    "title": "Alles auf Null",
    "sub": "Kapitel 4 · Mission 25/25",
-   "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
+   "text": "Alles ist verloren. Ihr holt eine Festplatte von Andrea und landet in Giorgios Penthouse.",
    "tips": [
     "Auf Mattia schießen oder nicht: egal, die Waffe ist nicht geladen (ein Test von Giorgio)."
    ],
@@ -6701,7 +6808,8 @@
    "pos": {
     "x": 82,
     "y": 84
-   }
+   },
+   "short": "Alles ist verloren. Ihr holt eine Festplatte von Andrea und landet in Giorgios Penthouse."
   },
   {
    "id": "m87",
@@ -6711,7 +6819,7 @@
    "chapter": 5,
    "title": "Ausgeflogen",
    "sub": "Kapitel 5 · Mission 1/7",
-   "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
+   "text": "Für Giorgio dringt ihr in eine Militärbasis in Key Lento ein und flieht im Hubschrauber vor Jets.",
    "tips": [
     "VERPASSBAR: Profi-Bonus, wenn du die Luke unentdeckt erreichst."
    ],
@@ -6776,7 +6884,8 @@
    "pos": {
     "x": 76,
     "y": 74
-   }
+   },
+   "short": "Für Giorgio dringt ihr in eine Militärbasis in Key Lento ein und flieht im Hubschrauber vor Jets."
   },
   {
    "id": "m88",
@@ -6786,7 +6895,7 @@
    "chapter": 5,
    "title": "Ein schmutziges Geschäft",
    "sub": "Kapitel 5 · Mission 2/7",
-   "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
+   "text": "Giorgio erklärt im Penthouse seinen Deal: Begnadigung gegen eine Kokainlieferung.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -6841,7 +6950,8 @@
    "pos": {
     "x": 76,
     "y": 74
-   }
+   },
+   "short": "Giorgio erklärt im Penthouse seinen Deal: Begnadigung gegen eine Kokainlieferung."
   },
   {
    "id": "m90",
@@ -6851,7 +6961,7 @@
    "chapter": 5,
    "title": "Auf den Hund gekommen",
    "sub": "Kapitel 5 · Mission 3/7",
-   "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
+   "text": "Lucia schleicht sich auf ein Schiff und entführt den Hund Rocco.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -6911,7 +7021,8 @@
    "pos": {
     "x": 79,
     "y": 78
-   }
+   },
+   "short": "Lucia schleicht sich auf ein Schiff und entführt den Hund Rocco."
   },
   {
    "id": "m89",
@@ -6921,7 +7032,7 @@
    "chapter": 5,
    "title": "VC Baby",
    "sub": "Kapitel 5 · Mission 4/7",
-   "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
+   "text": "Bei Kat setzen die Wehen ein. Lucia lenkt Dardan ab, und ihr rast mit einem Auto aus Giorgios Sammlung ins Krankenhaus.",
    "tips": [
     "Ablehnen beendet die Mission sofort: Mattia springt vom Balkon und bricht sich das Bein.",
     "Pünktlich zur Geburt ankommen gibt eine Wertung über „Profi“."
@@ -6981,7 +7092,8 @@
    "pos": {
     "x": 76,
     "y": 74
-   }
+   },
+   "short": "Bei Kat setzen die Wehen ein. Lucia lenkt Dardan ab, und ihr rast mit einem Auto aus Giorgios Sammlung ins Krankenhaus."
   },
   {
    "id": "m91",
@@ -6991,7 +7103,7 @@
    "chapter": 5,
    "title": "Operation: Savage Glory",
    "sub": "Kapitel 5 · Mission 5/7",
-   "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
+   "text": "Großangriff auf einen Frachter und die Küstenwache: Ihr sprengt eine Brücke und stehlt die Fracht.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
@@ -7054,7 +7166,8 @@
    "pos": {
     "x": 79,
     "y": 78
-   }
+   },
+   "short": "Großangriff auf einen Frachter und die Küstenwache: Ihr sprengt eine Brücke und stehlt die Fracht."
   },
   {
    "id": "m92",
@@ -7064,7 +7177,7 @@
    "chapter": 5,
    "title": "Schutzhaft",
    "sub": "Kapitel 5 · Mission 6/7",
-   "text": "Voraussetzung: „Abes Gebühr bezahlen“: 150.000 $ per BuckMe an Abes Kanzlei überweisen.",
+   "text": "Lucia wird verhaftet. Jason und Lucia kämpfen sich getrennt frei und treffen auf Méndez. Voraussetzung: „Abes Gebühr bezahlen“: 150.000 $ per BuckMe an Abes Kanzlei überweisen.",
    "tips": [
     "⚠️ POINT OF NO RETURN: Danach laufen die letzten beiden Missionen direkt hintereinander. Abes Büro fragt vorher noch einmal, du kannst „Verschieben“ wählen. Jetzt manuell speichern und Offenes erledigen!",
     "Nach dem Ende kehrst du in die freie Welt zurück, im Zustand von vor dieser Mission."
@@ -7129,7 +7242,8 @@
    "pos": {
     "x": 79,
     "y": 76
-   }
+   },
+   "short": "Lucia wird verhaftet. Jason und Lucia kämpfen sich getrennt frei und treffen auf Méndez."
   },
   {
    "id": "m93",
@@ -7139,7 +7253,7 @@
    "chapter": 5,
    "title": "Das Ende des Weges",
    "sub": "Kapitel 5 · Mission 7/7",
-   "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
+   "text": "Das Finale in Key Lento: Ihr holt eine Festplatte aus einem Penthouse. Am Ende entscheidest du über das Schicksal der beiden.",
    "tips": [
     "🎬 ENDE-Entscheidung bei Fleming Key:",
     "„SWIM FOR IT“ (gutes Ende): Lucia springt allein von der Brücke und nimmt den Deal an, Jason geht ins Gefängnis. Beide überleben, Lucia sieht Tommy wieder.",
@@ -7211,7 +7325,8 @@
    "pos": {
     "x": 58,
     "y": 106
-   }
+   },
+   "short": "Das Finale in Key Lento: Ihr holt eine Festplatte aus einem Penthouse. Am Ende entscheidest du über das Schicksal der beiden."
   },
   {
    "id": "v_overview",

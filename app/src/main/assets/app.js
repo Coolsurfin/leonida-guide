@@ -86,13 +86,24 @@
   /* ---------- Rendering ---------- */
   function setTitle(t) { $('#title').textContent = t; $('#backBtn').hidden = stack.length <= 1; }
   function go(fn, arg, push = true) {
+    if (push && stack.length) { const top = stack[stack.length - 1]; top.y = window.scrollY; if (fn === detail) top.last = arg; }
     if (push) stack.push([fn, arg]);
     fn(arg);
     window.scrollTo(0, 0);
   }
+  function restore(top) {
+    top[0](top[1]);
+    const el = top.last && view.querySelector(`.item[data-id="${CSS.escape(top.last)}"]`);
+    if (el) {
+      el.classList.add('lastseen');
+      const r = el.getBoundingClientRect();
+      if (top.y != null && r.top + window.scrollY >= top.y && r.bottom + window.scrollY <= top.y + window.innerHeight) window.scrollTo(0, top.y);
+      else el.scrollIntoView({ block: 'center' });
+    } else window.scrollTo(0, top.y || 0);
+  }
   window.goBack = function () {
     if (q.value) { q.value = ''; renderChips(); if (stack.length) { const [f, a] = stack[stack.length - 1]; f(a); } return true; }
-    if (stack.length > 1) { stack.pop(); const [f, a] = stack[stack.length - 1]; f(a); return true; }
+    if (stack.length > 1) { stack.pop(); restore(stack[stack.length - 1]); return true; }
     return false;
   };
 
@@ -143,6 +154,8 @@
     list.forEach(e => { const g = e.group || ''; (groups[g] = groups[g] || []).push(e); });
     Object.keys(groups).forEach(g => {
       if (g) h += `<h2>${esc(g)}</h2>`;
+      const ch = id === 'missionen' && D.chapters && groups[g][0] && D.chapters[groups[g][0].chapter];
+      if (ch && ch.text) h += (settings.spoilers && groups[g][0].chapter > settings.chapter) ? `<div class="chapsub">Kapitelbeschreibung ist spoilergeschützt.</div>` : `<div class="chapsub">${esc(ch.text)}</div>`;
       h += listHTML(groups[g]);
     });
     view.innerHTML = h;
@@ -183,15 +196,17 @@
     if (!e) return home();
     const c = catOf(e.cat);
     setTitle(c.name);
-    let h = `<div class="detail"><div class="head"><div class="meta">${c.icon} ${esc(c.name)}${e.group ? ' · ' + esc(e.group) : ''}${e.chapter ? ' · Kapitel ' + e.chapter : ''}</div>
+    let h = `<div class="detail"><div class="head"><div class="meta">${c.icon} ${esc(c.name)}${e.group ? ' · ' + esc(e.group) : ''}${e.chapter && e.group !== 'Kapitel ' + e.chapter ? ' · Kapitel ' + e.chapter : ''}</div>
       <h3>${e.num != null ? esc(e.num) + '. ' : ''}${esc(e.title)}</h3>${e.sub ? `<div class="meta">${esc(e.sub)}</div>` : ''}`;
     if (e.check !== false) h += `<button class="btn ${done[e.id] ? 'alt' : ''}" data-chk="${esc(e.id)}">${done[e.id] ? '✓ Erledigt – rückgängig' : 'Als erledigt abhaken'}</button>`;
     h += '</div>';
+    if (e.short) h += `<div class="box shortbox"><b>Worum es geht:</b> ${esc(e.short)}</div>`;
     if (e.status === 'unbestaetigt' || e.status === 'widerspruch')
       h += `<div class="box warnbox">⚠️ ${e.status === 'widerspruch' ? 'Die Quellen widersprechen sich' : 'Unbestätigte Angabe'}${e.note ? ': ' + esc(e.note) : '.'} Bitte im Spiel prüfen.</div>`;
     else if (e.note) h += `<div class="box">${esc(e.note)}</div>`;
     if (e.facts) h += `<div class="box">${Object.keys(e.facts).map(k => `<div><b>${esc(k)}:</b> ${esc(e.facts[k])}</div>`).join('')}</div>`;
-    if (e.text) h += `<p>${esc(e.text)}</p>`;
+    const txt = e.short && e.text && e.text.startsWith(e.short) ? e.text.slice(e.short.length).trim() : e.text;
+    if (txt) h += `<p>${esc(txt)}</p>`;
     if (e.where) h += `<div class="box"><b>📍 Fundort / Ort:</b> ${esc(e.where)}</div>`;
     if (e.steps && e.steps.length) h += `<h2>Lösungsweg</h2><ol>${e.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>`;
     if (e.tips && e.tips.length) h += `<h2>Tipps</h2><ul>${e.tips.map(s => `<li>${esc(s)}</li>`).join('')}</ul>`;

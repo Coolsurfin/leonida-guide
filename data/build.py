@@ -43,6 +43,15 @@ for name, w in WALK.items():
         e['status'] = w['status']; e['note'] = w.get('note', e.get('note'))
     elif w.get('steps'):
         e['status'] = None; e['note'] = 'Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.'
+# ---- Kurzbeschreibung statt Kapiteltext ----
+from part_short import SHORT
+CHAPTERS = {ch: {'name': v[0], 'text': v[1]} for ch, v in C.CH.items()}
+for e in C.E:
+    if e['cat'] != 'missionen': continue
+    chap = CHAPTERS[e['chapter']]['text']
+    rest = e.get('text') if e.get('text') and e.get('text') != chap else ''
+    e['short'] = SHORT[e['title']]
+    e['text'] = e['short'] + (' ' + rest if rest else '')
 # ---- Deutsche Bezeichnungen ----
 import part_de as DE
 NAMES = {**DE.TROPHIES, **DE.MISSIONS}
@@ -62,7 +71,7 @@ def _tr(v):
     if isinstance(v, dict): return {k: _tr(x) for k, x in v.items()}
     return v
 for e in C.E:
-    for k in ('title', 'sub', 'text', 'where', 'steps', 'tips', 'note', 'facts', 'group'):
+    for k in ('title', 'sub', 'text', 'short', 'where', 'steps', 'tips', 'note', 'facts', 'group'):
         if k in e: e[k] = _tr(e[k])
     en = e['title']
     if (e['cat'] == 'missionen' or e['id'].startswith('tr')) and en in NAMES:
@@ -80,7 +89,7 @@ for e in C.E:
     ents.append(e)
 ids = [e['id'] for e in ents]
 assert len(ids) == len(set(ids)), [i for i in ids if ids.count(i) > 1]
-data = {'version': VERSION, 'updated': '22.12.2026', 'updateUrl': URL, 'categories': C.CATS, 'synonyms': C.SYN, 'map': C.MAP, 'sources': C.SOURCES,
+data = {'version': VERSION, 'updated': '22.12.2026', 'updateUrl': URL, 'categories': C.CATS, 'chapters': CHAPTERS, 'synonyms': C.SYN, 'map': C.MAP, 'sources': C.SOURCES,
         'notice': '⚠️ GTA 6 ist erst seit dem 19.11.2026 erhältlich. Viele Guides sind noch im Aufbau, und die Quellen widersprechen sich teilweise. Solche Einträge sind gelb markiert. Alle Texte sind eigene Zusammenfassungen. Bilder, Karten und Videos findest du über die Links in jedem Eintrag.',
         'entries': ents}
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

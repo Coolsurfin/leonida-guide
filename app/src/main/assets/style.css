@@ -64,3 +64,7 @@ select,input[type=url]{background:var(--bg2);color:var(--txt);border:1px solid v
 input[type=url]{max-width:100%;width:100%;margin-top:6px}
 .hl{background:#ff3db455;color:#fff;border-radius:3px}
 .foot{color:var(--mut);font-size:12px;text-align:center;margin-top:24px}
+
+.chapsub{color:var(--muted,#9d96c4);font-size:13px;line-height:1.4;margin:-4px 2px 10px;font-style:italic}
+.shortbox{border-left:3px solid var(--cyan);}
+.item.lastseen{outline:2px solid var(--cyan);outline-offset:-2px;}
