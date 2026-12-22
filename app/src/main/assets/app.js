@@ -93,6 +93,12 @@
   }
   function restore(top) {
     top[0](top[1]);
+    place(top);
+    // nochmal nach dem Neuzeichnen, falls die WebView die Position zurücksetzt
+    const again = () => { if (stack[stack.length - 1] === top && !q.value) place(top); };
+    requestAnimationFrame(again); setTimeout(again, 120);
+  }
+  function place(top) {
     const el = top.last && view.querySelector(`.item[data-id="${CSS.escape(top.last)}"]`);
     if (el) {
       el.classList.add('lastseen');
@@ -116,6 +122,7 @@
       ${e.num != null ? `<span class="num">${esc(e.num)}</span>` : ''}
       <div class="main"><div class="t">${str ? hl(e.title, str) : esc(e.title)}${badges}</div>
       <div class="s">${sp ? 'Spoiler – antippen zum Aufdecken' : esc(e.sub || catOf(e.cat).name)}</div>
+      ${!sp && e.short ? `<div class="d">${esc(e.short)}</div>` : ''}
       ${sp ? `<div class="spoilnote">Kapitel ${e.chapter}</div>` : ''}</div>
       ${c ? `<button class="chk ${done[e.id] ? 'on' : ''}" data-chk="${esc(e.id)}">${done[e.id] ? '✓' : ''}</button>` : ''}
     </div>`;
@@ -138,7 +145,7 @@
     });
     h += `<button class="tile" data-map="1"><span class="em">🗺️</span><b>Karte</b><small>Schematische Übersicht</small></button></div>`;
     if (D.notice) h += `<div class="box warnbox" style="margin-top:14px">${D.notice}</div>`;
-    h += `<div class="foot">Datenstand ${esc(D.updated)} · Version ${D.version}<br>Inoffizieller Fan-Guide, nicht verbunden mit Rockstar Games oder Take-Two.</div>`;
+    h += `<div class="foot">App-Version 1.1 · Datenstand ${esc(D.updated)} · Datenversion ${D.version}<br>Inoffizieller Fan-Guide, nicht verbunden mit Rockstar Games oder Take-Two.</div>`;
     view.innerHTML = h;
   }
 
