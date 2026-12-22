@@ -103,14 +103,14 @@ best('b_v_rare', 'Fahrzeuge', 'Seltenste Fahrzeuge: die 19 Ultra-Luxe-Fahrzeuge'
      tags=VT + ['seltenste', 'selten', 'ultra luxe', 'verpassbar', 'einzigartig'], src=[GIGA_UL])
 best('b_v_early', 'Fahrzeuge', 'Beste Autos am Anfang (gratis)', 'ohne Tracker',
      'Ohne Tracker und gratis mitzunehmen: die drei Emerus-Sondermodelle und Andrew Node’s Thrax (siehe oben). Weitere Tipps:',
-     steps=['Rauls Tempesta: Geschenk von Randy nach „Delivery Day“ (dt. „Liefertag“).', 'Für Raubzüge: Kastenwagen wie Burrito oder Speedo transportieren mehr Beute als Sportwagen (Mein-MMO).',
+     steps=['Rauls Tempesta: Geschenk von Randy nach „Delivery Day“.', 'Für Raubzüge: Kastenwagen wie Burrito oder Speedo transportieren mehr Beute als Sportwagen (Mein-MMO).',
             'Gunrunner Kamacho mit Seilwinde für Geldautomaten-Raub (Leonida Carrier Warehouse, Balsero).'],
      tags=VT + ['anfang', 'gratis', 'kostenlos', 'beste', 'van', 'raub'], src=[GG_SELL, MMO])
 
 # ---------- Geld & Sonstiges ----------
 best('b_money', 'Geld & Sonstiges', 'Beste Geldquellen (Rangliste)', 'bis 205.000 $ pro Raub',
      'GIGA und KeenGamer kommen zur selben Reihenfolge:',
-     steps=['Große Banktresore: bis 205.000 $ (meist 100.000–200.000 $). Ab Yasmanis Mission „That’s Where the Money Is…“ (dt. „Da ist das Geld…“), Ende Kap. 4. 8 Tresore, sofort 4 Sterne.',
+     steps=['Große Banktresore: bis 205.000 $ (meist 100.000–200.000 $). Ab Yasmanis Mission „That’s Where the Money Is…“, Ende Kap. 4. 8 Tresore, sofort 4 Sterne.',
             'Randys Wunschliste: beworben mit 30.000 $+ pro Auto (Kap. 3). Spieler berichten von 6.400–20.600 $ Grundpreis plus Zustandsbonus. Spitze: Granforma Zorrusso 21.250 $ + bis 10.000 $ Bonus.',
             'Kleine Banken: 5.000–45.000 $ (ab „Credit Check“, dt. „Kreditwürdigkeit“).', 'Juweliere: 10.000–25.000 $ (Kap. 3).', 'Pilot Petes Lieferungen: 10.000–20.000 $ (nur Jason, Kap. 4).',
             'Andere Kriminelle ausrauben: 1.000–15.000 $.', 'Demolition Derby in Ambrosia: 3.800–6.300 $ pro Sieg.', 'Jagd für Bret (ab Kap. 2).', 'Gestohlene Autos an Moses: 1.000–5.000 $.'],

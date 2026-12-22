@@ -46,10 +46,17 @@ for name, w in WALK.items():
 # ---- Deutsche Bezeichnungen ----
 import part_de as DE
 NAMES = {**DE.TROPHIES, **DE.MISSIONS}
+NAMES.update({k.replace("'", '’'): v for k, v in NAMES.items() if "'" in k})
+for e in C.E:
+    if e['cat'] == 'missionen':
+        e['tips'] = (e.get('tips') or []) + DE.TIPS.get(e['title'], [])
+        if e['title'] in DE.TIPS: e['src'] = e['src'] + [DE.S_GIGA]
+        e['src'] = e['src'] + [DE.S_RB]
+        if e['title'] in DE.KEEP_EN: e['facts'] = {'Name (dt. Version)': 'bleibt englisch', **(e.get('facts') or {})}
 def _tr(v):
     if isinstance(v, str):
         for en, de in DE.TERMS: v = v.replace(en, de)
-        for en, de in NAMES.items(): v = v.replace('„' + en + '“', '„' + de + '“')
+        for en, de in NAMES.items(): v = v.replace('„' + en + '“', '„' + de + '“').replace('Story: ' + en, 'Story: ' + de)
         return v
     if isinstance(v, list): return [_tr(x) for x in v]
     if isinstance(v, dict): return {k: _tr(x) for k, x in v.items()}

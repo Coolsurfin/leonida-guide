@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "updated": "22.12.2026",
  "updateUrl": "https://raw.githubusercontent.com/Coolsurfin/leonida-guide/main/guide-data.json",
  "categories": [
@@ -544,7 +544,7 @@
    "group": "Kapitel 1",
    "num": 1,
    "chapter": 1,
-   "title": "Prologue",
+   "title": "Prolog",
    "sub": "Kapitel 1 · Mission 1/22",
    "text": "Lucias Vorgeschichte im Gefängnis, mit einer Rückblende auf den Überfall, der sie hinter Gitter gebracht hat.",
    "tips": [
@@ -555,7 +555,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "prologue"
    ],
    "src": [
     {
@@ -581,11 +582,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Prologue",
     "Figur": "Lucia",
     "Startpunkt": "Hamlet Prison",
     "Belohnung / Freischaltung": "keine"
@@ -608,7 +614,7 @@
    "group": "Kapitel 1",
    "num": 2,
    "chapter": 1,
-   "title": "Gone Fishing",
+   "title": "Angeltour",
    "sub": "Kapitel 1 · Mission 2/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
@@ -622,7 +628,8 @@
     "story",
     "kapitel 1",
     "leonida keys",
-    "verpassbar"
+    "verpassbar",
+    "gone fishing"
    ],
    "src": [
     {
@@ -648,11 +655,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Gone Fishing",
     "Figur": "Jason",
     "Auftraggeber": "Cal",
     "Startpunkt": "County Mariana (Leonida Keys)",
@@ -676,7 +688,7 @@
    "group": "Kapitel 1",
    "num": 3,
    "chapter": 1,
-   "title": "Gear Up",
+   "title": "Zu den Waffen",
    "sub": "Kapitel 1 · Mission 3/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
@@ -688,7 +700,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "gear up"
    ],
    "src": [
     {
@@ -714,11 +727,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Gear Up",
     "Figur": "Jason",
     "Auftraggeber": "Jason",
     "Startpunkt": "Ammu-Nation in Key Lento, nahe Jasons Haus",
@@ -740,7 +758,7 @@
    "group": "Kapitel 1",
    "num": 4,
    "chapter": 1,
-   "title": "Just a Scratch",
+   "title": "Nur ein Kratzer",
    "sub": "Kapitel 1 · Mission 4/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -748,7 +766,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "just a scratch"
    ],
    "src": [
     {
@@ -774,11 +793,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Just a Scratch",
     "Figur": "Jason",
     "Auftraggeber": "Jason",
     "Startpunkt": "Key Lento",
@@ -800,7 +824,7 @@
    "group": "Kapitel 1",
    "num": 5,
    "chapter": 1,
-   "title": "Lab Fees",
+   "title": "Laborgebühren",
    "sub": "Kapitel 1 · Mission 5/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
@@ -811,7 +835,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "lab fees"
    ],
    "src": [
     {
@@ -837,11 +862,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Lab Fees",
     "Figur": "Jason",
     "Auftraggeber": "Jason",
     "Startpunkt": "Key Lento",
@@ -866,7 +896,7 @@
    "group": "Kapitel 1",
    "num": 6,
    "chapter": 1,
-   "title": "Unwanted Attention",
+   "title": "Unerwünschte Aufmerksamkeit",
    "sub": "Kapitel 1 · Mission 6/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
@@ -878,7 +908,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "unwanted attention"
    ],
    "src": [
     {
@@ -904,11 +935,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Unwanted Attention",
     "Figur": "Jason",
     "Auftraggeber": "Cal",
     "Startpunkt": "Strand von Key Lento",
@@ -934,9 +970,9 @@
    "group": "Kapitel 1",
    "num": 7,
    "chapter": 1,
-   "title": "Pipework",
+   "title": "Rohre verlegen",
    "sub": "Kapitel 1 · Mission 7/22",
-   "text": "Voraussetzung: „Gear Up“, „Lab Fees“, „Just a Scratch“ und „Unwanted Attention“ sind erledigt.",
+   "text": "Voraussetzung: „Zu den Waffen“, „Laborgebühren“, „Nur ein Kratzer“ und „Unerwünschte Aufmerksamkeit“ sind erledigt.",
    "tips": [
     "Die flirtende Dialogoption hat keine Folgen."
    ],
@@ -945,7 +981,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "pipework"
    ],
    "src": [
     {
@@ -971,11 +1008,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Pipework",
     "Figur": "Jason",
     "Auftraggeber": "Brian / Mandy",
     "Startpunkt": "Key Lento",
@@ -997,18 +1039,20 @@
    "group": "Kapitel 1",
    "num": 8,
    "chapter": 1,
-   "title": "Hey Arnold!",
+   "title": "Hey, Arnold!",
    "sub": "Kapitel 1 · Mission 8/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
-    "Arnold töten oder verschonen: Das Ergebnis ist gleich, er verschwindet dauerhaft."
+    "Arnold töten oder verschonen: Das Ergebnis ist gleich, er verschwindet dauerhaft.",
+    "Tipp (GIGA): Du kannst Arnold vor den Docks aus dem Auto ziehen und töten, dann endet die Mission früher. Verschonen gibt Punkte für „Beherrscht“ im Verbrecherprofil, Töten für „Gewalttätig“. Sonst ändert sich nichts."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "hey arnold!"
    ],
    "src": [
     {
@@ -1034,11 +1078,20 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "GIGA – Komplettlösung (deutsch)",
+     "url": "https://www.giga.de/games/gta-6-komplettloesung-fuer-alle-story-missionen--01M7SNGT6ZP1QV3341Q2EGZCWK"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Hey Arnold!",
     "Figur": "Jason",
     "Auftraggeber": "Brian",
     "Startpunkt": "Poolbar im Süden von Key Lento (nach Brians Anruf)",
@@ -1099,11 +1152,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Jason",
     "Auftraggeber": "Kenton Rees",
     "Startpunkt": "Laden „Island Dreams“, Key Lento",
@@ -1164,11 +1222,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Jason",
     "Auftraggeber": "Cal (die Nachricht kommt von Kyle)",
     "Startpunkt": "Jasons Haus, Key Lento",
@@ -1190,18 +1253,19 @@
    "group": "Kapitel 1",
    "num": 11,
    "chapter": 1,
-   "title": "Coming Home",
+   "title": "Heimkehr",
    "sub": "Kapitel 1 · Mission 11/22",
    "text": "Lucia kommt aus dem Gefängnis. Vorher kannst du optional das Haus vorbereiten. Alles zusammen ergibt die Beziehungswertung 3/4.",
    "tips": [
-    "Am nächsten Morgen ruft Donnie an. Damit geht es weiter mit „Clean Up After Donnie“."
+    "Am nächsten Morgen ruft Donnie an. Damit geht es weiter mit „Verwische Donnies Spuren“."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "coming home"
    ],
    "src": [
     {
@@ -1227,11 +1291,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Coming Home",
     "Figur": "Jason",
     "Auftraggeber": "Lucia",
     "Startpunkt": "Hamlet (Vice-Dale)",
@@ -1257,7 +1326,7 @@
    "group": "Kapitel 1",
    "num": 12,
    "chapter": 1,
-   "title": "Clean Up After Donnie",
+   "title": "Verwische Donnies Spuren",
    "sub": "Kapitel 1 · Mission 12/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -1265,7 +1334,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "clean up after donnie"
    ],
    "src": [
     {
@@ -1291,11 +1361,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Clean Up After Donnie",
     "Figur": "Jason",
     "Auftraggeber": "Donnie (Telefon)",
     "Startpunkt": "Sümpfe im Südwesten von Hamlet",
@@ -1319,12 +1394,12 @@
    "group": "Kapitel 1",
    "num": 13,
    "chapter": 1,
-   "title": "Buck Me",
+   "title": "Buck mich",
    "sub": "Kapitel 1 · Mission 13/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
     "Sparziele schalten Vorteile frei. Käufe über 1.000 $ laufen über BuckMe.",
-    "WICHTIG für später: Vor „Recalibration“ mindestens 5.000 $ aufs Familiensparkonto legen. Bargeld geht beim Kapitelwechsel verloren.",
+    "WICHTIG für später: Vor „Neujustierung“ mindestens 5.000 $ aufs Familiensparkonto legen. Bargeld geht beim Kapitelwechsel verloren.",
     "Schaltet die Apps BuckMe (Bank) und RydeMe frei."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -1332,7 +1407,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "buck me"
    ],
    "src": [
     {
@@ -1358,11 +1434,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Buck Me",
     "Figur": "Jason",
     "Auftraggeber": "Lucia (Telefon)",
     "Startpunkt": "Fleeca-Bank in Key Lento",
@@ -1384,7 +1465,7 @@
    "group": "Kapitel 1",
    "num": 14,
    "chapter": 1,
-   "title": "Down to Earth",
+   "title": "Boden der Tatsachen",
    "sub": "Kapitel 1 · Mission 14/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -1392,7 +1473,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "down to earth"
    ],
    "src": [
     {
@@ -1418,11 +1500,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Down to Earth",
     "Figur": "Jason (mit Lucia)",
     "Auftraggeber": "Brian",
     "Startpunkt": "Büro der Marina in Key Lento",
@@ -1447,7 +1534,7 @@
    "group": "Kapitel 1",
    "num": 15,
    "chapter": 1,
-   "title": "Day Release",
+   "title": "Freigang",
    "sub": "Kapitel 1 · Mission 15/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
@@ -1459,7 +1546,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "day release"
    ],
    "src": [
     {
@@ -1485,11 +1573,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Day Release",
     "Figur": "Jason, teils Lucia",
     "Auftraggeber": "Mattia",
     "Startpunkt": "Bar Rusty Anchor, Key Lento (Getränk beim Barkeeper hinten bestellen)",
@@ -1516,18 +1609,19 @@
    "group": "Kapitel 1",
    "num": 16,
    "chapter": 1,
-   "title": "Clear Skies",
+   "title": "Klarer Himmel",
    "sub": "Kapitel 1 · Mission 16/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
-    "Danach folgt die Mission „Building a Life“. Sie steht nicht in jeder Missionsliste."
+    "Danach folgt die Mission „Ein Leben aufbauen“. Sie steht nicht in jeder Missionsliste."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "clear skies"
    ],
    "src": [
     {
@@ -1553,11 +1647,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Clear Skies",
     "Figur": "Jason",
     "Auftraggeber": "Brian (Telefon), dann Donnie",
     "Startpunkt": "Southwind, County Mariana (Wasserflugzeug am Nachmittag)",
@@ -1583,9 +1682,9 @@
    "group": "Kapitel 1",
    "num": 17,
    "chapter": 1,
-   "title": "Swamped",
+   "title": "Unter aller Sau",
    "sub": "Kapitel 1 · Mission 17/22",
-   "text": "Voraussetzung: „Day Release“, „Clear Skies“ und „Building a Life“ sind erledigt.",
+   "text": "Voraussetzung: „Freigang“, „Klarer Himmel“ und „Ein Leben aufbauen“ sind erledigt.",
    "tips": [
     "Zuhause Lucia von Brians Ruhestand erzählen: empfohlen, das stärkt die Beziehung."
    ],
@@ -1594,7 +1693,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "swamped"
    ],
    "src": [
     {
@@ -1620,11 +1720,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Swamped",
     "Figur": "Jason",
     "Auftraggeber": "Brian",
     "Startpunkt": "Hinterzimmer von Brian’s Marina",
@@ -1649,12 +1754,12 @@
    "group": "Kapitel 1",
    "num": 18,
    "chapter": 1,
-   "title": "Don Gone",
+   "title": "Don ist weg",
    "sub": "Kapitel 1 · Mission 18/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
     "Das optionale „Do one for Donnie“ ist eine Droge. Sie senkt die Gesundheit und erhöht kurz die Ausdauer.",
-    "Danach folgt „Donnie’s Lost Drugs“. Diese Mission steht nicht in jeder Missionsliste.",
+    "Danach folgt „Donnies verlorene Drogen“. Diese Mission steht nicht in jeder Missionsliste.",
     "VERPASSBAR: VOR dem Vernichten des Autos den Kofferraum öffnen. Dort liegt die Unikat-Waffe „Donnie’s H&L .38“."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -1665,7 +1770,8 @@
     "leonida keys",
     "verpassbar",
     "unikat",
-    "waffe"
+    "waffe",
+    "don gone"
    ],
    "src": [
     {
@@ -1691,14 +1797,19 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Don Gone",
     "Figur": "Jason",
     "Auftraggeber": "Brian",
-    "Startpunkt": "Donnies Wohnwagen, Key Lento (startet automatisch nach „Swamped“)",
+    "Startpunkt": "Donnies Wohnwagen, Key Lento (startet automatisch nach „Unter aller Sau“)",
     "Belohnung / Freischaltung": "Unikat-Waffe „Donnie’s H&L .38“"
    },
    "steps": [
@@ -1719,7 +1830,7 @@
    "group": "Kapitel 1",
    "num": 19,
    "chapter": 1,
-   "title": "Recalibration",
+   "title": "Neujustierung",
    "sub": "Kapitel 1 · Mission 19/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
@@ -1732,7 +1843,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "recalibration"
    ],
    "src": [
     {
@@ -1758,11 +1870,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Recalibration",
     "Figur": "Jason",
     "Auftraggeber": "Lucia",
     "Startpunkt": "Jasons Haus, Key Lento (nach Lucias Anruf heimkehren)",
@@ -1787,13 +1904,13 @@
    "group": "Kapitel 1",
    "num": 20,
    "chapter": 1,
-   "title": "Tourist Trap",
+   "title": "Touristenfalle",
    "sub": "Kapitel 1 · Mission 20/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "tips": [
     "Polizisten zu töten schadet hier nicht deinem kriminellen Profil, das ist Teil der Story.",
     "Kentons Tauch-Quests verschwinden vorübergehend. Cals Angeln und die Kingfisher-Verstecke kommen später zurück.",
-    "Spätestens jetzt gilt der Point-of-no-Return-Hinweis aus „Recalibration“.",
+    "Spätestens jetzt gilt der Point-of-no-Return-Hinweis aus „Neujustierung“.",
     "WICHTIG: Bargeld aus Kapitel 1 geht beim Kapitelwechsel verloren. Vorher bis zu 5.000 $ im BuckMe-Familiensparkonto sichern."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -1801,7 +1918,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "tourist trap"
    ],
    "src": [
     {
@@ -1827,11 +1945,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Tourist Trap",
     "Figur": "Jason, dann Lucia",
     "Auftraggeber": "Lucia / Mattia",
     "Startpunkt": "Ganz im Süden von Key Lento (startet automatisch)",
@@ -1856,15 +1979,20 @@
    "group": "Kapitel 1",
    "num": 21,
    "chapter": 1,
-   "title": "Home Sweet Home",
+   "title": "Trautes Heim",
    "sub": "Kapitel 1 · Mission 21/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
+   "tips": [
+    "Tipp (GIGA): Das Foto von Tomás steht im Regal links vom Ausgang.",
+    "VERPASSBAR (GIGA): Andys Jacke bekommst du nur, wenn du Andy anrufst und sie unentdeckt über den nördlichen Weg erreichst (Mandys Haus, Gärten, Laderampe, über den Zaun zur Bootswerft). Meide das Wasser wegen der Polizeiboote."
+   ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "home sweet home"
    ],
    "src": [
     {
@@ -1890,11 +2018,20 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "GIGA – Komplettlösung (deutsch)",
+     "url": "https://www.giga.de/games/gta-6-komplettloesung-fuer-alle-story-missionen--01M7SNGT6ZP1QV3341Q2EGZCWK"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Home Sweet Home",
     "Figur": "Lucia",
     "Auftraggeber": "Lucia",
     "Startpunkt": "Jasons Haus, Key Lento (startet automatisch)",
@@ -1916,7 +2053,7 @@
    "group": "Kapitel 1",
    "num": 22,
    "chapter": 1,
-   "title": "Discharge Time",
+   "title": "Gegen ärztlichen Rat",
    "sub": "Kapitel 1 · Mission 22/22",
    "text": "Jason steht im Mittelpunkt: Schmuggelfahrten und kleinere Jobs in den Leonida Keys. Lucias Geschichte läuft parallel bis zu ihrer Haftentlassung.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -1924,7 +2061,8 @@
     "mission",
     "story",
     "kapitel 1",
-    "leonida keys"
+    "leonida keys",
+    "discharge time"
    ],
    "src": [
     {
@@ -1950,11 +2088,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Leonida Keys",
    "facts": {
+    "Englischer Name": "Discharge Time",
     "Figur": "Lucia, dann Jason",
     "Auftraggeber": "Lucia",
     "Startpunkt": "Vice City Hospital (startet automatisch)",
@@ -1979,9 +2122,9 @@
    "group": "Kapitel 2",
    "num": 23,
    "chapter": 2,
-   "title": "What's in the Bag?",
+   "title": "Was ist in der Tasche?",
    "sub": "Kapitel 2 · Mission 1/13",
-   "text": "Kurzer Auftakt in Kapitel 2. Startet direkt nach „Discharge Time“.",
+   "text": "Kurzer Auftakt in Kapitel 2. Startet direkt nach „Gegen ärztlichen Rat“.",
    "tips": [
     "Die Festplatte aus der Tasche lässt sich noch nicht nutzen, weil die beiden keinen Computer haben."
    ],
@@ -1990,7 +2133,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "what's in the bag?"
    ],
    "src": [
     {
@@ -2016,11 +2160,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "What's in the Bag?",
     "Figur": "Lucia (Jason erholt sich)",
     "Auftraggeber": "Lucia",
     "Startpunkt": "Starlet Motel, County Kelly",
@@ -2041,7 +2190,7 @@
    "group": "Kapitel 2",
    "num": 24,
    "chapter": 2,
-   "title": "Just Moved In",
+   "title": "Frisch eingezogen",
    "sub": "Kapitel 2 · Mission 2/13",
    "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -2049,7 +2198,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "just moved in"
    ],
    "src": [
     {
@@ -2075,11 +2225,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Just Moved In",
     "Figur": "Lucia",
     "Auftraggeber": "Lucia / Jason",
     "Startpunkt": "Starlet Motel",
@@ -2102,9 +2257,9 @@
    "group": "Kapitel 2",
    "num": 25,
    "chapter": 2,
-   "title": "Girls' Trip",
+   "title": "Girls-Trip",
    "sub": "Kapitel 2 · Mission 3/13",
-   "text": "Lucia braucht echte Schmerzmittel für Jason. Voraussetzung: „Just Moved In“ erledigt. Bei PowerPyx heißt die Mission „Girl’s Trip (Find Painkillers)“.",
+   "text": "Lucia braucht echte Schmerzmittel für Jason. Voraussetzung: „Frisch eingezogen“ erledigt. Bei PowerPyx heißt die Mission „Girl’s Trip (Find Painkillers)“.",
    "tips": [
     "Entscheidung in der Waschanlage: Zweimal „Beruhigen“ wählen ist empfohlen. Die Kolts ziehen dann ohne Kampf ab, und du bekommst Profi-Ruf. „Provozieren“ oder Angreifen führt zum Kampf.",
     "Danach das Rolltor per Interaktion hochziehen."
@@ -2114,7 +2269,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "girls' trip"
    ],
    "src": [
     {
@@ -2140,11 +2296,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Girls' Trip",
     "Figur": "Lucia",
     "Auftraggeber": "Vicki",
     "Startpunkt": "Starlet Motel (rosa Suchgebiet)",
@@ -2212,11 +2373,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Lucia",
     "Auftraggeber": "Moses",
     "Startpunkt": "Moses’ Garage, Port Gellhorn. Mit einem Auto hineinfahren.",
@@ -2242,7 +2408,7 @@
    "group": "Kapitel 2",
    "num": 27,
    "chapter": 2,
-   "title": "Ambulance Chaser",
+   "title": "Kranke Jagd",
    "sub": "Kapitel 2 · Mission 5/13",
    "text": "Der Krankenwagen, mit dem Jason und Lucia geflohen sind, muss verschwinden. Süchtige haben ihn entdeckt und fahren damit los.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -2250,7 +2416,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "ambulance chaser"
    ],
    "src": [
     {
@@ -2276,11 +2443,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Ambulance Chaser",
     "Figur": "Lucia",
     "Auftraggeber": "Lucia",
     "Startpunkt": "Scheune östlich vom Starlet Motel. Über die Treppe hinter der Scheune.",
@@ -2304,7 +2476,7 @@
    "group": "Kapitel 2",
    "num": 28,
    "chapter": 2,
-   "title": "Slam Dunk",
+   "title": "Gott sei Dunk",
    "sub": "Kapitel 2 · Mission 6/13",
    "text": "Startet nach einem Anruf von Dunk. Er ruft zweimal an, sobald alle vorherigen Hauptmissionen erledigt sind.",
    "tips": [
@@ -2315,7 +2487,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "slam dunk"
    ],
    "src": [
     {
@@ -2341,11 +2514,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Slam Dunk",
     "Figur": "Lucia",
     "Auftraggeber": "Dunk",
     "Startpunkt": "Dunks Wohnwagen, Port Gellhorn",
@@ -2372,7 +2550,7 @@
    "group": "Kapitel 2",
    "num": 29,
    "chapter": 2,
-   "title": "Daily Driver",
+   "title": "Alltagsfahrer",
    "sub": "Kapitel 2 · Mission 7/13",
    "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
    "tips": [
@@ -2383,7 +2561,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "daily driver"
    ],
    "src": [
     {
@@ -2409,11 +2588,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Daily Driver",
     "Figur": "Lucia",
     "Auftraggeber": "Moses",
     "Startpunkt": "Port Gellhorn. Moses schickt nach „Moses“ ein Foto des ’82 Canis Crawler.",
@@ -2435,9 +2619,9 @@
    "group": "Kapitel 2",
    "num": 30,
    "chapter": 2,
-   "title": "Breakfast Run",
+   "title": "Frühstück to go",
    "sub": "Kapitel 2 · Mission 8/13",
-   "text": "Startet nach Jasons Anruf, etwa einen halben Tag nach „Slam Dunk“.",
+   "text": "Startet nach Jasons Anruf, etwa einen halben Tag nach „Gott sei Dunk“.",
    "tips": [
     "Kleine Offroad-Wege eignen sich gut zum Abschütteln."
    ],
@@ -2446,7 +2630,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "breakfast run"
    ],
    "src": [
     {
@@ -2472,11 +2657,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Breakfast Run",
     "Figur": "Lucia, danach Jason",
     "Auftraggeber": "Jason / Lucia",
     "Startpunkt": "Starlet Motel (Motelsymbol wird pink)",
@@ -2501,7 +2691,7 @@
    "group": "Kapitel 2",
    "num": 31,
    "chapter": 2,
-   "title": "Coffee Break",
+   "title": "Kaffeepause",
    "sub": "Kapitel 2 · Mission 9/13",
    "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
    "tips": [
@@ -2512,7 +2702,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "coffee break"
    ],
    "src": [
     {
@@ -2538,14 +2729,19 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Coffee Break",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Jason / Lucia",
-    "Startpunkt": "Starlet Motel (geht direkt aus „Breakfast Run“ weiter)",
+    "Startpunkt": "Starlet Motel (geht direkt aus „Frühstück to go“ weiter)",
     "Belohnung / Freischaltung": "Freier Wechsel zwischen Jason und Lucia (Steuerkreuz → halten)."
    },
    "steps": [
@@ -2565,7 +2761,7 @@
    "group": "Kapitel 2",
    "num": 32,
    "chapter": 2,
-   "title": "Thrillbillies",
+   "title": "Thrillbillys",
    "sub": "Kapitel 2 · Mission 10/13",
    "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
    "tips": [
@@ -2579,7 +2775,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "thrillbillies"
    ],
    "src": [
     {
@@ -2605,11 +2802,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Thrillbillies",
     "Figur": "Lucia oder Jason",
     "Auftraggeber": "Billy (über Wyman)",
     "Startpunkt": "Thrillbilly Mud Club, County Kelly",
@@ -2632,7 +2834,7 @@
    "group": "Kapitel 2",
    "num": 33,
    "chapter": 2,
-   "title": "Twist Wrist, Smash, Grab",
+   "title": "Losbrettern, plattmachen, ausnehmen",
    "sub": "Kapitel 2 · Mission 11/13",
    "text": "Lucia lebt nach dem Gefängnis mit Fußfessel in Port Gellhorn, baut neue Kontakte auf und begeht kleine Verbrechen. Später stößt Jason wieder zu ihr.",
    "tips": [
@@ -2645,7 +2847,8 @@
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "twist wrist, smash, grab"
    ],
    "src": [
     {
@@ -2671,11 +2874,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Twist Wrist, Smash, Grab",
     "Figur": "Lucia oder Jason",
     "Auftraggeber": "Billy",
     "Startpunkt": "Bank an der markierten Stelle in Port Gellhorn hinsetzen und auf Billy warten",
@@ -2740,11 +2948,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Lucia & Jason",
     "Auftraggeber": "Vicki",
     "Startpunkt": "Strip-Club Delights, Port Gellhorn",
@@ -2768,19 +2981,21 @@
    "group": "Kapitel 2",
    "num": 35,
    "chapter": 2,
-   "title": "Checking Out",
+   "title": "Check-out",
    "sub": "Kapitel 2 · Mission 13/13",
    "text": "Voraussetzung: alle Hauptmissionen von Kapitel 2 erledigt und mindestens 15.000 $. Startet nach dem Anruf über einen Artikel, den Cal geschickt hat.",
    "tips": [
     "POINT OF NO RETURN: Das Starlet Motel ist danach endgültig nicht mehr dein Zuhause. Vorher Offenes in Port Gellhorn erledigen.",
-    "Bekannter Fehler: Stirbst du auf der Motorradfahrt, kann Jason als Ziel verschwinden, und die Polizeisuche bleibt dauerhaft. Dann die Mission neu starten."
+    "Bekannter Fehler: Stirbst du auf der Motorradfahrt, kann Jason als Ziel verschwinden, und die Polizeisuche bleibt dauerhaft. Dann die Mission neu starten.",
+    "Vor dem Point of no Return (GIGA): 15.000 $ bereithalten. Im Motel liegen 3 Sammelkarten (Toilette bei der Rezeption, Waschmaschine, Kühlschrank in der Kantine) und 2 Magazine. Zahle Linda die 900 $, sonst ist Lucias Kette für immer weg. Ab Kapitel 3 sind die Motelbewohner verschwunden und das Motel bleibt verschlossen."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 2",
-    "port gellhorn"
+    "port gellhorn",
+    "checking out"
    ],
    "src": [
     {
@@ -2806,11 +3021,20 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "GIGA – Komplettlösung (deutsch)",
+     "url": "https://www.giga.de/games/gta-6-komplettloesung-fuer-alle-story-missionen--01M7SNGT6ZP1QV3341Q2EGZCWK"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Port Gellhorn",
    "facts": {
+    "Englischer Name": "Checking Out",
     "Figur": "Jason, dann Lucia",
     "Auftraggeber": "Jason & Lucia",
     "Startpunkt": "Starlet Motel. Ins Zimmer gehen und mit der Badezimmertür interagieren.",
@@ -2872,11 +3096,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Rund um den Club Jack of Hearts, Crosstown (startet automatisch)",
@@ -2900,13 +3129,14 @@
    "group": "Kapitel 3",
    "num": 37,
    "chapter": 3,
-   "title": "Dealer's Choice",
+   "title": "Dealerempfehlung",
    "sub": "Kapitel 3 · Mission 2/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
     "Gestreckte Ware: Der Käufer merkt es eventuell. Dann kannst du den halben Preis anbieten oder Ware und Geld zurückgeben.",
     "Reine Ware: Der Käufer zahlt ohne Probleme.",
-    "Eine gewaltfreie Lösung bringt Profi-Bonus."
+    "Eine gewaltfreie Lösung bringt Profi-Bonus.",
+    "Entscheidung laut deutschen Videoguides: „Pur oder Babypuder“, die Wahl hat Folgen."
    ],
    "status": "widerspruch",
    "note": "Bei der Belohnung widerspricht sich die Quelle selbst.",
@@ -2914,7 +3144,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "dealer's choice"
    ],
    "src": [
     {
@@ -2940,11 +3171,20 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "GIGA – Komplettlösung (deutsch)",
+     "url": "https://www.giga.de/games/gta-6-komplettloesung-fuer-alle-story-missionen--01M7SNGT6ZP1QV3341Q2EGZCWK"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Dealer's Choice",
     "Figur": "Jason",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Aufnahmekabine im Jack of Hearts, Crosstown",
@@ -2968,7 +3208,7 @@
    "group": "Kapitel 3",
    "num": 38,
    "chapter": 3,
-   "title": "Dubious Provenance",
+   "title": "Dubiose Herkunft",
    "sub": "Kapitel 3 · Mission 3/26",
    "text": "Die Mission hat 3 Teile. Teil 2 und 3 startest du über das optionale Ziel „Halifax anrufen“.",
    "tips": [
@@ -2980,7 +3220,8 @@
     "story",
     "kapitel 3",
     "vice city",
-    "verpassbar"
+    "verpassbar",
+    "dubious provenance"
    ],
    "src": [
     {
@@ -3006,11 +3247,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Dubious Provenance",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Halifax (Antiquitätenladen)",
     "Startpunkt": "Antiquitätenladen, Vice City",
@@ -3036,7 +3282,7 @@
    "group": "Kapitel 3",
    "num": 39,
    "chapter": 3,
-   "title": "Mami Knows Best",
+   "title": "Mami weiß es am besten",
    "sub": "Kapitel 3 · Mission 4/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -3044,7 +3290,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "mami knows best"
    ],
    "src": [
     {
@@ -3070,11 +3317,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Mami Knows Best",
     "Figur": "Lucia",
     "Auftraggeber": "Mia Caminos",
     "Startpunkt": "Peacock Bay",
@@ -3097,7 +3349,7 @@
    "group": "Kapitel 3",
    "num": 40,
    "chapter": 3,
-   "title": "Here, Kitty, Kitty",
+   "title": "Hier, Katzi, Katzi!",
    "sub": "Kapitel 3 · Mission 5/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -3105,7 +3357,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "here, kitty, kitty"
    ],
    "src": [
     {
@@ -3131,11 +3384,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Here, Kitty, Kitty",
     "Figur": "Jason",
     "Auftraggeber": "Tyrone",
     "Startpunkt": "Apartmentanlage in La Perle",
@@ -3201,11 +3459,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Jason",
     "Auftraggeber": "Tyrone",
     "Startpunkt": "Diner außerhalb von Grayson („Spin On This“)",
@@ -3269,6 +3532,10 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
@@ -3276,7 +3543,7 @@
    "facts": {
     "Figur": "Jason",
     "Auftraggeber": "Tyrone",
-    "Startpunkt": "Vice City, nach „Here, Kitty, Kitty“",
+    "Startpunkt": "Vice City, nach „Hier, Katzi, Katzi!“",
     "Belohnung / Freischaltung": "2.000–2.500 $ pro Labor (BuckMe)"
    },
    "steps": [
@@ -3330,11 +3597,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Jason",
     "Auftraggeber": "Boobie",
     "Startpunkt": "Jack of Hearts, Crosstown",
@@ -3358,7 +3630,7 @@
    "group": "Kapitel 3",
    "num": 44,
    "chapter": 3,
-   "title": "Meet the Heders",
+   "title": "Triff die Heders",
    "sub": "Kapitel 3 · Mission 9/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -3372,7 +3644,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "meet the heders"
    ],
    "src": [
     {
@@ -3398,11 +3671,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Meet the Heders",
     "Figur": "Lucia & Jason (Wechsel)",
     "Auftraggeber": "Brian",
     "Startpunkt": "Bayside: Kleidertasche im Schlafzimmer (vorher muss Cal da gewesen sein)",
@@ -3427,7 +3705,7 @@
    "group": "Kapitel 3",
    "num": 45,
    "chapter": 3,
-   "title": "Car Service",
+   "title": "Fahrdienst",
    "sub": "Kapitel 3 · Mission 10/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -3440,7 +3718,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "car service"
    ],
    "src": [
     {
@@ -3466,11 +3745,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Car Service",
     "Figur": "Lucia",
     "Auftraggeber": "Raul",
     "Startpunkt": "Chop-Shop in Salton",
@@ -3493,7 +3777,7 @@
    "group": "Kapitel 3",
    "num": 46,
    "chapter": 3,
-   "title": "Top Billing",
+   "title": "Headliner",
    "sub": "Kapitel 3 · Mission 11/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -3501,7 +3785,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "top billing"
    ],
    "src": [
     {
@@ -3527,11 +3812,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Top Billing",
     "Figur": "Lucia & Jason",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Jack of Hearts, Crosstown",
@@ -3555,7 +3845,7 @@
    "group": "Kapitel 3",
    "num": 47,
    "chapter": 3,
-   "title": "First Impressions",
+   "title": "Erste Eindrücke",
    "sub": "Kapitel 3 · Mission 12/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -3566,7 +3856,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "first impressions"
    ],
    "src": [
     {
@@ -3592,11 +3883,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "First Impressions",
     "Figur": "Lucia & Jason",
     "Auftraggeber": "Raul",
     "Startpunkt": "Waxman Island (Code am Garagenpanel: 2404)",
@@ -3621,7 +3917,7 @@
    "group": "Kapitel 3",
    "num": 48,
    "chapter": 3,
-   "title": "Crosstown Traffic",
+   "title": "Quer durch die Stadt",
    "sub": "Kapitel 3 · Mission 13/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -3634,7 +3930,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "crosstown traffic"
    ],
    "src": [
     {
@@ -3660,11 +3957,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Crosstown Traffic",
     "Figur": "Lucia oder Jason",
     "Auftraggeber": "Raul",
     "Startpunkt": "Lucia: Courtyard Bar (Raul). Jason: Bootswerft La Perle (Karim).",
@@ -3688,7 +3990,7 @@
    "group": "Kapitel 3",
    "num": 49,
    "chapter": 3,
-   "title": "Credit Check",
+   "title": "Kreditwürdigkeit",
    "sub": "Kapitel 3 · Mission 14/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -3701,7 +4003,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "credit check"
    ],
    "src": [
     {
@@ -3727,11 +4030,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Credit Check",
     "Figur": "Lucia & Jason",
     "Auftraggeber": "Raul",
     "Startpunkt": "Gegensprechanlage nahe Vice Vinyl, Crosstown",
@@ -3755,7 +4063,7 @@
    "group": "Kapitel 3",
    "num": 50,
    "chapter": 3,
-   "title": "Steal the Zorruso for Randy",
+   "title": "Stiehl den Zorrusso für Randy",
    "sub": "Kapitel 3 · Mission 15/26",
    "text": "Bei PowerPyx heißt die Mission „Clonin’ Keys, Makin’ Gs (Steal the Zorrusso for Randy)“.",
    "tips": [
@@ -3767,7 +4075,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "steal the zorruso for randy"
    ],
    "src": [
     {
@@ -3793,11 +4102,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Steal the Zorruso for Randy",
     "Figur": "Lucia oder Jason",
     "Auftraggeber": "Randy",
     "Startpunkt": "Garage der Hathaway Apartments, Ocean Beach",
@@ -3855,11 +4169,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Jason",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Jack of Hearts, Crosstown",
@@ -3917,11 +4236,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Lucia (folgt Jason)",
     "Auftraggeber": "Raul",
     "Startpunkt": "Bank in Tequesta",
@@ -3943,7 +4267,7 @@
    "group": "Kapitel 3",
    "num": 53,
    "chapter": 3,
-   "title": "Security Expert",
+   "title": "Sicherheitsexpertin",
    "sub": "Kapitel 3 · Mission 18/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -3954,7 +4278,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "security expert"
    ],
    "src": [
     {
@@ -3980,11 +4305,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Security Expert",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Raul",
     "Startpunkt": "Waning Sands, County Leonard (startet automatisch)",
@@ -4007,7 +4337,7 @@
    "group": "Kapitel 3",
    "num": 54,
    "chapter": 3,
-   "title": "Company Property",
+   "title": "Firmeneigentum",
    "sub": "Kapitel 3 · Mission 19/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -4020,7 +4350,8 @@
     "story",
     "kapitel 3",
     "vice city",
-    "verpassbar"
+    "verpassbar",
+    "company property"
    ],
    "src": [
     {
@@ -4046,15 +4377,20 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Company Property",
     "Figur": "Jason & Lucia (Wechsel)",
     "Auftraggeber": "Brian",
     "Startpunkt": "Skeeter’s Bar, Hamlet",
-    "Belohnung / Freischaltung": "Wie viel Fracht du rettest, bestimmt die Zahl der Sprengladungen in „Hidden Charges“"
+    "Belohnung / Freischaltung": "Wie viel Fracht du rettest, bestimmt die Zahl der Sprengladungen in „Explosiver Empfang“"
    },
    "steps": [
     "Brian zur südlichen Flugpiste folgen.",
@@ -4074,7 +4410,7 @@
    "group": "Kapitel 3",
    "num": 55,
    "chapter": 3,
-   "title": "Safe Word",
+   "title": "Safeword",
    "sub": "Kapitel 3 · Mission 20/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -4089,7 +4425,8 @@
     "kapitel 3",
     "vice city",
     "verpassbar",
-    "unikat"
+    "unikat",
+    "safe word"
    ],
    "src": [
     {
@@ -4115,11 +4452,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Safe Word",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Nicole",
     "Startpunkt": "Rauls Gelände in Stockyard",
@@ -4145,7 +4487,7 @@
    "group": "Kapitel 3",
    "num": 56,
    "chapter": 3,
-   "title": "The Missing Link",
+   "title": "Das fehlende Puzzleteil",
    "sub": "Kapitel 3 · Mission 21/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
@@ -4159,7 +4501,8 @@
     "kapitel 3",
     "vice city",
     "verpassbar",
-    "unikat"
+    "unikat",
+    "the missing link"
    ],
    "src": [
     {
@@ -4185,11 +4528,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "The Missing Link",
     "Figur": "Lucia",
     "Auftraggeber": "Andrea",
     "Startpunkt": "Sloppy Molly’s, Watson Bay",
@@ -4249,11 +4597,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Lucia (fährt und kämpft), Jason (Flucht)",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Crosstown",
@@ -4275,19 +4628,20 @@
    "group": "Kapitel 3",
    "num": 58,
    "chapter": 3,
-   "title": "Hidden Charges",
+   "title": "Explosiver Empfang",
    "sub": "Kapitel 3 · Mission 23/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "tips": [
     "Beide Figuren gleichzeitig Ladungen setzen lassen: schneller und Beziehungsbonus.",
-    "Wie viele Ladungen du hast, hängt von der geretteten Fracht in „Company Property“ ab."
+    "Wie viele Ladungen du hast, hängt von der geretteten Fracht in „Firmeneigentum“ ab."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "hidden charges"
    ],
    "src": [
     {
@@ -4313,11 +4667,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Hidden Charges",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Karim",
     "Startpunkt": "Planungsraum in Stockyard",
@@ -4341,7 +4700,7 @@
    "group": "Kapitel 3",
    "num": 59,
    "chapter": 3,
-   "title": "Bricked Up",
+   "title": "Ziegelhagel",
    "sub": "Kapitel 3 · Mission 24/26",
    "text": "Jason und Lucia ziehen gemeinsam nach Vice City: Drogendeals, Autodiebstähle, Banküberfälle. Das Kapitel endet mit einem großen Kartell-Coup.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -4349,7 +4708,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "bricked up"
    ],
    "src": [
     {
@@ -4375,11 +4735,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Bricked Up",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Boobie",
     "Startpunkt": "Bayside",
@@ -4439,11 +4804,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Lucia",
     "Auftraggeber": "Mia",
     "Startpunkt": "Notiz an Mias Bürotür, Hamlet",
@@ -4470,7 +4840,7 @@
    "group": "Kapitel 3",
    "num": 61,
    "chapter": 3,
-   "title": "The Cartel Heist",
+   "title": "Der Kartellüberfall",
    "sub": "Kapitel 3 · Mission 26/26",
    "text": "Großer Coup auf die Sinfrontera National Bank. Voraussetzung: alle anderen Hauptmissionen von Kapitel 3. Vorher manuell speichern!",
    "tips": [
@@ -4482,7 +4852,8 @@
     "mission",
     "story",
     "kapitel 3",
-    "vice city"
+    "vice city",
+    "the cartel heist"
    ],
    "src": [
     {
@@ -4508,11 +4879,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "The Cartel Heist",
     "Figur": "Lucia & Jason",
     "Auftraggeber": "Raul",
     "Startpunkt": "Planungsraum in Stockyard",
@@ -4575,11 +4951,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Jason / Lucia (Valentina)",
     "Startpunkt": "Wohnung in Bayside, oder direkt zum Y Hotel",
@@ -4602,7 +4983,7 @@
    "group": "Kapitel 4",
    "num": 63,
    "chapter": 4,
-   "title": "Another Life",
+   "title": "Ein anderes Leben",
    "sub": "Kapitel 4 · Mission 2/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -4610,7 +4991,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "another life"
    ],
    "src": [
     {
@@ -4636,11 +5018,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Another Life",
     "Figur": "Lucia (Rückblende)",
     "Auftraggeber": "Lucia",
     "Startpunkt": "Washington Beach, Vice Beach (direkt nach „Ocean Beach“)",
@@ -4664,9 +5051,9 @@
    "group": "Kapitel 4",
    "num": 64,
    "chapter": 4,
-   "title": "Company Cars",
+   "title": "Firmenwagen",
    "sub": "Kapitel 4 · Mission 3/25",
-   "text": "Voraussetzung: „Pool Day“. Den Weg zum Autohaus übernimmt der kostenlose Fahrdienst des Hotels.",
+   "text": "Voraussetzung: „Pooltag“. Den Weg zum Autohaus übernimmt der kostenlose Fahrdienst des Hotels.",
    "tips": [
     "Laut PowerPyx hat der Pfister Comet S2 die besten Grundwerte. Für Lucia gleicht ein Truck oder SUV das Paar aus.",
     "Schäden sind egal, die Autos gehören euch. Ihr könnt sie tunen oder verkaufen.",
@@ -4680,7 +5067,8 @@
     "ocean beach",
     "auto",
     "bestes auto",
-    "comet"
+    "comet",
+    "company cars"
    ],
    "src": [
     {
@@ -4706,11 +5094,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Company Cars",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Santino (Concierge)",
     "Startpunkt": "Lobby des Y Hotel. Ein Schloss-Symbol ist normal, du kannst trotzdem mit ihm reden.",
@@ -4734,7 +5127,7 @@
    "group": "Kapitel 4",
    "num": 65,
    "chapter": 4,
-   "title": "Lawyer Up",
+   "title": "Ein Anwalt muss her",
    "sub": "Kapitel 4 · Mission 4/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -4742,7 +5135,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "lawyer up"
    ],
    "src": [
     {
@@ -4768,11 +5162,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Lawyer Up",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Valentina",
     "Startpunkt": "Abes Kanzlei, Downtown",
@@ -4793,7 +5192,7 @@
    "group": "Kapitel 4",
    "num": 66,
    "chapter": 4,
-   "title": "Heavy Lifting",
+   "title": "Schwerstarbeit",
    "sub": "Kapitel 4 · Mission 5/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -4801,7 +5200,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "heavy lifting"
    ],
    "src": [
     {
@@ -4827,11 +5227,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Heavy Lifting",
     "Figur": "Jason & Lucia (Wechsel)",
     "Auftraggeber": "Raul",
     "Startpunkt": "Lagerraum in Crosstown (Festplatte holen, dann den Aufzug nach oben)",
@@ -4859,7 +5264,7 @@
    "group": "Kapitel 4",
    "num": 67,
    "chapter": 4,
-   "title": "Party Hard",
+   "title": "Wilde Party",
    "sub": "Kapitel 4 · Mission 6/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
@@ -4870,7 +5275,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "party hard"
    ],
    "src": [
     {
@@ -4896,11 +5302,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Party Hard",
     "Figur": "Jason & Lucia (Wechsel)",
     "Auftraggeber": "Valentina",
     "Startpunkt": "Flughafen VCIA",
@@ -4963,11 +5374,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Lucia (Fotos, Motorrad), Jason (Hubschrauber)",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Tequesta",
@@ -4992,11 +5408,11 @@
    "group": "Kapitel 4",
    "num": 69,
    "chapter": 4,
-   "title": "Making Gainz",
+   "title": "Alles für die Gainz",
    "sub": "Kapitel 4 · Mission 8/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
-    "ACHTUNG: Danach dürfen Jason und Lucia bis „VCIA Takedown“ nicht zusammen in der Öffentlichkeit sein, nur im Hotelzimmer. Vorher eventuell andere gemeinsame Aktivitäten erledigen.",
+    "ACHTUNG: Danach dürfen Jason und Lucia bis „VCIA-Showdown“ nicht zusammen in der Öffentlichkeit sein, nur im Hotelzimmer. Vorher eventuell andere gemeinsame Aktivitäten erledigen.",
     "Steroide: Standard ist Ablehnen. Annehmen verändert Lucias Körper für den Rest des Spiels."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -5004,7 +5420,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "making gainz"
    ],
    "src": [
     {
@@ -5030,14 +5447,19 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Making Gainz",
     "Figur": "Lucia",
     "Auftraggeber": "Raul",
-    "Startpunkt": "Ajax Gym, danach Planungsraum Stockyard. Raul ruft ein paar Spieltage nach „Heavy Lifting“ an.",
+    "Startpunkt": "Ajax Gym, danach Planungsraum Stockyard. Raul ruft ein paar Spieltage nach „Schwerstarbeit“ an.",
     "Belohnung / Freischaltung": "Zugang zu Kordells Trauma Floor"
    },
    "steps": [
@@ -5058,7 +5480,7 @@
    "group": "Kapitel 4",
    "num": 70,
    "chapter": 4,
-   "title": "Too Much Baggage",
+   "title": "Übergepäck",
    "sub": "Kapitel 4 · Mission 9/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -5066,7 +5488,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "too much baggage"
    ],
    "src": [
     {
@@ -5092,11 +5515,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Too Much Baggage",
     "Figur": "Jason",
     "Auftraggeber": "Andrea",
     "Startpunkt": "Flughafen VCIA",
@@ -5122,7 +5550,7 @@
    "group": "Kapitel 4",
    "num": 71,
    "chapter": 4,
-   "title": "Watch It",
+   "title": "Die Uhr tickt",
    "sub": "Kapitel 4 · Mission 10/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -5130,7 +5558,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "watch it"
    ],
    "src": [
     {
@@ -5156,11 +5585,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Watch It",
     "Figur": "Jason",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Laden auf Washington Island, Vice Beach (oben zu Dre’Quan)",
@@ -5185,7 +5619,7 @@
    "group": "Kapitel 4",
    "num": 72,
    "chapter": 4,
-   "title": "Amateur Hour",
+   "title": "Schäferstündchen",
    "sub": "Kapitel 4 · Mission 11/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -5193,7 +5627,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "amateur hour"
    ],
    "src": [
     {
@@ -5219,14 +5654,19 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Amateur Hour",
     "Figur": "Lucia",
     "Auftraggeber": "Francisco („Cisco“)",
-    "Startpunkt": "Trauma Floor im Ajax Gym (nach „Blood Sweat and Gear“)",
+    "Startpunkt": "Trauma Floor im Ajax Gym (nach „Blut, Schweiß und Training“)",
     "Belohnung / Freischaltung": "1.000 $"
    },
    "steps": [
@@ -5247,7 +5687,7 @@
    "group": "Kapitel 4",
    "num": 73,
    "chapter": 4,
-   "title": "Cash Injections",
+   "title": "Geldspritzen",
    "sub": "Kapitel 4 · Mission 12/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -5255,7 +5695,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "cash injections"
    ],
    "src": [
     {
@@ -5281,11 +5722,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Cash Injections",
     "Figur": "Lucia",
     "Auftraggeber": "Nate",
     "Startpunkt": "Muscle Beach, Ocean Beach (Nate anrufen oder auf seinen Anruf warten)",
@@ -5310,15 +5756,16 @@
    "group": "Kapitel 4",
    "num": 74,
    "chapter": 4,
-   "title": "Dirty Work",
+   "title": "Schmutzige Spielchen",
    "sub": "Kapitel 4 · Mission 13/25",
-   "text": "Voraussetzung: „Too Much Baggage“ und „Cash Injections“.",
+   "text": "Voraussetzung: „Übergepäck“ und „Geldspritzen“.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "dirty work"
    ],
    "src": [
     {
@@ -5344,11 +5791,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Dirty Work",
     "Figur": "Jason & Lucia (Wechsel)",
     "Auftraggeber": "Andrea",
     "Startpunkt": "Planungsraum Stockyard",
@@ -5373,7 +5825,7 @@
    "group": "Kapitel 4",
    "num": 75,
    "chapter": 4,
-   "title": "Adventures in Babysitting",
+   "title": "Nanny für eine Nacht",
    "sub": "Kapitel 4 · Mission 14/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
@@ -5385,7 +5837,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "adventures in babysitting"
    ],
    "src": [
     {
@@ -5411,11 +5864,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Adventures in Babysitting",
     "Figur": "Jason",
     "Auftraggeber": "Andrés",
     "Startpunkt": "Andrés’ Haus, Starfish Island (Paulo nach hinten folgen)",
@@ -5444,15 +5902,16 @@
    "group": "Kapitel 4",
    "num": 76,
    "chapter": 4,
-   "title": "Fresh Evidence",
+   "title": "Beweissicherung",
    "sub": "Kapitel 4 · Mission 15/25",
-   "text": "Voraussetzung: „Watch It“ und „Adventures in Babysitting“. Einbruch in Dante Freshs Villa auf Starfish Island.",
+   "text": "Voraussetzung: „Die Uhr tickt“ und „Nanny für eine Nacht“. Einbruch in Dante Freshs Villa auf Starfish Island.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "fresh evidence"
    ],
    "src": [
     {
@@ -5478,11 +5937,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Fresh Evidence",
     "Figur": "Jason",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Dre’Quans Büro im Jack of Hearts, Crosstown",
@@ -5511,18 +5975,19 @@
    "group": "Kapitel 4",
    "num": 77,
    "chapter": 4,
-   "title": "Child's Play",
+   "title": "Kinderspiel",
    "sub": "Kapitel 4 · Mission 16/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
-    "Die Karte zeigt ein Zeitlimit. Laut PowerPyx wird die Mission erzwungen, sobald die anderen Missionen vor „Power Play“ erledigt sind."
+    "Die Karte zeigt ein Zeitlimit. Laut PowerPyx wird die Mission erzwungen, sobald die anderen Missionen vor „Machtspiel“ erledigt sind."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "child's play"
    ],
    "src": [
     {
@@ -5548,11 +6013,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Child's Play",
     "Figur": "Lucia & Jason (Wechsel)",
     "Auftraggeber": "Andrés",
     "Startpunkt": "Megamundo-Zentrale, Downtown",
@@ -5581,7 +6051,7 @@
    "group": "Kapitel 4",
    "num": 78,
    "chapter": 4,
-   "title": "Power Play",
+   "title": "Machtspiel",
    "sub": "Kapitel 4 · Mission 17/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -5589,7 +6059,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "power play"
    ],
    "src": [
     {
@@ -5615,11 +6086,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Power Play",
     "Figur": "Lucia, dann Jason",
     "Auftraggeber": "Kordell",
     "Startpunkt": "Kordells Basis in Salton",
@@ -5647,7 +6123,7 @@
    "group": "Kapitel 4",
    "num": 79,
    "chapter": 4,
-   "title": "Close Surveillance",
+   "title": "Unter Beobachtung",
    "sub": "Kapitel 4 · Mission 18/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
@@ -5659,7 +6135,8 @@
     "story",
     "kapitel 4",
     "ocean beach",
-    "verpassbar"
+    "verpassbar",
+    "close surveillance"
    ],
    "src": [
     {
@@ -5685,11 +6162,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Close Surveillance",
     "Figur": "Jason (Drohne)",
     "Auftraggeber": "Karim",
     "Startpunkt": "Oberstes Parkdeck in Ocean Beach, an Karims Van",
@@ -5717,7 +6199,7 @@
    "group": "Kapitel 4",
    "num": 80,
    "chapter": 4,
-   "title": "Delivery Method",
+   "title": "Projekt Lieferung",
    "sub": "Kapitel 4 · Mission 19/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
@@ -5730,7 +6212,8 @@
     "story",
     "kapitel 4",
     "ocean beach",
-    "verpassbar"
+    "verpassbar",
+    "delivery method"
    ],
    "src": [
     {
@@ -5756,11 +6239,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Delivery Method",
     "Figur": "Jason",
     "Auftraggeber": "Andrea",
     "Startpunkt": "Planungsraum, Crosstown",
@@ -5785,7 +6273,7 @@
    "group": "Kapitel 4",
    "num": 81,
    "chapter": 4,
-   "title": "Team Building",
+   "title": "Teambuilding",
    "sub": "Kapitel 4 · Mission 20/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -5793,7 +6281,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "team building"
    ],
    "src": [
     {
@@ -5819,11 +6308,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Team Building",
     "Figur": "Lucia",
     "Auftraggeber": "Kordell",
     "Startpunkt": "Ajax Gym, Washington Beach",
@@ -5846,7 +6340,7 @@
    "group": "Kapitel 4",
    "num": 82,
    "chapter": 4,
-   "title": "Fully Catered",
+   "title": "Cateringservice",
    "sub": "Kapitel 4 · Mission 21/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
@@ -5857,7 +6351,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "fully catered"
    ],
    "src": [
     {
@@ -5883,11 +6378,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Fully Catered",
     "Figur": "Lucia oder Jason",
     "Auftraggeber": "Raul",
     "Startpunkt": "Flughafen VCIA",
@@ -5912,7 +6412,7 @@
    "chapter": 4,
    "title": "Headliners",
    "sub": "Kapitel 4 · Mission 22/25",
-   "text": "Voraussetzung: alle anderen Hauptmissionen von Kapitel 4 vor „VCIA Takedown“.",
+   "text": "Voraussetzung: alle anderen Hauptmissionen von Kapitel 4 vor „VCIA-Showdown“.",
    "tips": [
     "VIP-Wahl laut PowerPyx: die Gruppe von Donatello Lambrinis Assistent (viele Follower), die Game Developers (höchstes Angebot) und KD (viele Follower).",
     "Rauswerfen: am besten die Game Developers, sie gehen ohne Ärger.",
@@ -5949,11 +6449,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Lucia & Jason (Wechsel)",
     "Auftraggeber": "Dre’Quan",
     "Startpunkt": "Club VYB, Washington Beach",
@@ -5981,7 +6486,7 @@
    "group": "Kapitel 4",
    "num": 84,
    "chapter": 4,
-   "title": "VCIA Takedown",
+   "title": "VCIA-Showdown",
    "sub": "Kapitel 4 · Mission 23/25",
    "text": "Großer Flughafen-Coup. Voraussetzung: alle Vorbereitungen inklusive „Headliners“. Vorher manuell speichern!",
    "tips": [
@@ -5996,7 +6501,8 @@
     "verpassbar",
     "heist",
     "coup",
-    "unikat"
+    "unikat",
+    "vcia takedown"
    ],
    "src": [
     {
@@ -6022,11 +6528,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "VCIA Takedown",
     "Figur": "Lucia & Jason (Wechsel)",
     "Auftraggeber": "Raul",
     "Startpunkt": "Planungsraum",
@@ -6057,7 +6568,7 @@
    "group": "Kapitel 4",
    "num": 85,
    "chapter": 4,
-   "title": "Sunset",
+   "title": "Sonnenuntergang",
    "sub": "Kapitel 4 · Mission 24/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
@@ -6068,7 +6579,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "sunset"
    ],
    "src": [
     {
@@ -6094,11 +6606,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Sunset",
     "Figur": "Jason & Lucia (Wechsel)",
     "Auftraggeber": "Jason / Lucia (Nachricht)",
     "Startpunkt": "Rezeption des Y Hotel (nicht Santinos Tisch)",
@@ -6121,7 +6638,7 @@
    "group": "Kapitel 4",
    "num": 86,
    "chapter": 4,
-   "title": "Starting from Zero",
+   "title": "Alles auf Null",
    "sub": "Kapitel 4 · Mission 25/25",
    "text": "Operationen rund um Ocean Beach: Sicherheitsjobs, verdeckte Aufträge, Lieferungen, bis hin zu einer großen Konfrontation am Ende.",
    "tips": [
@@ -6132,7 +6649,8 @@
     "mission",
     "story",
     "kapitel 4",
-    "ocean beach"
+    "ocean beach",
+    "starting from zero"
    ],
    "src": [
     {
@@ -6158,14 +6676,19 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Ocean Beach",
    "facts": {
+    "Englischer Name": "Starting from Zero",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Jason / Lucia",
-    "Startpunkt": "Schrottplatz in Southside (direkt nach „Sunset“)",
+    "Startpunkt": "Schrottplatz in Southside (direkt nach „Sonnenuntergang“)",
     "Belohnung / Freischaltung": "Trophäe „Top of the World, Ma“"
    },
    "steps": [
@@ -6186,7 +6709,7 @@
    "group": "Kapitel 5",
    "num": 87,
    "chapter": 5,
-   "title": "Bird in the Hand",
+   "title": "Ausgeflogen",
    "sub": "Kapitel 5 · Mission 1/7",
    "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
    "tips": [
@@ -6198,7 +6721,8 @@
     "story",
     "kapitel 5",
     "vice city",
-    "verpassbar"
+    "verpassbar",
+    "bird in the hand"
    ],
    "src": [
     {
@@ -6224,11 +6748,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Bird in the Hand",
     "Figur": "Jason & Lucia (Wechsel)",
     "Auftraggeber": "Giorgio",
     "Startpunkt": "Penthouse in Tequesta Retreat",
@@ -6255,7 +6784,7 @@
    "group": "Kapitel 5",
    "num": 88,
    "chapter": 5,
-   "title": "Taking Liberties",
+   "title": "Ein schmutziges Geschäft",
    "sub": "Kapitel 5 · Mission 2/7",
    "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -6263,7 +6792,8 @@
     "mission",
     "story",
     "kapitel 5",
-    "vice city"
+    "vice city",
+    "taking liberties"
    ],
    "src": [
     {
@@ -6289,11 +6819,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Taking Liberties",
     "Figur": "Jason / Lucia",
     "Auftraggeber": "Giorgio",
     "Startpunkt": "Penthouse (startet automatisch)",
@@ -6314,7 +6849,7 @@
    "group": "Kapitel 5",
    "num": 89,
    "chapter": 5,
-   "title": "Doggie Bag",
+   "title": "Auf den Hund gekommen",
    "sub": "Kapitel 5 · Mission 3/7",
    "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
@@ -6322,7 +6857,8 @@
     "mission",
     "story",
     "kapitel 5",
-    "vice city"
+    "vice city",
+    "doggie bag"
    ],
    "src": [
     {
@@ -6348,11 +6884,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Doggie Bag",
     "Figur": "Lucia",
     "Auftraggeber": "Vinny",
     "Startpunkt": "Balkon am Pool im Penthouse",
@@ -6416,11 +6957,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Name (dt. Version)": "bleibt englisch",
     "Figur": "Lucia & Jason",
     "Auftraggeber": "Mattia",
     "Startpunkt": "Penthouse (Kats Wehen setzen ein)",
@@ -6443,15 +6989,16 @@
    "group": "Kapitel 5",
    "num": 91,
    "chapter": 5,
-   "title": "Operation Salvage Glory",
+   "title": "Operation: Savage Glory",
    "sub": "Kapitel 5 · Mission 5/7",
-   "text": "Bei PowerPyx heißt die Mission „Operation Savage Glory“.",
+   "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
     "mission",
     "story",
     "kapitel 5",
-    "vice city"
+    "vice city",
+    "operation salvage glory"
    ],
    "src": [
     {
@@ -6477,11 +7024,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Operation Salvage Glory",
     "Figur": "Lucia & Jason (Wechsel)",
     "Auftraggeber": "Vinny",
     "Startpunkt": "Penthouse",
@@ -6510,9 +7062,9 @@
    "group": "Kapitel 5",
    "num": 92,
    "chapter": 5,
-   "title": "Protective Custody",
+   "title": "Schutzhaft",
    "sub": "Kapitel 5 · Mission 6/7",
-   "text": "Voraussetzung: „Pay Abe’s Fee“: 150.000 $ per BuckMe an Abes Kanzlei überweisen.",
+   "text": "Voraussetzung: „Abes Gebühr bezahlen“: 150.000 $ per BuckMe an Abes Kanzlei überweisen.",
    "tips": [
     "⚠️ POINT OF NO RETURN: Danach laufen die letzten beiden Missionen direkt hintereinander. Abes Büro fragt vorher noch einmal, du kannst „Verschieben“ wählen. Jetzt manuell speichern und Offenes erledigen!",
     "Nach dem Ende kehrst du in die freie Welt zurück, im Zustand von vor dieser Mission."
@@ -6522,7 +7074,8 @@
     "mission",
     "story",
     "kapitel 5",
-    "vice city"
+    "vice city",
+    "protective custody"
    ],
    "src": [
     {
@@ -6548,11 +7101,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "Protective Custody",
     "Figur": "Jason & Lucia",
     "Auftraggeber": "Abe",
     "Startpunkt": "Abes Kanzlei, Downtown",
@@ -6579,7 +7137,7 @@
    "group": "Kapitel 5",
    "num": 93,
    "chapter": 5,
-   "title": "The End of the Road",
+   "title": "Das Ende des Weges",
    "sub": "Kapitel 5 · Mission 7/7",
    "text": "Das Finale: Autodiebstähle, riskante Lieferungen und die letzten Jobs.",
    "tips": [
@@ -6597,7 +7155,8 @@
     "vice city",
     "ende",
     "ending",
-    "finale"
+    "finale",
+    "the end of the road"
    ],
    "src": [
     {
@@ -6623,11 +7182,16 @@
     {
      "name": "GTABase – Story-Missionen",
      "url": "https://gtabase.com/gta-6/missions"
+    },
+    {
+     "name": "Red Bull – Alle Missionen & Kapitel (deutsch)",
+     "url": "https://www.redbull.com/de-de/gta-6-missionen-kapitel-uebersicht"
     }
    ],
    "hundred": true,
    "region": "Vice City",
    "facts": {
+    "Englischer Name": "The End of the Road",
     "Figur": "Jason & Lucia (Wechsel)",
     "Auftraggeber": "Jason / Lucia (startet automatisch)",
     "Startpunkt": "Key Lento, County Mariana",
@@ -7318,7 +7882,7 @@
    "chapter": 3,
    "title": "Granforma Zorrusso",
    "sub": "Randys Wunschliste",
-   "where": "Story-Mission „Steal the Zorruso for Randy“",
+   "where": "Story-Mission „Stiehl den Zorrusso für Randy“",
    "pos": {
     "x": 79,
     "y": 78
@@ -7327,7 +7891,7 @@
    "status": "widerspruch",
    "note": "Die Gesamtzahl schwankt je nach Quelle zwischen 15, 16, 20 und 22 Autos. VGC zählt 22: 9 über Missionen, 11 selbst zu finden, 2 Schlussaufträge.",
    "tips": [
-    "Belohnung für die ganze Liste: Mission „Delivery Day“ mit einem Pegassi Tempesta. Laut KeenGamer bringt jedes Auto oft 30.000 $ oder mehr."
+    "Belohnung für die ganze Liste: Mission „Liefertag“ mit einem Pegassi Tempesta. Laut KeenGamer bringt jedes Auto oft 30.000 $ oder mehr."
    ],
    "tags": [
     "fahrzeug",
@@ -9081,10 +9645,10 @@
    "cat": "waffen",
    "group": "Schrotflinten",
    "title": "Fortune & Son Moreland 850",
-   "sub": "Schrotflinten · 700 $ (Rabatt in „Gear Up“)",
+   "sub": "Schrotflinten · 700 $ (Rabatt in „Zu den Waffen“)",
    "facts": {
     "Kategorie": "Schrotflinten",
-    "Preis / Erhalt": "700 $ (Rabatt in „Gear Up“)"
+    "Preis / Erhalt": "700 $ (Rabatt in „Zu den Waffen“)"
    },
    "tags": [
     "waffe",
@@ -11022,7 +11586,7 @@
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
    "title": "Fernglas",
-   "sub": "Kapitel 1 „Gone Fishing“",
+   "sub": "Kapitel 1 „Angeltour“",
    "chapter": 1,
    "text": "Auch zum Studieren von Tieren (100 %). Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
    "tags": [
@@ -11042,7 +11606,7 @@
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
    "title": "Taschenlampe",
-   "sub": "Kapitel 1 „Gone Fishing“",
+   "sub": "Kapitel 1 „Angeltour“",
    "chapter": 1,
    "text": "Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
    "tags": [
@@ -11062,7 +11626,7 @@
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
    "title": "Seesack (Duffel Bag)",
-   "sub": "Kapitel 1 „Lab Fees“",
+   "sub": "Kapitel 1 „Laborgebühren“",
    "chapter": 1,
    "text": "Für Beute bei Überfällen. Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
    "tags": [
@@ -11101,7 +11665,7 @@
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
    "title": "Brechstange",
-   "sub": "Kapitel 3 „Meet the Heders“",
+   "sub": "Kapitel 3 „Triff die Heders“",
    "chapter": 3,
    "text": "Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
    "tags": [
@@ -11121,7 +11685,7 @@
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
    "title": "Trennschleifer (Trennschleifer)",
-   "sub": "Kapitel 3 „Meet the Heders“",
+   "sub": "Kapitel 3 „Triff die Heders“",
    "chapter": 3,
    "text": "Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
    "tags": [
@@ -11220,7 +11784,7 @@
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
    "title": "Schlüsselkloner",
-   "sub": "Kapitel 3 „Clonin’ Keys, Makin’ Gs“",
+   "sub": "Kapitel 3 „Stiehl den Zorrusso für Randy“",
    "chapter": 3,
    "text": "Für Keyless-Luxusautos. Ist zugleich ein Handy-Plugin. Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
    "status": "widerspruch",
@@ -11242,7 +11806,7 @@
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
    "title": "Farbbomben-Störgerät (Dye Pack Jammer)",
-   "sub": "Kapitel 3 „Credit Check“",
+   "sub": "Kapitel 3 „Kreditwürdigkeit“",
    "chapter": 3,
    "text": "Für Banküberfälle. Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
    "tags": [
@@ -11337,7 +11901,7 @@
    "cat": "ausruestung",
    "group": "Handy-Apps",
    "title": "RydeMe",
-   "sub": "Fahrdienst, nach „Buck Me“",
+   "sub": "Fahrdienst, nach „Buck mich“",
    "check": false,
    "tags": [
     "app",
@@ -11377,7 +11941,7 @@
    "cat": "ausruestung",
    "group": "Handy-Apps",
    "title": "BuckMe",
-   "sub": "Bank: Girokonto, Familiensparkonto, Geldautomaten-Suche; nach „Buck Me“",
+   "sub": "Bank: Girokonto, Familiensparkonto, Geldautomaten-Suche; nach „Buck mich“",
    "check": false,
    "tags": [
     "app",
@@ -13233,7 +13797,7 @@
    "id": "g0",
    "cat": "geld",
    "title": "Vorsicht beim Kapitelwechsel",
-   "text": "Bargeld aus Kapitel 1 verfällt. Vor „Tourist Trap“ bis zu 5.000 $ im Familiensparkonto (BuckMe) sichern. Generell Geld auf der Bank halten: Tod oder Festnahme kosten Bargeld.",
+   "text": "Bargeld aus Kapitel 1 verfällt. Vor „Touristenfalle“ bis zu 5.000 $ im Familiensparkonto (BuckMe) sichern. Generell Geld auf der Bank halten: Tod oder Festnahme kosten Bargeld.",
    "chapter": 1,
    "check": false,
    "tags": [
@@ -14442,7 +15006,7 @@
     "Ziel": "22 / 22 (14 kleine, 8 große)",
     "Anteil am 100 %": "2 % (Gewichtung laut GTABase, unbestätigt)"
    },
-   "text": "Kleine Banken ab Kap. 3 „Credit Check“, Tresore ab Kap. 4 „That’s Where the Money Is…“.",
+   "text": "Kleine Banken ab Kap. 3 „Kreditwürdigkeit“, Tresore ab Kap. 4 „Da ist das Geld…“.",
    "tags": [
     "100",
     "hundert",
@@ -14485,7 +15049,7 @@
     "Ziel": "7 / 7",
     "Anteil am 100 %": "2 % (Gewichtung laut GTABase, unbestätigt)"
    },
-   "text": "Ab Kap. 3 „Credit Check“. Alle in Vice-Dale außer Cash Flow (County Kelly). Meist 5.000–15.000 $.",
+   "text": "Ab Kap. 3 „Kreditwürdigkeit“. Alle in Vice-Dale außer Cash Flow (County Kelly). Meist 5.000–15.000 $.",
    "tags": [
     "100",
     "hundert",
@@ -14528,7 +15092,7 @@
     "Ziel": "34 / 35",
     "Anteil am 100 %": "2 % (Gewichtung laut GTABase, unbestätigt)"
    },
-   "text": "20 Juweliere und 15 Pfandhäuser. Pfandhäuser ab Kap. 2 „Coffee Break“, Juweliere ab Kap. 3 „Yasmani’s Jewelry Jobs“. Den Tresor im Hinterzimmer öffnen.",
+   "text": "20 Juweliere und 15 Pfandhäuser. Pfandhäuser ab Kap. 2 „Kaffeepause“, Juweliere ab Kap. 3 „Yasmani’s Jewelry Jobs“. Den Tresor im Hinterzimmer öffnen.",
    "tags": [
     "100",
     "hundert",
@@ -14700,7 +15264,7 @@
     "Ziel": "250.000 $",
     "Anteil am 100 %": "2 % (Gewichtung laut GTABase, unbestätigt)"
    },
-   "text": "Du brauchst den Farbpatronen-Störsender aus Kap. 3 „Credit Check“.",
+   "text": "Du brauchst den Farbpatronen-Störsender aus Kap. 3 „Kreditwürdigkeit“.",
    "tags": [
     "100",
     "hundert",
@@ -14741,7 +15305,7 @@
     "Ziel": "8 / 8",
     "Anteil am 100 %": "2 % (Gewichtung laut GTABase, unbestätigt)"
    },
-   "text": "Ab Kap. 4 „That’s Where the Money Is…“.",
+   "text": "Ab Kap. 4 „Da ist das Geld…“.",
    "tags": [
     "100",
     "hundert",
@@ -17747,7 +18311,7 @@
     "property"
    ],
    "tips": [
-    "Kauf über die App „Vice City Real Estate“ nach Kap. 2 „Daily Driver“. Jede Garage hat 1 Stellplatz. Alle 8 kosten zusammen 160.000 $ und ergeben die Trophäe „Little Boxes“. Häuser kann man nicht kaufen."
+    "Kauf über die App „Vice City Real Estate“ nach Kap. 2 „Alltagsfahrer“. Jede Garage hat 1 Stellplatz. Alle 8 kosten zusammen 160.000 $ und ergeben die Trophäe „Little Boxes“. Häuser kann man nicht kaufen."
    ],
    "src": [
     {
@@ -17801,7 +18365,7 @@
    "cat": "neben",
    "group": "Garagen kaufen (8)",
    "title": "Store n’ Bolt",
-   "sub": "16.800 $ (ab Kap. 3 „Dubious Provenance“)",
+   "sub": "16.800 $ (ab Kap. 3 „Dubiose Herkunft“)",
    "chapter": 2,
    "tags": [
     "garage",
@@ -17903,7 +18467,7 @@
    "cat": "neben",
    "group": "Garagen als Belohnung",
    "title": "Port Gellhorn Station",
-   "sub": "Kap. 2 „Daily Driver“",
+   "sub": "Kap. 2 „Alltagsfahrer“",
    "chapter": 2,
    "tags": [
     "garage",
@@ -17922,7 +18486,7 @@
    "cat": "neben",
    "group": "Garagen als Belohnung",
    "title": "Thompson Court (2 Plätze)",
-   "sub": "Kap. 4 „Company Cars“",
+   "sub": "Kap. 4 „Firmenwagen“",
    "chapter": 4,
    "tags": [
     "garage",
@@ -17941,7 +18505,7 @@
    "cat": "neben",
    "group": "Garagen als Belohnung",
    "title": "NE 15th Street (2)",
-   "sub": "Kap. 5 „Operation Salvage Glory“",
+   "sub": "Kap. 5 „Operation: Savage Glory“",
    "chapter": 5,
    "tags": [
     "garage",
@@ -17960,7 +18524,7 @@
    "cat": "neben",
    "group": "Garagen als Belohnung",
    "title": "Pegassi Residences (3)",
-   "sub": "Kap. 5 „Operation Salvage Glory“",
+   "sub": "Kap. 5 „Operation: Savage Glory“",
    "chapter": 5,
    "tags": [
     "garage",
@@ -17979,7 +18543,7 @@
    "cat": "neben",
    "group": "Garagen als Belohnung",
    "title": "Mcclane Garage",
-   "sub": "Garagentor in der offenen Welt, nach Kap. 1 „Unwanted Attention“",
+   "sub": "Garagentor in der offenen Welt, nach Kap. 1 „Unerwünschte Aufmerksamkeit“",
    "chapter": 1,
    "tags": [
     "garage",
@@ -18130,7 +18694,7 @@
    "sub": "24 Karten",
    "chapter": 1,
    "tips": [
-    "Ab Kap. 1 „Gone Fishing“. Drinnen liegen die Karten auf Tischen und an Wänden, draußen in gelben Telefonkästen oder Werkzeugkisten. Manche Türen lassen sich erst nach Kap. 3 „Yasmani’s Jewelry Jobs“ aufbrechen. Bronze, Silber und Gold zählen getrennt. Doppelte Karten verkaufst du im Pfandhaus für 20 bis über 1.000 $. 3 Sets ergeben die Trophäe „Finger weg von meinem Deck“.",
+    "Ab Kap. 1 „Angeltour“. Drinnen liegen die Karten auf Tischen und an Wänden, draußen in gelben Telefonkästen oder Werkzeugkisten. Manche Türen lassen sich erst nach Kap. 3 „Yasmani’s Jewelry Jobs“ aufbrechen. Bronze, Silber und Gold zählen getrennt. Doppelte Karten verkaufst du im Pfandhaus für 20 bis über 1.000 $. 3 Sets ergeben die Trophäe „Finger weg von meinem Deck“.",
     "Das ganze Set schaltet den Filter-Cheat „Bubblegum“ frei."
    ],
    "tags": [
@@ -21623,7 +22187,7 @@
    "group": "Trophäen / Erfolge (55)",
    "num": 8,
    "title": "Volles Vertrauen",
-   "sub": "Bronze · Story: Breakfast Run",
+   "sub": "Bronze · Story: Frühstück to go",
    "chapter": 2,
    "tags": [
     "trophaee",
@@ -21649,7 +22213,7 @@
    "group": "Trophäen / Erfolge (55)",
    "num": 9,
    "title": "Sprenge die Bank",
-   "sub": "Bronze · Story: The Cartel Heist",
+   "sub": "Bronze · Story: Der Kartellüberfall",
    "chapter": 3,
    "tags": [
     "trophaee",
@@ -21675,7 +22239,7 @@
    "group": "Trophäen / Erfolge (55)",
    "num": 10,
    "title": "Familienangelegenheiten",
-   "sub": "Bronze · Story: Child’s Play",
+   "sub": "Bronze · Story: Kinderspiel",
    "chapter": 4,
    "tags": [
     "trophaee",
@@ -21726,7 +22290,7 @@
    "group": "Trophäen / Erfolge (55)",
    "num": 12,
    "title": "Hi-Jacked",
-   "sub": "Bronze · Story: VCIA Takedown",
+   "sub": "Bronze · Story: VCIA-Showdown",
    "chapter": 4,
    "tags": [
     "trophaee",
@@ -21751,7 +22315,7 @@
    "group": "Trophäen / Erfolge (55)",
    "num": 13,
    "title": "Der Schneesturm",
-   "sub": "Bronze · Story: Operation Salvage Glory",
+   "sub": "Bronze · Story: Operation: Savage Glory",
    "chapter": 5,
    "tags": [
     "trophaee",
@@ -23014,7 +23578,7 @@
    "sub": "Raketenwerfer · Schaden 9,6",
    "text": "Den höchsten Schadenswert im Spiel hat der Raketenwerfer Hauners H-AT (9,6), knapp vor dem Granatwerfer Deever Tech GLR40 (9,2). Unter den normalen Schusswaffen hat das Anti-Material-Gewehr Fairview FF-50 den höchsten Schaden (8,5), dahinter FF-SR und die Schrotflinte Shrewsbury Drifter (je 8,0).",
    "facts": {
-    "H-AT": "9,6 / 4,5 / 3,0 / 8,0. 16.000 $ oder gratis im Bunker nahe Griffin Shooting Range (Balsero), verfügbar nach „Building a Life“ (Kap. 1).",
+    "H-AT": "9,6 / 4,5 / 3,0 / 8,0. 16.000 $ oder gratis im Bunker nahe Griffin Shooting Range (Balsero), verfügbar nach „Ein Leben aufbauen“ (Kap. 1).",
     "GLR40": "9,2 / 6,0 / 5,0 / 4,0. 15.500 $ oder gratis in der Garage des Sunrise Motel (Tequesta).",
     "FF-50": "8,5 / 7,0 / 3,5 / 7,5. 3.975 $, nach 13 gekauften Waffen."
    },
@@ -23055,7 +23619,7 @@
    "group": "Waffen",
    "title": "Beste Pistole: Gils Kalinga .50",
    "sub": "7,0 / 4,3 / 7,9 / 5,0",
-   "text": "Gratis-Belohnung aus der Story-Mission „Safe Word“ (Kap. 3). VERPASSBAR: Nur wenn du die Tresor-Übung machst. Günstige Alternative: Duke 1922 (1.050 $).",
+   "text": "Gratis-Belohnung aus der Story-Mission „Safeword“ (Kap. 3). VERPASSBAR: Nur wenn du die Tresor-Übung machst. Günstige Alternative: Duke 1922 (1.050 $).",
    "check": false,
    "tags": [
     "waffe",
@@ -23314,7 +23878,7 @@
    "group": "Waffen",
    "title": "Bestes Maschinengewehr",
    "sub": "keine Rangliste",
-   "text": "Es gibt das ADB M350 (10.000 $) und das Goodwin LMG 6 (15.250 $), aber keine Quelle vergleicht sie. Ein Unikat-LMG-6 (Francisco’s) gibt es in „VCIA Takedown“.",
+   "text": "Es gibt das ADB M350 (10.000 $) und das Goodwin LMG 6 (15.250 $), aber keine Quelle vergleicht sie. Ein Unikat-LMG-6 (Francisco’s) gibt es in „VCIA-Showdown“.",
    "status": "unbestaetigt",
    "check": false,
    "tags": [
@@ -23341,7 +23905,7 @@
    "steps": [
     "FF-SR (Scharfschützengewehr): versteckt in Watson Bay.",
     "Shrewsbury SM-69 (Scharfschützengewehr): am Funkturm in Key Lento.",
-    "Hauners H-AT (Raketenwerfer): Bunker nahe Griffin Shooting Range, nach „Building a Life“ (Kap. 1).",
+    "Hauners H-AT (Raketenwerfer): Bunker nahe Griffin Shooting Range, nach „Ein Leben aufbauen“ (Kap. 1).",
     "Deever Tech GLR40 (Granatwerfer): Garage des Sunrise Motel, Tequesta.",
     "Günstig zu kaufen: Duke 1922 (Pistole) und Shrewsbury Drifter (Schrotflinte)."
    ],
@@ -23462,7 +24026,7 @@
    "steps": [
     "Royal Ruby Emerus: Vespucci Mansion auf Vespucci Island (bewacht).",
     "Purple Drank Emerus: offener Container bei Chatfield Storage & Logistics, Waxman Island. Dort steht auch ein Tresor mit 9.000–10.000 $.",
-    "Black Widow Emerus (ca. 30.000 $): gelber SCOOP-Container im Hafen von Vice City. Du brauchst den Trennschleifer aus „Meet the Heders“ (Kap. 3)."
+    "Black Widow Emerus (ca. 30.000 $): gelber SCOOP-Container im Hafen von Vice City. Du brauchst den Trennschleifer aus „Triff die Heders“ (Kap. 3)."
    ],
    "status": "unbestaetigt",
    "note": "Dexerto nennt den Black Widow vor Vanessas Growler (20.600 $).",
@@ -23529,7 +24093,7 @@
    "group": "Fahrzeuge",
    "title": "Bestes Fahrzeug – Sportwagen: Pfister Comet S2",
    "sub": "Sportwagen",
-   "text": "Laut Dexerto der beste Sportwagen (29,9/50). Du kannst ihn in „Company Cars“ (Kap. 4) als Jasons Auto wählen. Nach reinem Tempo ist der Pfister Class Act Comet (8,5) schneller.",
+   "text": "Laut Dexerto der beste Sportwagen (29,9/50). Du kannst ihn in „Firmenwagen“ (Kap. 4) als Jasons Auto wählen. Nach reinem Tempo ist der Pfister Class Act Comet (8,5) schneller.",
    "status": "unbestaetigt",
    "note": "Nur eine Quelle oder Quellen uneinig.",
    "check": false,
@@ -23773,7 +24337,7 @@
    "sub": "ohne Tracker",
    "text": "Ohne Tracker und gratis mitzunehmen: die drei Emerus-Sondermodelle und Andrew Node’s Thrax (siehe oben). Weitere Tipps:",
    "steps": [
-    "Rauls Tempesta: Geschenk von Randy nach „Delivery Day“ (dt. „Liefertag“).",
+    "Rauls Tempesta: Geschenk von Randy nach „Liefertag“.",
     "Für Raubzüge: Kastenwagen wie Burrito oder Speedo transportieren mehr Beute als Sportwagen (Mein-MMO).",
     "Gunrunner Kamacho mit Seilwinde für Geldautomaten-Raub (Leonida Carrier Warehouse, Balsero)."
    ],
@@ -23807,9 +24371,9 @@
    "sub": "bis 205.000 $ pro Raub",
    "text": "GIGA und KeenGamer kommen zur selben Reihenfolge:",
    "steps": [
-    "Große Banktresore: bis 205.000 $ (meist 100.000–200.000 $). Ab Yasmanis Mission „That’s Where the Money Is…“ (dt. „Da ist das Geld…“), Ende Kap. 4. 8 Tresore, sofort 4 Sterne.",
+    "Große Banktresore: bis 205.000 $ (meist 100.000–200.000 $). Ab Yasmanis Mission „Da ist das Geld…“, Ende Kap. 4. 8 Tresore, sofort 4 Sterne.",
     "Randys Wunschliste: beworben mit 30.000 $+ pro Auto (Kap. 3). Spieler berichten von 6.400–20.600 $ Grundpreis plus Zustandsbonus. Spitze: Granforma Zorrusso 21.250 $ + bis 10.000 $ Bonus.",
-    "Kleine Banken: 5.000–45.000 $ (ab „Credit Check“, dt. „Kreditwürdigkeit“).",
+    "Kleine Banken: 5.000–45.000 $ (ab „Kreditwürdigkeit“, dt. „Kreditwürdigkeit“).",
     "Juweliere: 10.000–25.000 $ (Kap. 3).",
     "Pilot Petes Lieferungen: 10.000–20.000 $ (nur Jason, Kap. 4).",
     "Andere Kriminelle ausrauben: 1.000–15.000 $.",
@@ -23852,7 +24416,7 @@
    "group": "Geld & Sonstiges",
    "title": "Höchste Raub-Auszahlung",
    "sub": "Große Banktresore: bis 205.000 $",
-   "text": "Die großen Banktresore zahlen am meisten. Bei den Story-Coups bringt „VCIA Takedown“ fest 250.000 $, „The Cartel Heist“ etwa 120.000 $.",
+   "text": "Die großen Banktresore zahlen am meisten. Bei den Story-Coups bringt „VCIA-Showdown“ fest 250.000 $, „Der Kartellüberfall“ etwa 120.000 $.",
    "check": false,
    "tags": [
     "raub",
@@ -23880,7 +24444,7 @@
    "group": "Geld & Sonstiges",
    "title": "Beste Garage & Unterkunft",
    "sub": "Pegassi Residences (gratis, 3 Plätze)",
-   "text": "Häuser oder Firmen kannst du nicht kaufen. Die beste Garage ist die Pegassi Residences Garage: gratis, 3 Stellplätze, aus „Operation Salvage Glory“ (Kap. 5). Die beste Unterkunft ist die Pegassi Towers Residence (Kap. 5). Die günstigste Kauf-Garage ist das Mitchell Auto Center (4.000 $), die teuerste Atlantic Court (40.000 $).",
+   "text": "Häuser oder Firmen kannst du nicht kaufen. Die beste Garage ist die Pegassi Residences Garage: gratis, 3 Stellplätze, aus „Operation: Savage Glory“ (Kap. 5). Die beste Unterkunft ist die Pegassi Towers Residence (Kap. 5). Die günstigste Kauf-Garage ist das Mitchell Auto Center (4.000 $), die teuerste Atlantic Court (40.000 $).",
    "status": "unbestaetigt",
    "note": "Eine Quelle verbindet die Pegassi-Garage mit Sondereditionen/GTA+.",
    "check": false,

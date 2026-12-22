@@ -519,7 +519,6 @@ WALK.update({
     src=[pp('vc-baby-talk-to-mattia-walkthrough', 'VC Baby')]),
 'Operation Salvage Glory': dict(char='Lucia & Jason (Wechsel)', giver='Vinny', start='Penthouse', pos='Vice City',
     reward='50.000 $, Penthouse Pegassi Residences, alle Waffen, Ausrüstung und Outfits zurück, Garagen NE 15th Street und Pegassi Residences, Trophäe „Snow Storm“',
-    intro='Bei PowerPyx heißt die Mission „Operation Savage Glory“.',
     steps=['Als Lucia mit dem Boot zum Brückenpfeiler, Sprengsätze anbringen (Licht hinten hellgrün, dann R2/RT und X/A), beide Seiten.',
            'Als Jason aus dem Heli alle Gegner auf dem Frachter ausschalten (unbegrenzte Munition), dann landen.', 'Rocco folgen: 3 Container öffnen (oben mit dem Trennschleifer) und Sprengsätze setzen.',
            'In den Heli und mit → zünden.', 'Als Lucia im Brückenhaus den Mann oben ausknocken, die Brücke hochfahren und die Steuerung sprengen.',
