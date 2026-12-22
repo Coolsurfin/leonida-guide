@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leonida Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="bar">
+    <button id="backBtn" class="icon" aria-label="Zurück" hidden>&#8592;</button>
+    <h1 id="title">Leonida Guide</h1>
+    <button id="setBtn" class="icon" aria-label="Einstellungen">&#9881;</button>
+  </div>
+  <div class="searchwrap">
+    <input id="q" type="search" placeholder="Suchen: Mission, Auto, Waffe, Fundort …" autocomplete="off">
+  </div>
+  <div id="chips" class="chips"></div>
+</header>
+<main id="view"></main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
