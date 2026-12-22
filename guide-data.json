@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "22.12.2026",
  "updateUrl": "https://raw.githubusercontent.com/Coolsurfin/leonida-guide/main/guide-data.json",
  "categories": [
@@ -8,6 +8,12 @@
    "name": "Story-Missionen",
    "icon": "🎬",
    "intro": "93 Hauptmissionen in 5 Kapiteln laut Player.One (andere Quellen: 91). Story-Missionen lassen sich nach Abschluss nicht wiederholen. Entscheidungen sind daher endgültig für diesen Spielstand. Detaillierte Lösungswege mit Bildern und Videos findest du über die Quellen-Links in jeder Mission."
+  },
+  {
+   "id": "besten",
+   "name": "Bestenlisten",
+   "icon": "🏆",
+   "intro": "Antworten auf „Was ist das Beste?“: beste und stärkste Waffen, schnellste und teuerste Autos, beste Geldquellen. Wichtig: Das Spiel zeigt keine echten Höchstgeschwindigkeiten, Fahrzeuge und Waffen haben Werte von 0–10. Autos kann man nicht kaufen, nur stehlen und gegen Gebühr registrieren. Die Registrierungsgebühr ist deshalb der „Preis“."
   },
   {
    "id": "hundert",
@@ -221,6 +227,80 @@
   "jagd": [
    "hunting",
    "jagen"
+  ],
+  "beste": [
+   "bester",
+   "bestes",
+   "besten",
+   "best",
+   "top",
+   "empfehlung",
+   "gut",
+   "guter",
+   "gutes",
+   "ideal"
+  ],
+  "staerkste": [
+   "staerkster",
+   "staerkstes",
+   "staerksten",
+   "maechtigste",
+   "schaden",
+   "damage",
+   "tödlichste",
+   "toedlichste",
+   "strongest",
+   "powerful"
+  ],
+  "teuerste": [
+   "teuerster",
+   "teuerstes",
+   "teuersten",
+   "kostbarste",
+   "kostbarster",
+   "kostbarstes",
+   "kostbarsten",
+   "wertvollste",
+   "wertvollster",
+   "wertvollstes",
+   "wertvollsten",
+   "teuer",
+   "kostbar",
+   "wertvoll",
+   "preis",
+   "expensive",
+   "luxus"
+  ],
+  "schnellste": [
+   "schnellster",
+   "schnellstes",
+   "schnellsten",
+   "schnell",
+   "speed",
+   "tempo",
+   "geschwindigkeit",
+   "hoechstgeschwindigkeit",
+   "fastest",
+   "rennwagen"
+  ],
+  "seltenste": [
+   "seltenster",
+   "seltenstes",
+   "seltensten",
+   "selten",
+   "rare",
+   "einzigartig",
+   "ultra luxe"
+  ],
+  "guenstigste": [
+   "billigste",
+   "billig",
+   "guenstig",
+   "cheap",
+   "gratis",
+   "kostenlos",
+   "umsonst",
+   "free"
   ]
  },
  "map": {
@@ -22623,6 +22703,984 @@
      "name": "GTABase – Karte Zufallsereignisse",
      "url": "https://www.gtabase.com/gta-6/map/?feature=random-event"
     }
+   ]
+  },
+  {
+   "id": "b_w_all",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Waffe insgesamt: Fairview FF-SR",
+   "sub": "Scharfschützengewehr · 8,0 / 9,0 / 2,4 / 7,8",
+   "text": "Zwei unabhängige Ranglisten (Beebom, Of Zen, beide Ende Nov. 2026) setzen das FF-SR nach Durchschnittswerten auf Platz 1: hoher Schaden, beste Präzision, große Reichweite. Schwäche: schwerfälliges Handling.",
+   "facts": {
+    "Werte": "8,0 / 9,0 / 2,4 / 7,8 (Schaden / Präzision / Handling / Reichweite (0–10))",
+    "Preis": "2.950 $. Erscheint im Sortiment nach 8 gekauften Waffen.",
+    "Gratis": "Hinter Kisten in Watson Bay oder auf einem Dach in Washington Beach"
+   },
+   "status": "unbestaetigt",
+   "note": "Eine weitere Rangliste nennt die Laird 350 als Nr. 1. Die „Internal Affairs FF-SR“ ist nur eine Variante.",
+   "check": false,
+   "pos": {
+    "x": 52,
+    "y": 92
+   },
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "sniper",
+    "scharfschuetzengewehr",
+    "ff-sr",
+    "gratis"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_w_dmg",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Stärkste Waffe (höchster Schaden): Hauners H-AT",
+   "sub": "Raketenwerfer · Schaden 9,6",
+   "text": "Den höchsten Schadenswert im Spiel hat der Raketenwerfer Hauners H-AT (9,6), knapp vor dem Granatwerfer Deever Tech GLR40 (9,2). Unter den normalen Schusswaffen hat das Anti-Material-Gewehr Fairview FF-50 den höchsten Schaden (8,5), dahinter FF-SR und die Schrotflinte Shrewsbury Drifter (je 8,0).",
+   "facts": {
+    "H-AT": "9,6 / 4,5 / 3,0 / 8,0. 16.000 $ oder gratis im Bunker nahe Griffin Shooting Range (Balsero), verfügbar nach „Building a Life“ (Kap. 1).",
+    "GLR40": "9,2 / 6,0 / 5,0 / 4,0. 15.500 $ oder gratis in der Garage des Sunrise Motel (Tequesta).",
+    "FF-50": "8,5 / 7,0 / 3,5 / 7,5. 3.975 $, nach 13 gekauften Waffen."
+   },
+   "tips": [
+    "Beebom bevorzugt den GLR40: besseres Handling, und Raketen für den H-AT sind knapp."
+   ],
+   "check": false,
+   "pos": {
+    "x": 71,
+    "y": 84
+   },
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "raketenwerfer",
+    "granatwerfer",
+    "werfer",
+    "h-at",
+    "glr40",
+    "ff-50",
+    "schaden"
+   ],
+   "src": [
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    }
+   ]
+  },
+  {
+   "id": "b_wc0",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Pistole: Gils Kalinga .50",
+   "sub": "7,0 / 4,3 / 7,9 / 5,0",
+   "text": "Gratis-Belohnung aus der Story-Mission „Safe Word“ (Kap. 3). VERPASSBAR: Nur wenn du die Tresor-Übung machst. Günstige Alternative: Duke 1922 (1.050 $).",
+   "check": false,
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "pistole"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_wc1",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Revolver: Scorpio Akulus",
+   "sub": "7,0 / 4,2 / 7,6 / 6,0",
+   "text": "3.000 $ bei Iron & Oak oder Big Shots. Nur eine Quelle.",
+   "status": "unbestaetigt",
+   "note": "Nur eine Quelle oder Quellen uneinig.",
+   "check": false,
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "revolver"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_wc2",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Maschinenpistole: Vom Feuer VF5",
+   "sub": "4,2 / 5,0 / 6,7 / 4,5",
+   "text": "2.325 $, ausgewogenste MP, freigeschaltet nach 8 gekauften Waffen.",
+   "check": false,
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "maschinenpistole",
+    "smg"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_wc3",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Schrotflinte: Shrewsbury Drifter",
+   "sub": "8,0 / 4,1 / 5,0 / 2,5",
+   "text": "1.150 $ bei Chuck’s Tackle & Shot oder Big Shots. Nur 2 Patronen, keine Aufsätze, aber enormer Schaden auf kurze Distanz.",
+   "check": false,
+   "pos": {
+    "x": 58,
+    "y": 106
+   },
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "schrotflinte",
+    "shotgun"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_wc4",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Sturmgewehr / taktisches Gewehr: ADB FRA",
+   "sub": "5,8 / 5,0 / 5,3 / 6,9",
+   "text": "2.900 $, mehr Schaden und Reichweite als die 5,56-Karabiner. Günstige Alternative: Duke 556 (1.450 $). Eine deutsche Seite nennt die Variante „Kolt & Associates 556“.",
+   "status": "unbestaetigt",
+   "note": "Nur eine Quelle oder Quellen uneinig.",
+   "check": false,
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "sturmgewehr",
+    "gewehr",
+    "rifle"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_wc5",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Scharfschützengewehr: Fairview FF-SR",
+   "sub": "8,0 / 9,0 / 2,4 / 7,8",
+   "text": "Siehe „Beste Waffe insgesamt“. Mehr Schaden: FF-50 (8,5).",
+   "check": false,
+   "pos": {
+    "x": 52,
+    "y": 92
+   },
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "scharfschuetzengewehr",
+    "sniper"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_wc6",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Werfer: Hauners H-AT oder Deever Tech GLR40",
+   "sub": "9,6 bzw. 9,2 Schaden",
+   "text": "Siehe „Stärkste Waffe“. Die Quellen sind uneinig, welcher besser ist.",
+   "status": "unbestaetigt",
+   "note": "Nur eine Quelle oder Quellen uneinig.",
+   "check": false,
+   "pos": {
+    "x": 71,
+    "y": 84
+   },
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "werfer",
+    "raketenwerfer",
+    "granatwerfer"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_wc7",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Nahkampf: Überlebensmesser",
+   "sub": "Nahkampfwaffen haben keine Werte",
+   "text": "315 $ bei Ammu-Nation. Den Schlagring gibt es zusätzlich in „Headliners“.",
+   "check": false,
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "nahkampf",
+    "messer",
+    "melee"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_w_mg",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Bestes Maschinengewehr",
+   "sub": "keine Rangliste",
+   "text": "Es gibt das ADB M350 (10.000 $) und das Goodwin LMG 6 (15.250 $), aber keine Quelle vergleicht sie. Ein Unikat-LMG-6 (Francisco’s) gibt es in „VCIA Takedown“.",
+   "status": "unbestaetigt",
+   "check": false,
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "maschinengewehr",
+    "lmg"
+   ],
+   "src": [
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_w_early",
+   "cat": "besten",
+   "group": "Waffen",
+   "title": "Beste Waffen am Anfang (gratis)",
+   "sub": "früh und kostenlos",
+   "text": "Früh und kostenlos bekommst du schon starke Waffen:",
+   "steps": [
+    "FF-SR (Scharfschützengewehr): versteckt in Watson Bay.",
+    "Shrewsbury SM-69 (Scharfschützengewehr): am Funkturm in Key Lento.",
+    "Hauners H-AT (Raketenwerfer): Bunker nahe Griffin Shooting Range, nach „Building a Life“ (Kap. 1).",
+    "Deever Tech GLR40 (Granatwerfer): Garage des Sunrise Motel, Tequesta.",
+    "Günstig zu kaufen: Duke 1922 (Pistole) und Shrewsbury Drifter (Schrotflinte)."
+   ],
+   "tips": [
+    "Normale Waffen musst du KAUFEN, um sie dauerhaft zu behalten. Gefundene Waffen gehen verloren, wenn du sie nicht im Kofferraum eines eigenen Autos lagerst.",
+    "Du trägst nur 2 kurze und 2 lange Waffen gleichzeitig (eine Quelle)."
+   ],
+   "check": false,
+   "tags": [
+    "waffe",
+    "beste",
+    "staerkste",
+    "anfang",
+    "frueh",
+    "gratis",
+    "kostenlos",
+    "early"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "name": "Of Zen and Computing – Beste Waffen je Klasse",
+     "url": "https://www.ofzenandcomputing.com/best-gta-6-weapons-ranked-by-class/"
+    },
+    {
+     "name": "GIGA – Alle Waffen, Fundorte, Varianten",
+     "url": "https://www.giga.de/games/gta-6-alle-waffen-fundorte-liste-varianten-normale-waffen--01M86SA5ZXD1FGPNV7D67J5CKY"
+    }
+   ]
+  },
+  {
+   "id": "b_v_fast",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Schnellstes Auto: Andrew Node’s Thrax",
+   "sub": "Supersportwagen · Tempo-Wert 9,2",
+   "text": "Das schnellste Auto im Spiel ist eine Sonderversion des Truffade Thrax. Motor-Stufe 4 und Turbo sind schon eingebaut. Dahinter folgen mit 8,9 die Emerus-Varianten Honeycomb, Black Widow und Seaspray.",
+   "facts": {
+    "Fundort": "Villa von Andrew Node im Süden von Starfish Island",
+    "Freischaltung": "Belohnung für 10 gescannte „No Flusher“-Tags (dt. „Nichtspüler“) rund um Ocean Beach / Vice Beach",
+    "Registrierung": "70.000 $",
+    "Verkaufswert": "21.250 $"
+   },
+   "tips": [
+    "Preis-Leistung: Die Emerus-Varianten ohne Tracker erreichen über 90 % des Tempos für ca. 29.900 $ Registrierung.",
+    "Alte Angaben wie „Itali RSX 135 mph“ stammen aus der Zeit vor dem Release und sind ungültig."
+   ],
+   "check": false,
+   "pos": {
+    "x": 85,
+    "y": 80
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "schnellste",
+    "thrax",
+    "supersportwagen",
+    "beste"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_v_exp",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Teuerstes Auto: Truffade Thrax",
+   "sub": "Höchste Registrierungsgebühr: 100.000 $",
+   "text": "Autos kann man nicht kaufen. „Teuer“ heißt hier: höchste Registrierungsgebühr, damit du das gestohlene Auto behalten darfst.",
+   "steps": [
+    "Truffade Thrax (Standard): 100.000 $",
+    "Granforma Zorrusso: 87.400 $",
+    "Andrew Node’s Thrax: 70.000 $",
+    "Piccia Furia: 66.250 $",
+    "Seaspray Emerus: 59.900 $",
+    "Pegassi Vitello: 43.750 $"
+   ],
+   "tips": [
+    "Den Thrax findest du u. a. im Spa des Dalton Island Club (Fähre ab Waxman Island) und als Randys Wunschliste-Auto."
+   ],
+   "check": false,
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "teuerste",
+    "kostbarste",
+    "wertvollste",
+    "registrierung",
+    "thrax",
+    "zorrusso"
+   ],
+   "src": [
+    {
+     "name": "games.gg – Autos mit dem höchsten Wert",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/highest-sell-value-cars-gta-6/"
+    }
+   ]
+  },
+  {
+   "id": "b_v_value",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Wertvollstes Auto zum Verkaufen: Progen Emerus (Sondermodelle)",
+   "sub": "Verkaufswert ca. 30.000–33.000 $",
+   "text": "Den höchsten Verkaufserlös bringen drei Emerus-Sondermodelle. Alle haben keinen Tracker.",
+   "steps": [
+    "Royal Ruby Emerus: Vespucci Mansion auf Vespucci Island (bewacht).",
+    "Purple Drank Emerus: offener Container bei Chatfield Storage & Logistics, Waxman Island. Dort steht auch ein Tresor mit 9.000–10.000 $.",
+    "Black Widow Emerus (ca. 30.000 $): gelber SCOOP-Container im Hafen von Vice City. Du brauchst den Trennschleifer aus „Meet the Heders“ (Kap. 3)."
+   ],
+   "status": "unbestaetigt",
+   "note": "Dexerto nennt den Black Widow vor Vanessas Growler (20.600 $).",
+   "check": false,
+   "pos": {
+    "x": 84,
+    "y": 86
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "teuerste",
+    "kostbarste",
+    "wertvollste",
+    "verkaufen",
+    "verkaufswert",
+    "emerus",
+    "geld"
+   ],
+   "src": [
+    {
+     "name": "games.gg – Autos mit dem höchsten Wert",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/highest-sell-value-cars-gta-6/"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_vc0",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Bestes Fahrzeug – Supersportwagen (Handling): Dantes Pegassi Vitello",
+   "sub": "Supersportwagen (Handling)",
+   "text": "Laut Red Bull der Supersportwagen mit dem besten Handling. Steht in Dantes Villa auf Starfish Island, du brauchst den Key Cloner (Schlüsselkloner).",
+   "check": false,
+   "pos": {
+    "x": 85,
+    "y": 80
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "beste",
+    "supersportwagen",
+    "vitello"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_vc1",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Bestes Fahrzeug – Sportwagen: Pfister Comet S2",
+   "sub": "Sportwagen",
+   "text": "Laut Dexerto der beste Sportwagen (29,9/50). Du kannst ihn in „Company Cars“ (Kap. 4) als Jasons Auto wählen. Nach reinem Tempo ist der Pfister Class Act Comet (8,5) schneller.",
+   "status": "unbestaetigt",
+   "note": "Nur eine Quelle oder Quellen uneinig.",
+   "check": false,
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "beste",
+    "sportwagen",
+    "comet"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_vc2",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Bestes Fahrzeug – Muscle-Car: Bravado Devil’s Rope Gauntlet",
+   "sub": "Muscle-Car",
+   "text": "Höchster Tempo-Wert der Muscle-Cars (8,3), Verkaufswert ca. 21.890 $. Steht in der Hog Stars Garage in Ambrosia, bewacht von Bikern.",
+   "check": false,
+   "pos": {
+    "x": 42,
+    "y": 40
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "beste",
+    "muscle",
+    "gauntlet"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_vc3",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Bestes Fahrzeug – Geländewagen: Mer-Can Outlaw",
+   "sub": "Geländewagen",
+   "text": "Laut Red Bull und Dexerto der beste Offroader. Steht am Cottonmouth Lake (Mariana), ist aber evtl. nur in der Ultimate Edition. Alternativen: ’72 Western Cliffhanger oder ’67 Vapid Dominator Buggy.",
+   "status": "unbestaetigt",
+   "note": "Nur eine Quelle oder Quellen uneinig.",
+   "check": false,
+   "pos": {
+    "x": 58,
+    "y": 84
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "beste",
+    "gelaende",
+    "offroad"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_vc4",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Bestes Fahrzeug – Motorrad: Principe Burnished Alvino",
+   "sub": "Motorrad",
+   "text": "Höchstes Serientempo der Motorräder (7,6), in einer Villengarage auf Starfish Island. Beste Straßenmaschine: Nagasaki SFB 1000 (7,1, getunt 8,2). Bestes Dirtbike: ’72 Western Cliffhanger.",
+   "check": false,
+   "pos": {
+    "x": 85,
+    "y": 80
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "beste",
+    "motorrad",
+    "bike"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_vc5",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Bestes Fahrzeug – Boot: Shitzu Squalo",
+   "sub": "Boot",
+   "text": "Laut Red Bull das beste Boot. Ohne Ultimate Edition stiehlst du es mit dem Key Cloner in den Häfen von Ocean Beach oder Washington Beach.",
+   "check": false,
+   "pos": {
+    "x": 88,
+    "y": 82
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "beste",
+    "boot"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_vc6",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Bestes Fahrzeug – Flugzeug: Mammoth Dodo (Wasserflugzeug)",
+   "sub": "Flugzeug",
+   "text": "Laut Red Bull das vielseitigste Flugzeug: Ostküste von Goose Key, südlich von Capri oder am Steg im Norden von Lummox. Der Luxusjet Cellerica Shamal ist ein Ultra-Luxe-Fahrzeug nach Andys Questreihe (Kap. 3).",
+   "check": false,
+   "pos": {
+    "x": 33,
+    "y": 113
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "beste",
+    "flugzeug",
+    "jet"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_vc7",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Bestes Fahrzeug – Hubschrauber: Nagasaki Sea Sparrow",
+   "sub": "Hubschrauber",
+   "text": "Für Luftfahrzeuge zeigt das Spiel keine Werte. Empfohlen wird der Sea Sparrow (kann auf dem Wasser landen). Dazu kommen die Ultra-Luxe-Helis.",
+   "status": "unbestaetigt",
+   "note": "Nur eine Quelle oder Quellen uneinig.",
+   "check": false,
+   "pos": {
+    "x": 52,
+    "y": 92
+   },
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "beste",
+    "hubschrauber",
+    "heli"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Schnellste Autos",
+     "url": "https://www.gameleap.com/articles/gta-6-fastest-cars-top-speed"
+    },
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_v_rare",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Seltenste Fahrzeuge: die 19 Ultra-Luxe-Fahrzeuge",
+   "sub": "Fortschritt → Fahrzeuge → Außergewöhnliche",
+   "text": "Die 19 Ultra-Luxe-Fahrzeuge sind die seltensten Einzelstücke. Einige davon sind verpassbar!",
+   "steps": [
+    "VERPASSBAR: 1010 Cheetah (fünf 1010-Wandbilder scannen).",
+    "VERPASSBAR: Drachentor-Furia (Dragon Gate Furia), nur in Kap. 4 vor dem Y Hotel.",
+    "VERPASSBAR: Gentrifizierer-Comet, Questreihe in Kap. 3.",
+    "Ultimate Edition: Grotti Preziosa Cheetah und Shitzu Typhoon Squalo.",
+    "Außerdem: Dantes Vitello, Dolce Vita RSX, Diamant-Jubilee, Fatstaks Dubsta, Honigwaben-Emerus, Mosaik-Dibnah (Jacht), Rauls Tempesta, Royal Ruby Emerus, Purple Drank Emerus, Andrew Node’s Thrax, Cellerica Shamal (Jet) sowie Ultra-Luxe-Hubschrauber (Atlantik-Volatus, Lawinen-Supervolito, Libellen-Volatus)."
+   ],
+   "check": false,
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "seltenste",
+    "selten",
+    "ultra luxe",
+    "verpassbar",
+    "einzigartig"
+   ],
+   "src": [
+    {
+     "name": "GIGA – Alle 19 Ultra-Luxe-Fahrzeuge",
+     "url": "https://www.giga.de/games/gta-6-alle-19-ultra-luxe-fahrzeuge-finden-gentrifizierer-comet-cellerica-jet-mehr--01M9G5FNRNJHZ9AA3DNHR2XEXT"
+    }
+   ]
+  },
+  {
+   "id": "b_v_early",
+   "cat": "besten",
+   "group": "Fahrzeuge",
+   "title": "Beste Autos am Anfang (gratis)",
+   "sub": "ohne Tracker",
+   "text": "Ohne Tracker und gratis mitzunehmen: die drei Emerus-Sondermodelle und Andrew Node’s Thrax (siehe oben). Weitere Tipps:",
+   "steps": [
+    "Rauls Tempesta: Geschenk von Randy nach „Delivery Day“ (dt. „Liefertag“).",
+    "Für Raubzüge: Kastenwagen wie Burrito oder Speedo transportieren mehr Beute als Sportwagen (Mein-MMO).",
+    "Gunrunner Kamacho mit Seilwinde für Geldautomaten-Raub (Leonida Carrier Warehouse, Balsero)."
+   ],
+   "check": false,
+   "tags": [
+    "fahrzeug",
+    "auto",
+    "anfang",
+    "gratis",
+    "kostenlos",
+    "beste",
+    "van",
+    "raub"
+   ],
+   "src": [
+    {
+     "name": "games.gg – Autos mit dem höchsten Wert",
+     "url": "https://games.gg/grand-theft-auto-vi/guides/highest-sell-value-cars-gta-6/"
+    },
+    {
+     "name": "Mein-MMO – Sportwagen nicht die beste Wahl",
+     "url": "https://mein-mmo.de/gta-6-sportwagen-nicht-direkt-beste-wahl/"
+    }
+   ]
+  },
+  {
+   "id": "b_money",
+   "cat": "besten",
+   "group": "Geld & Sonstiges",
+   "title": "Beste Geldquellen (Rangliste)",
+   "sub": "bis 205.000 $ pro Raub",
+   "text": "GIGA und KeenGamer kommen zur selben Reihenfolge:",
+   "steps": [
+    "Große Banktresore: bis 205.000 $ (meist 100.000–200.000 $). Ab Yasmanis Mission „That’s Where the Money Is…“ (dt. „Da ist das Geld…“), Ende Kap. 4. 8 Tresore, sofort 4 Sterne.",
+    "Randys Wunschliste: beworben mit 30.000 $+ pro Auto (Kap. 3). Spieler berichten von 6.400–20.600 $ Grundpreis plus Zustandsbonus. Spitze: Granforma Zorrusso 21.250 $ + bis 10.000 $ Bonus.",
+    "Kleine Banken: 5.000–45.000 $ (ab „Credit Check“, dt. „Kreditwürdigkeit“).",
+    "Juweliere: 10.000–25.000 $ (Kap. 3).",
+    "Pilot Petes Lieferungen: 10.000–20.000 $ (nur Jason, Kap. 4).",
+    "Andere Kriminelle ausrauben: 1.000–15.000 $.",
+    "Demolition Derby in Ambrosia: 3.800–6.300 $ pro Sieg.",
+    "Jagd für Bret (ab Kap. 2).",
+    "Gestohlene Autos an Moses: 1.000–5.000 $."
+   ],
+   "tips": [
+    "Drogen verkaufst du am besten bei Tyrone, Schmuck bei Yasmani.",
+    "Früher Tipp: Lagerhalle von Apollo Aggregates östlich von Hamlet (ca. 14.400 $)."
+   ],
+   "check": false,
+   "tags": [
+    "geld",
+    "beste",
+    "reich",
+    "verdienen",
+    "money",
+    "tresor",
+    "bank"
+   ],
+   "src": [
+    {
+     "name": "GIGA – Geld verdienen (bis 205.000 $)",
+     "url": "https://www.giga.de/games/gta-6-geld-verdienen-diese-methoden-bringen-euch-bis-zu-205-000-dollar-ein--01M86MKSWHGDCT40NXSQ3122D9"
+    },
+    {
+     "name": "KeenGamer – Schnell Geld verdienen",
+     "url": "https://www.keengamer.com/articles/guides/gta-vi-best-ways-to-make-money-fast/"
+    },
+    {
+     "name": "PowerPyx – Alle Raubarten",
+     "url": "https://www.powerpyx.com/gta-6-all-robbery-types/"
+    }
+   ]
+  },
+  {
+   "id": "b_heist",
+   "cat": "besten",
+   "group": "Geld & Sonstiges",
+   "title": "Höchste Raub-Auszahlung",
+   "sub": "Große Banktresore: bis 205.000 $",
+   "text": "Die großen Banktresore zahlen am meisten. Bei den Story-Coups bringt „VCIA Takedown“ fest 250.000 $, „The Cartel Heist“ etwa 120.000 $.",
+   "check": false,
+   "tags": [
+    "raub",
+    "heist",
+    "beste",
+    "teuerste",
+    "geld",
+    "tresor",
+    "coup"
+   ],
+   "src": [
+    {
+     "name": "GIGA – Geld verdienen (bis 205.000 $)",
+     "url": "https://www.giga.de/games/gta-6-geld-verdienen-diese-methoden-bringen-euch-bis-zu-205-000-dollar-ein--01M86MKSWHGDCT40NXSQ3122D9"
+    },
+    {
+     "name": "PowerPyx – Alle Raubarten",
+     "url": "https://www.powerpyx.com/gta-6-all-robbery-types/"
+    }
+   ]
+  },
+  {
+   "id": "b_garage",
+   "cat": "besten",
+   "group": "Geld & Sonstiges",
+   "title": "Beste Garage & Unterkunft",
+   "sub": "Pegassi Residences (gratis, 3 Plätze)",
+   "text": "Häuser oder Firmen kannst du nicht kaufen. Die beste Garage ist die Pegassi Residences Garage: gratis, 3 Stellplätze, aus „Operation Salvage Glory“ (Kap. 5). Die beste Unterkunft ist die Pegassi Towers Residence (Kap. 5). Die günstigste Kauf-Garage ist das Mitchell Auto Center (4.000 $), die teuerste Atlantic Court (40.000 $).",
+   "status": "unbestaetigt",
+   "note": "Eine Quelle verbindet die Pegassi-Garage mit Sondereditionen/GTA+.",
+   "check": false,
+   "tags": [
+    "garage",
+    "immobilie",
+    "beste",
+    "unterkunft",
+    "safehouse"
+   ],
+   "src": [
+    {
+     "name": "GameLeap – Unterkünfte & Garagen",
+     "url": "https://www.gameleap.com/articles/gta-6-safehouses-properties"
+    }
+   ]
+  },
+  {
+   "id": "b_armor",
+   "cat": "besten",
+   "group": "Geld & Sonstiges",
+   "title": "Beste Schutzweste",
+   "sub": "Es gibt nur eine Sorte",
+   "text": "Alle Westen schützen gleich, die Farbe ändert nur den Preis: 225 $ bei Chuck’s Tackle & Shot (Key Lento), sonst 250 $ (Grün/Braun) oder 275 $ (Braun-Tarn). Kaputte Westen lassen sich nicht reparieren, eine neue musst du selbst anlegen.",
+   "check": false,
+   "pos": {
+    "x": 58,
+    "y": 106
+   },
+   "tags": [
+    "schutzweste",
+    "weste",
+    "beste",
+    "ruestung",
+    "guenstigste"
+   ],
+   "src": [
+    {
+     "name": "Beebom – Beste Waffen",
+     "url": "https://beebom.com/gta-6-best-weapons/"
+    }
+   ]
+  },
+  {
+   "id": "b_collect",
+   "cat": "besten",
+   "group": "Geld & Sonstiges",
+   "title": "Wertvollstes Sammelobjekt",
+   "sub": "keine gesicherte Angabe",
+   "text": "Doppelte Sammelkarten, Meteoriten und Gold-Dublonen verkaufst du im Pfandhaus. Eine einzelne Quelle nennt die Karte „Leroy Rook (Gold)“ mit 8.500 $ als wertvollste. Angebliche „500.000-$-Schätze“ stammen von unseriösen Seiten.",
+   "status": "unbestaetigt",
+   "check": false,
+   "tags": [
+    "sammelobjekt",
+    "wertvollste",
+    "teuerste",
+    "karte",
+    "schatz"
    ]
   }
  ]

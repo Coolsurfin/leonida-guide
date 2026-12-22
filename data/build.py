@@ -3,6 +3,7 @@ import json, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import part_core as C
 import part_hundred  # noqa: fügt Einträge hinzu
+import part_best  # noqa: Bestenlisten
 try:
     from part_walk import WALK, WALK_SRC, ORDER
 except ImportError:

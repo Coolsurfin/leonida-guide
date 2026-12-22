@@ -42,11 +42,13 @@
       return { e, hay, title: norm(e.title), tags: norm((e.tags || []).join(' ') + ' ' + (e.aliases || []).join(' ')) };
     });
   }
+  const stem = w => w.length > 5 ? w.replace(/(sten|ster|stes|ste|en|er|es|em|e|n|s)$/, '') : w;
   function expand(tok) {
     const out = [tok];
+    const st = stem(tok); if (st !== tok && st.length > 3) out.push(st);
     for (const k in SYN) {
       const group = [k].concat(SYN[k]).map(norm);
-      if (group.some(g => g === tok || (tok.length > 3 && g.startsWith(tok)))) out.push(...group);
+      if (group.some(g => g === tok || stem(g) === st || (tok.length > 3 && g.startsWith(tok)))) out.push(...group);
     }
     return Array.from(new Set(out));
   }
