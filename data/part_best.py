@@ -42,17 +42,17 @@ best('b_w_dmg', 'Waffen', 'Stärkste Waffe (höchster Schaden): Hauners H-AT', '
      tips=['Beebom bevorzugt den GLR40: besseres Handling, und Raketen für den H-AT sind knapp.'], p='Balsero',
      tags=WT + ['raketenwerfer', 'granatwerfer', 'werfer', 'h-at', 'glr40', 'ff-50', 'schaden'], src=[OFZEN, BEEBOM])
 CATB = [
- ('Pistole', 'Gils Kalinga .50', '7,0 / 4,3 / 7,9 / 5,0', 'Gratis-Belohnung aus der Story-Mission „Safe Word“ (Kap. 3). VERPASSBAR: Nur wenn du die Tresor-Übung machst. Günstige Alternative: Duke 1922 (1.050 $).', 'pistole', None),
- ('Revolver', 'Scorpio Akulus', '7,0 / 4,2 / 7,6 / 6,0', '3.000 $ bei Iron & Oak oder Big Shots. Nur eine Quelle.', 'revolver', None),
- ('Maschinenpistole', 'Vom Feuer VF5', '4,2 / 5,0 / 6,7 / 4,5', '2.325 $, ausgewogenste MP, freigeschaltet nach 8 gekauften Waffen.', 'maschinenpistole smg', None),
- ('Schrotflinte', 'Shrewsbury Drifter', '8,0 / 4,1 / 5,0 / 2,5', '1.150 $ bei Chuck’s Tackle & Shot oder Big Shots. Nur 2 Patronen, keine Aufsätze, aber enormer Schaden auf kurze Distanz.', 'schrotflinte shotgun', 'Key Lento'),
- ('Sturmgewehr / taktisches Gewehr', 'ADB FRA', '5,8 / 5,0 / 5,3 / 6,9', '2.900 $, mehr Schaden und Reichweite als die 5,56-Karabiner. Günstige Alternative: Duke 556 (1.450 $). Eine deutsche Seite nennt die Variante „Kolt & Associates 556“.', 'sturmgewehr gewehr rifle', None),
- ('Scharfschützengewehr', 'Fairview FF-SR', '8,0 / 9,0 / 2,4 / 7,8', 'Siehe „Beste Waffe insgesamt“. Mehr Schaden: FF-50 (8,5).', 'scharfschuetzengewehr sniper', 'Watson Bay'),
- ('Werfer', 'Hauners H-AT oder Deever Tech GLR40', '9,6 bzw. 9,2 Schaden', 'Siehe „Stärkste Waffe“. Die Quellen sind uneinig, welcher besser ist.', 'werfer raketenwerfer granatwerfer', 'Balsero'),
- ('Nahkampf', 'Überlebensmesser', 'Nahkampfwaffen haben keine Werte', '315 $ bei Ammu-Nation. Den Schlagring gibt es zusätzlich in „Headliners“.', 'nahkampf messer melee', None),
+ ('Beste Pistole', 'Gils Kalinga .50', '7,0 / 4,3 / 7,9 / 5,0', 'Gratis-Belohnung aus der Story-Mission „Safe Word“ (Kap. 3). VERPASSBAR: Nur wenn du die Tresor-Übung machst. Günstige Alternative: Duke 1922 (1.050 $).', 'pistole', None),
+ ('Bester Revolver', 'Scorpio Akulus', '7,0 / 4,2 / 7,6 / 6,0', '3.000 $ bei Iron & Oak oder Big Shots. Nur eine Quelle.', 'revolver', None),
+ ('Beste Maschinenpistole', 'Vom Feuer VF5', '4,2 / 5,0 / 6,7 / 4,5', '2.325 $, ausgewogenste MP, freigeschaltet nach 8 gekauften Waffen.', 'maschinenpistole smg', None),
+ ('Beste Schrotflinte', 'Shrewsbury Drifter', '8,0 / 4,1 / 5,0 / 2,5', '1.150 $ bei Chuck’s Tackle & Shot oder Big Shots. Nur 2 Patronen, keine Aufsätze, aber enormer Schaden auf kurze Distanz.', 'schrotflinte shotgun', 'Key Lento'),
+ ('Bestes Sturmgewehr / taktisches Gewehr', 'ADB FRA', '5,8 / 5,0 / 5,3 / 6,9', '2.900 $, mehr Schaden und Reichweite als die 5,56-Karabiner. Günstige Alternative: Duke 556 (1.450 $). Eine deutsche Seite nennt die Variante „Kolt & Associates 556“.', 'sturmgewehr gewehr rifle', None),
+ ('Bestes Scharfschützengewehr', 'Fairview FF-SR', '8,0 / 9,0 / 2,4 / 7,8', 'Siehe „Beste Waffe insgesamt“. Mehr Schaden: FF-50 (8,5).', 'scharfschuetzengewehr sniper', 'Watson Bay'),
+ ('Bester Werfer', 'Hauners H-AT oder Deever Tech GLR40', '9,6 bzw. 9,2 Schaden', 'Siehe „Stärkste Waffe“. Die Quellen sind uneinig, welcher besser ist.', 'werfer raketenwerfer granatwerfer', 'Balsero'),
+ ('Beste Nahkampfwaffe', 'Überlebensmesser', 'Nahkampfwaffen haben keine Werte', '315 $ bei Ammu-Nation. Den Schlagring gibt es zusätzlich in „Headliners“.', 'nahkampf messer melee', None),
 ]
 for i, (cat, name, st, txt, kw, p) in enumerate(CATB):
-    best(f'b_wc{i}', 'Waffen', f'Beste {cat}: {name}', st, txt, status='unbestaetigt' if i in (1, 4, 6) else None,
+    best(f'b_wc{i}', 'Waffen', f'{cat}: {name}', st, txt, status='unbestaetigt' if i in (1, 4, 6) else None,
          note='Nur eine Quelle oder Quellen uneinig.' if i in (1, 4, 6) else None, p=p, tags=WT + kw.split(), src=[BEEBOM, OFZEN, GIGA_W])
 best('b_w_mg', 'Waffen', 'Bestes Maschinengewehr', 'keine Rangliste', 'Es gibt das ADB M350 (10.000 $) und das Goodwin LMG 6 (15.250 $), aber keine Quelle vergleicht sie. Ein Unikat-LMG-6 (Francisco’s) gibt es in „VCIA Takedown“.',
      status='unbestaetigt', tags=WT + ['maschinengewehr', 'lmg'], src=[GIGA_W])
@@ -89,7 +89,7 @@ CLS = [
  ('Muscle-Car', 'Bravado Devil’s Rope Gauntlet', 'Höchster Tempo-Wert der Muscle-Cars (8,3), Verkaufswert ca. 21.890 $. Steht in der Hog Stars Garage in Ambrosia, bewacht von Bikern.', 'Ambrosia', 'muscle gauntlet'),
  ('Geländewagen', 'Mer-Can Outlaw', 'Laut Red Bull und Dexerto der beste Offroader. Steht am Cottonmouth Lake (Mariana), ist aber evtl. nur in der Ultimate Edition. Alternativen: ’72 Western Cliffhanger oder ’67 Vapid Dominator Buggy.', 'Grassrivers', 'gelaende offroad'),
  ('Motorrad', 'Principe Burnished Alvino', 'Höchstes Serientempo der Motorräder (7,6), in einer Villengarage auf Starfish Island. Beste Straßenmaschine: Nagasaki SFB 1000 (7,1, getunt 8,2). Bestes Dirtbike: ’72 Western Cliffhanger.', 'Starfish Island', 'motorrad bike'),
- ('Boot', 'Shitzu Squalo', 'Laut Red Bull das beste Boot. Ohne Ultimate Edition stiehlst du es mit dem Key Cloner in den Häfen von Ocean Beach oder Washington Beach.', 'Ocean Beach', 'boot'),
+ ('Boot', 'Shitzu Squalo', 'Laut Red Bull das beste Boot. Ohne Ultimate Edition stiehlst du es mit dem Schlüsselkloner in den Häfen von Ocean Beach oder Washington Beach.', 'Ocean Beach', 'boot'),
  ('Flugzeug', 'Mammoth Dodo (Wasserflugzeug)', 'Laut Red Bull das vielseitigste Flugzeug: Ostküste von Goose Key, südlich von Capri oder am Steg im Norden von Lummox. Der Luxusjet Cellerica Shamal ist ein Ultra-Luxe-Fahrzeug nach Andys Questreihe (Kap. 3).', 'Goose Key', 'flugzeug jet'),
  ('Hubschrauber', 'Nagasaki Sea Sparrow', 'Für Luftfahrzeuge zeigt das Spiel keine Werte. Empfohlen wird der Sea Sparrow (kann auf dem Wasser landen). Dazu kommen die Ultra-Luxe-Helis.', 'Watson Bay', 'hubschrauber heli'),
 ]

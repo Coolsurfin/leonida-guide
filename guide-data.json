@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "updated": "22.12.2026",
  "updateUrl": "https://raw.githubusercontent.com/Coolsurfin/leonida-guide/main/guide-data.json",
  "categories": [
@@ -207,7 +207,10 @@
    "trophy",
    "achievement",
    "erfolg",
-   "trophaeen"
+   "trophaeen",
+   "trophy",
+   "achievement",
+   "erfolg"
   ],
   "militaer": [
    "military",
@@ -301,6 +304,56 @@
    "kostenlos",
    "umsonst",
    "free"
+  ],
+  "trennschleifer": [
+   "cut-off tool",
+   "cutoff",
+   "flex"
+  ],
+  "schluesselkloner": [
+   "key cloner",
+   "schluessel klonen"
+  ],
+  "pickpistole": [
+   "snap gun",
+   "dietrich",
+   "schloss knacken"
+  ],
+  "fremde": [
+   "strangers",
+   "freaks",
+   "nebenquest"
+  ],
+  "verbrecherprofil": [
+   "criminal profile",
+   "kriminelles profil",
+   "professionell",
+   "abgebrueht",
+   "gewalttaetig",
+   "psycho"
+  ],
+  "hehler": [
+   "fence",
+   "verkaufen"
+  ],
+  "fahndungslevel": [
+   "wanted",
+   "sterne",
+   "polizei"
+  ],
+  "aussergewoehnliche": [
+   "standouts",
+   "standout",
+   "ultra luxe"
+  ],
+  "farbbomben": [
+   "dye pack",
+   "jammer"
+  ],
+  "sparkonto": [
+   "family savings",
+   "familiensparkonto",
+   "tomas fonds"
   ]
  },
  "map": {
@@ -495,7 +548,7 @@
    "sub": "Kapitel 1 · Mission 1/22",
    "text": "Lucias Vorgeschichte im Gefängnis, mit einer Rückblende auf den Überfall, der sie hinter Gitter gebracht hat.",
    "tips": [
-    "Den Laden aus dem Prolog kannst du später als Lucia erneut ausrauben und zu Fuß fliehen. Das gibt die Trophäe „Bad Luck, I Guess“."
+    "Den Laden aus dem Prolog kannst du später als Lucia erneut ausrauben und zu Fuß fliehen. Das gibt die Trophäe „Weil’s dumm gelaufen ist“."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
@@ -2123,7 +2176,7 @@
    "text": "Einführung ins Autoknacken, Scannen und Registrieren. Bei PowerPyx heißt die Mission „Moses (Take A Vehicle to Moses)“.",
    "tips": [
     "Tracker-Stufen: günstige Autos haben meist keinen, Mittelklasse einen normalen, Supersportwagen einen erweiterten.",
-    "Ein normaler Tracker meldet der Polizei den Diebstahlort. Ein erweiterter ruft bei langsamer Fahrt die Polizei und braucht den Key Cloner (Kapitel 3).",
+    "Ein normaler Tracker meldet der Polizei den Diebstahlort. Ein erweiterter ruft bei langsamer Fahrt die Polizei und braucht den Schlüsselkloner (Kapitel 3).",
     "Autos, die zu nah an der Garage gestohlen wurden, nimmt Moses nicht. Die große Hauptstraße im Zentrum von Port Gellhorn ist aber in Ordnung.",
     "Die Garagenplätze sind begrenzt. Kaufe weitere Garagen oder verkaufe Autos. Neu registrieren kostet ein paar tausend Dollar.",
     "Belohnung: Slim Jim (Autoknacker). Danach kaufst du Garagen über die App „Vice City Real Estate“, die App „Scooter Bros“ wird freigeschaltet und Moses kauft gestohlene Autos an."
@@ -2427,7 +2480,7 @@
     "Figur": "Lucia, danach Jason",
     "Auftraggeber": "Jason / Lucia",
     "Startpunkt": "Starlet Motel (Motelsymbol wird pink)",
-    "Belohnung / Freischaltung": "Trophäe „Trust“. Beide Figuren bekommen ein persönliches Fahrzeug, Jason ist wieder spielbar."
+    "Belohnung / Freischaltung": "Trophäe „Volles Vertrauen“. Beide Figuren bekommen ein persönliches Fahrzeug, Jason ist wieder spielbar."
    },
    "steps": [
     "Zu Hank’s Waffles fahren.",
@@ -3111,7 +3164,7 @@
    "sub": "Kapitel 3 · Mission 6/26",
    "text": "Tyrones Strang hat 3 Teile: die 14 Labore zerstören (siehe „Kitty Litter Labs“), dann „Spin On This“, dann „Collect Tyrone’s Gift“.",
    "status": "unbestaetigt",
-   "note": "Laut PowerPyx keine Pflicht-Story-Mission, sondern ein Nebenstrang von Tyrone (Strangers & Freaks). Player.One führt ihn als Hauptmission.",
+   "note": "Laut PowerPyx keine Pflicht-Story-Mission, sondern ein Nebenstrang von Tyrone (Fremde & Freaks). Player.One führt ihn als Hauptmission.",
    "tags": [
     "mission",
     "story",
@@ -3182,7 +3235,7 @@
    "sub": "Kapitel 3 · Mission 7/26",
    "text": "14 Drogenlabore in Balsero, Rockridge, Crosstown, Decor District, Little Cuba, Salton, Tequesta und Vice-Dale. Das erste („Story Lab“) zeigt dir Tyrone.",
    "status": "unbestaetigt",
-   "note": "Laut PowerPyx keine Pflicht-Story-Mission, sondern ein Nebenstrang von Tyrone (Strangers & Freaks). Player.One führt ihn als Hauptmission.",
+   "note": "Laut PowerPyx keine Pflicht-Story-Mission, sondern ein Nebenstrang von Tyrone (Fremde & Freaks). Player.One führt ihn als Hauptmission.",
    "tags": [
     "mission",
     "story",
@@ -3641,7 +3694,7 @@
    "tips": [
     "Wachen schnell bedrohen oder ihnen die Waffe aus der Hand schießen (Profi-Wertung). Schüsse ins Knie sind nicht tödlich.",
     "Haftbomben sind optional.",
-    "Belohnung: Farbpatronen-Störsender (Dye Pack Jammer) für Banküberfälle."
+    "Belohnung: Farbbomben-Störgerät (Dye Pack Jammer) für Banküberfälle."
    ],
    "note": "Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.",
    "tags": [
@@ -3748,10 +3801,10 @@
     "Figur": "Lucia oder Jason",
     "Auftraggeber": "Randy",
     "Startpunkt": "Garage der Hathaway Apartments, Ocean Beach",
-    "Belohnung / Freischaltung": "21.250 $ (+10.000 $ bei sehr gutem Zustand), Key Cloner. Randys Wunschliste startet (nötig für die Trophäe „Supply & Demand“)."
+    "Belohnung / Freischaltung": "21.250 $ (+10.000 $ bei sehr gutem Zustand), Schlüsselkloner. Randys Wunschliste startet (nötig für die Trophäe „Angebot & Nachfrage“)."
    },
    "steps": [
-    "Den Key Cloner aufs Handy installieren.",
+    "Den Schlüsselkloner aufs Handy installieren.",
     "Im Erdgeschoss der Garage nach dem Granforma Zorrusso suchen.",
     "Ihn stehlen: rechten Stick halten, wenn der pinke Marker erscheint.",
     "Zu Randys Showroom fahren. Der erweiterte Tracker läuft: Fährst du zu langsam, füllt sich ein Balken, und die Polizei wird alarmiert.",
@@ -4463,7 +4516,7 @@
     "Figur": "Lucia & Jason",
     "Auftraggeber": "Raul",
     "Startpunkt": "Planungsraum in Stockyard",
-    "Belohnung / Freischaltung": "120.000 $ und Trophäe „Break the Bank“. Danach beginnt Kapitel 4 („Ocean Beach“)."
+    "Belohnung / Freischaltung": "120.000 $ und Trophäe „Sprenge die Bank“. Danach beginnt Kapitel 4 („Ocean Beach“)."
    },
    "steps": [
     "Als Lucia zu den Funkmasten fahren und die Ladungen zünden.",
@@ -5503,7 +5556,7 @@
     "Figur": "Lucia & Jason (Wechsel)",
     "Auftraggeber": "Andrés",
     "Startpunkt": "Megamundo-Zentrale, Downtown",
-    "Belohnung / Freischaltung": "30.000 $ und Trophäe „Family Matters“"
+    "Belohnung / Freischaltung": "30.000 $ und Trophäe „Familienangelegenheiten“"
    },
    "steps": [
     "Zum Steinbruch südlich des Flughafens fahren. Lucia steigt am Übergabeort aus.",
@@ -6432,7 +6485,7 @@
     "Figur": "Lucia & Jason (Wechsel)",
     "Auftraggeber": "Vinny",
     "Startpunkt": "Penthouse",
-    "Belohnung / Freischaltung": "50.000 $, Penthouse Pegassi Residences, alle Waffen, Ausrüstung und Outfits zurück, Garagen NE 15th Street und Pegassi Residences, Trophäe „Snow Storm“"
+    "Belohnung / Freischaltung": "50.000 $, Penthouse Pegassi Residences, alle Waffen, Ausrüstung und Outfits zurück, Garagen NE 15th Street und Pegassi Residences, Trophäe „Der Schneesturm“"
    },
    "steps": [
     "Als Lucia mit dem Boot zum Brückenpfeiler, Sprengsätze anbringen (Licht hinten hellgrün, dann R2/RT und X/A), beide Seiten.",
@@ -6578,7 +6631,7 @@
     "Figur": "Jason & Lucia (Wechsel)",
     "Auftraggeber": "Jason / Lucia (startet automatisch)",
     "Startpunkt": "Key Lento, County Mariana",
-    "Belohnung / Freischaltung": "Gold-Trophäe „You Gotta Know When to Get Off“. Die 100 %-Checkliste und die Cheats werden freigeschaltet."
+    "Belohnung / Freischaltung": "Gold-Trophäe „Du musst wissen, wann du abspringen musst“. Die 100 %-Checkliste und die Cheats werden freigeschaltet."
    },
    "steps": [
     "In Brians Hangar Waffen, Weste und Sprengstoff nehmen und die pinke Zone verlassen.",
@@ -6642,7 +6695,7 @@
    "steps": [
     "Geparktes Auto mit der WAiNK-App scannen. Du siehst Schloss, Alarm, Tracker, Wiederverkaufswert, Registrierungskosten und das richtige Einbruchwerkzeug.",
     "Ab Kapitel 2 darfst du gestohlene Autos ohne Tracker („No Tracker“) behalten.",
-    "Keyless-Luxusautos brauchen den Key Cloner (Kapitel 3).",
+    "Keyless-Luxusautos brauchen den Schlüsselkloner (Kapitel 3).",
     "Garagen kaufst du in der App „Vice City Real Estate“ (nach der Moses-Mission in Kapitel 2).",
     "Über die App „Scooter Bros“ lässt du dir dein Fahrzeug gegen Gebühr bringen.",
     "Militärfahrzeuge kannst du fahren, aber nicht registrieren."
@@ -11067,7 +11120,7 @@
    "id": "eq5",
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
-   "title": "Trennschleifer (Cut-Off Tool)",
+   "title": "Trennschleifer (Trennschleifer)",
    "sub": "Kapitel 3 „Meet the Heders“",
    "chapter": 3,
    "text": "Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
@@ -11146,14 +11199,14 @@
    "id": "eq9",
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
-   "title": "Snap Gun",
+   "title": "Pickpistole (Snap Gun)",
    "sub": "Kapitel 3 „Yasmani’s Jewelry Jobs“",
    "chapter": 3,
    "text": "Öffnet Schlösser. Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
    "tags": [
     "ausruestung",
     "werkzeug",
-    "snap gun"
+    "pickpistole (snap gun)"
    ],
    "src": [
     {
@@ -11166,7 +11219,7 @@
    "id": "eq10",
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
-   "title": "Key Cloner",
+   "title": "Schlüsselkloner",
    "sub": "Kapitel 3 „Clonin’ Keys, Makin’ Gs“",
    "chapter": 3,
    "text": "Für Keyless-Luxusautos. Ist zugleich ein Handy-Plugin. Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
@@ -11188,7 +11241,7 @@
    "id": "eq11",
    "cat": "ausruestung",
    "group": "Ausrüstung (12 Gegenstände)",
-   "title": "Farbpatronen-Störsender (Dye Pack Jammer)",
+   "title": "Farbbomben-Störgerät (Dye Pack Jammer)",
    "sub": "Kapitel 3 „Credit Check“",
    "chapter": 3,
    "text": "Für Banküberfälle. Alle Ausrüstung bleibt im Inventar und wird über das Gegenstandsrad gewählt.",
@@ -11444,7 +11497,7 @@
    "cat": "ausruestung",
    "group": "Handy-Apps",
    "title": "Einstellungen",
-   "sub": "Auch Plugins: Polizeiscanner und Key Cloner",
+   "sub": "Auch Plugins: Polizeiscanner und Schlüsselkloner",
    "check": false,
    "tags": [
     "app",
@@ -14302,7 +14355,7 @@
     "Ziel": "100 Stück",
     "Anteil am 100 %": "6 % (Gewichtung laut GTABase, unbestätigt)"
    },
-   "text": "Nebenmissionen und Handlungsstränge: Lieferungen für Moses und Randy, Kitty-Litter-Labore, Angeln mit Cal, Meditationen, Strangers & Freaks. Es gibt geschätzt 200–300.",
+   "text": "Nebenmissionen und Handlungsstränge: Lieferungen für Moses und Randy, Kitty-Litter-Labore, Angeln mit Cal, Meditationen, Fremde & Freaks. Es gibt geschätzt 200–300.",
    "tags": [
     "100",
     "hundert",
@@ -15766,12 +15819,12 @@
   {
    "id": "sf0",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Dr. Merle / No Flushers",
    "sub": "jederzeit · zählt für Trophäe",
    "text": "The Final Flush (Treffen bei Frank’s Waffles)",
    "status": "widerspruch",
-   "note": "Für die Silber-Trophäe „Strangers & Freaks“ brauchst du 8 zählende Stränge (PowerPyx markiert 9). Die Angaben zur Gesamtzahl der Nebenmissionen schwanken zwischen 26 und über 60.",
+   "note": "Für die Silber-Trophäe „Fremde & Freaks“ brauchst du 8 zählende Stränge (PowerPyx markiert 9). Die Angaben zur Gesamtzahl der Nebenmissionen schwanken zwischen 26 und über 60.",
    "tags": [
     "nebenmission",
     "strangers",
@@ -15790,7 +15843,7 @@
   {
    "id": "sf1",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Freddie",
    "sub": "jederzeit · zählt für Trophäe",
    "text": "Retest Freddie’s Defenses",
@@ -15812,7 +15865,7 @@
   {
    "id": "sf2",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Dodos-Rising-Demonstranten",
    "sub": "jederzeit · zählt für Trophäe",
    "text": "Bring Out the Chimp · Sisters of the Sea · Twin Flames (Fracking-Gelände) · Dodo Rise",
@@ -15834,7 +15887,7 @@
   {
    "id": "sf3",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Scarlet",
    "sub": "jederzeit",
    "text": "Scarlet Sun",
@@ -15856,7 +15909,7 @@
   {
    "id": "sf4",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Shirley",
    "sub": "Kapitel 1",
    "chapter": 1,
@@ -15880,11 +15933,11 @@
   {
    "id": "sf5",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Kenton Rees",
    "sub": "Kapitel 1",
    "chapter": 1,
-   "text": "Search the Dive Sites · Check in with Kenton · Maritime Dispute (Kap. 3, Trophäe „This Was No Boat Accident“)",
+   "text": "Search the Dive Sites · Check in with Kenton · Maritime Dispute (Kap. 3, Trophäe „Das war kein Bootsunfall“)",
    "tags": [
     "nebenmission",
     "strangers",
@@ -15903,11 +15956,11 @@
   {
    "id": "sf6",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Cal",
    "sub": "Kapitel 1",
    "chapter": 1,
-   "text": "Catch a Bigger Fish: Angeln, Trophäe „Baited My Tackle“",
+   "text": "Catch a Bigger Fish: Angeln, Trophäe „Aalflüsterer“",
    "tags": [
     "nebenmission",
     "strangers",
@@ -15926,7 +15979,7 @@
   {
    "id": "sf7",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Kirk",
    "sub": "Kapitel 1 · zählt für Trophäe",
    "chapter": 1,
@@ -15949,7 +16002,7 @@
   {
    "id": "sf8",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Kyle",
    "sub": "Kapitel 2 · zählt für Trophäe",
    "chapter": 2,
@@ -15972,7 +16025,7 @@
   {
    "id": "sf9",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Alvan",
    "sub": "Kapitel 2 · zählt für Trophäe",
    "chapter": 2,
@@ -15995,7 +16048,7 @@
   {
    "id": "sf10",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Moses",
    "sub": "Kapitel 2",
    "chapter": 2,
@@ -16018,7 +16071,7 @@
   {
    "id": "sf11",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Bret Vogel",
    "sub": "Kapitel 2",
    "chapter": 2,
@@ -16041,11 +16094,11 @@
   {
    "id": "sf12",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Billy",
    "sub": "Kapitel 2",
    "chapter": 2,
-   "text": "Thrillbillies (Mud Club) · Twist Wrist, Smash, Grab · Mall Rats · The Impaler · Hometown Heroes (Trophäe „The Lone Rider“)",
+   "text": "Thrillbillies (Mud Club) · Twist Wrist, Smash, Grab · Mall Rats · The Impaler · Hometown Heroes (Trophäe „Der letzte Biker“)",
    "tags": [
     "nebenmission",
     "strangers",
@@ -16064,7 +16117,7 @@
   {
    "id": "sf13",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Wyman",
    "sub": "Kapitel 2",
    "chapter": 2,
@@ -16087,7 +16140,7 @@
   {
    "id": "sf14",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Yago",
    "sub": "Kapitel 3 · zählt für Trophäe",
    "chapter": 3,
@@ -16111,11 +16164,11 @@
   {
    "id": "sf15",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Andy",
    "sub": "Kapitel 3",
    "chapter": 3,
-   "text": "Nur Lucia: Climbing the Cellerichain 1–3 · Pay the Cellerica Fee · Peach! · Read the Label · Puff Puff Pass (Trophäe „Road to Rehabilitation“)",
+   "text": "Nur Lucia: Climbing the Cellerichain 1–3 · Pay the Cellerica Fee · Peach! · Read the Label · Puff Puff Pass (Trophäe „Der Weg zur Besserung“)",
    "tags": [
     "nebenmission",
     "strangers",
@@ -16134,7 +16187,7 @@
   {
    "id": "sf16",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Yasmani",
    "sub": "Kapitel 3",
    "chapter": 3,
@@ -16157,11 +16210,11 @@
   {
    "id": "sf17",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Randy",
    "sub": "Kapitel 3",
    "chapter": 3,
-   "text": "Randys Wunschliste · Steal the Coquette D10 · Dale Mamba · Mansion Thrax · Delivery Day (Trophäe „Supply & Demand“) · Collect the Tempesta. Belohnung: Garage Domestic Timbers.",
+   "text": "Randys Wunschliste · Steal the Coquette D10 · Dale Mamba · Mansion Thrax · Delivery Day (Trophäe „Angebot & Nachfrage“) · Collect the Tempesta. Belohnung: Garage Domestic Timbers.",
    "tags": [
     "nebenmission",
     "strangers",
@@ -16180,7 +16233,7 @@
   {
    "id": "sf18",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Tyrone",
    "sub": "Kapitel 3",
    "chapter": 3,
@@ -16203,7 +16256,7 @@
   {
    "id": "sf19",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Dunk",
    "sub": "Kapitel 3",
    "chapter": 3,
@@ -16226,7 +16279,7 @@
   {
    "id": "sf20",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Papa Audacity / Unknown Stuntman",
    "sub": "Kapitel 3 · zählt für Trophäe",
    "chapter": 3,
@@ -16249,7 +16302,7 @@
   {
    "id": "sf21",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Eddie Acosta",
    "sub": "Kapitel 4",
    "chapter": 4,
@@ -16272,7 +16325,7 @@
   {
    "id": "sf22",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Pilot Pete",
    "sub": "Kapitel 4 · zählt für Trophäe",
    "chapter": 4,
@@ -16295,7 +16348,7 @@
   {
    "id": "sf23",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Shayna",
    "sub": "Kapitel 4",
    "chapter": 4,
@@ -16319,7 +16372,7 @@
   {
    "id": "sf24",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Geheim: Furries",
    "sub": "jederzeit",
    "text": "No Paws Clause, VERPASSBAR",
@@ -16342,7 +16395,7 @@
   {
    "id": "sf25",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Geheim: Mind Maze Mushroom",
    "sub": "jederzeit",
    "text": "Nicht markiert",
@@ -16364,7 +16417,7 @@
   {
    "id": "sf26",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Geheim: Hyde Island Kidnapper",
    "sub": "jederzeit",
    "text": "Nicht markiert",
@@ -16386,7 +16439,7 @@
   {
    "id": "sf27",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Geheim: Präsident Russo",
    "sub": "jederzeit",
    "text": "Brainwashing",
@@ -16408,10 +16461,10 @@
   {
    "id": "sf28",
    "cat": "neben",
-   "group": "Strangers & Freaks / Handlungsstränge",
+   "group": "Fremde & Freaks / Handlungsstränge",
    "title": "Geheim: UFO",
    "sub": "jederzeit",
-   "text": "Trophäe „The Truth Is Out There“",
+   "text": "Trophäe „Die Wahrheit ist da draußen“",
    "tags": [
     "nebenmission",
     "strangers",
@@ -16441,7 +16494,7 @@
    "region": "Key Lento",
    "chapter": 1,
    "tips": [
-    "Alle Orte ergeben die Trophäe „Positive Mental Attitude“. Die Orte 2–10 je einmal als Jason und als Lucia (18 insgesamt)."
+    "Alle Orte ergeben die Trophäe „Positive Einstellung“. Die Orte 2–10 je einmal als Jason und als Lucia (18 insgesamt)."
    ],
    "tags": [
     "meditation",
@@ -17300,7 +17353,7 @@
    "title": "Kingfishers",
    "text": "Operationen: Fishing Shacks, Sunrise RV Park, Manatee Motel",
    "tips": [
-    "Mindestens eine Operation pro Gang ergibt die Trophäe „Pest Control“."
+    "Mindestens eine Operation pro Gang ergibt die Trophäe „Schädlingsbekämpfung“."
    ],
    "tags": [
     "gang",
@@ -17321,7 +17374,7 @@
    "cat": "neben",
    "group": "Gang-Operationen (39)",
    "title": "Kolts & Associates",
-   "text": "Operationen: Kingpin Bowling (Trophäe „Let’s Go Bowling“), June Warehouse, La Cascara Motel, Brooks Boatworks, Stash House",
+   "text": "Operationen: Kingpin Bowling (Trophäe „Lass uns bowlen gehen“), June Warehouse, La Cascara Motel, Brooks Boatworks, Stash House",
    "tags": [
     "gang",
     "operation",
@@ -17513,7 +17566,7 @@
    "group": "Überfälle",
    "title": "Große Tresore (8)",
    "chapter": 4,
-   "text": "Fleeca VCIA, Fleeca Tequesta, Lombank Downtown, Fleeca Downtown, Lombank Ocean Beach, Fleeca Ocean Beach, ein zweites Lombank Ocean Beach, Shorefront Ocean Beach. Beute 65.000–205.000 $. Einem Geldtransporter folgen, Yasmani verkauft Tipps für 10.000 $. Ein Tresorraub bringt 4 Sterne. Bei 5 Tresoren gibt es die Trophäe „Maximum Withdrawal“.",
+   "text": "Fleeca VCIA, Fleeca Tequesta, Lombank Downtown, Fleeca Downtown, Lombank Ocean Beach, Fleeca Ocean Beach, ein zweites Lombank Ocean Beach, Shorefront Ocean Beach. Beute 65.000–205.000 $. Einem Geldtransporter folgen, Yasmani verkauft Tipps für 10.000 $. Ein Tresorraub bringt 4 Sterne. Bei 5 Tresoren gibt es die Trophäe „Maximale Abhebung“.",
    "tags": [
     "raub",
     "bank",
@@ -18077,7 +18130,7 @@
    "sub": "24 Karten",
    "chapter": 1,
    "tips": [
-    "Ab Kap. 1 „Gone Fishing“. Drinnen liegen die Karten auf Tischen und an Wänden, draußen in gelben Telefonkästen oder Werkzeugkisten. Manche Türen lassen sich erst nach Kap. 3 „Yasmani’s Jewelry Jobs“ aufbrechen. Bronze, Silber und Gold zählen getrennt. Doppelte Karten verkaufst du im Pfandhaus für 20 bis über 1.000 $. 3 Sets ergeben die Trophäe „Don’t Touch My Deck“.",
+    "Ab Kap. 1 „Gone Fishing“. Drinnen liegen die Karten auf Tischen und an Wänden, draußen in gelben Telefonkästen oder Werkzeugkisten. Manche Türen lassen sich erst nach Kap. 3 „Yasmani’s Jewelry Jobs“ aufbrechen. Bronze, Silber und Gold zählen getrennt. Doppelte Karten verkaufst du im Pfandhaus für 20 bis über 1.000 $. 3 Sets ergeben die Trophäe „Finger weg von meinem Deck“.",
     "Das ganze Set schaltet den Filter-Cheat „Bubblegum“ frei."
    ],
    "tags": [
@@ -21406,7 +21459,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Vice Got a Price! (bleibt englisch)"
+   }
   },
   {
    "id": "tr2",
@@ -21428,7 +21484,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Just Like Paradise (bleibt englisch)"
+   }
   },
   {
    "id": "tr3",
@@ -21450,21 +21509,25 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Paradise Lost (bleibt englisch)"
+   }
   },
   {
    "id": "tr4",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 4,
-   "title": "T**s Ass Drug Money",
+   "title": "T****n, Ärsche & Drogengeld",
    "sub": "Bronze · Kapitel 2 beenden",
    "chapter": 2,
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "t**s ass drug money"
    ],
    "src": [
     {
@@ -21472,7 +21535,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "T**s Ass Drug Money"
+   }
   },
   {
    "id": "tr5",
@@ -21494,21 +21560,25 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Vice City, Baby! (bleibt englisch)"
+   }
   },
   {
    "id": "tr6",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 6,
-   "title": "Top Of The World, Ma",
+   "title": "Die Welt gehört uns, Ma",
    "sub": "Bronze · Kapitel 4 beenden",
    "chapter": 4,
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "top of the world, ma"
    ],
    "src": [
     {
@@ -21516,21 +21586,25 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Top Of The World, Ma"
+   }
   },
   {
    "id": "tr7",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 7,
-   "title": "You Gotta Know When to Get Off",
+   "title": "Du musst wissen, wann du abspringen musst",
    "sub": "Gold · Letzte Story-Mission",
    "chapter": 5,
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "gold"
+    "gold",
+    "you gotta know when to get off"
    ],
    "src": [
     {
@@ -21538,21 +21612,25 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "You Gotta Know When to Get Off"
+   }
   },
   {
    "id": "tr8",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 8,
-   "title": "Trust",
+   "title": "Volles Vertrauen",
    "sub": "Bronze · Story: Breakfast Run",
    "chapter": 2,
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "trust"
    ],
    "src": [
     {
@@ -21560,21 +21638,25 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Trust"
+   }
   },
   {
    "id": "tr9",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 9,
-   "title": "Break the Bank",
+   "title": "Sprenge die Bank",
    "sub": "Bronze · Story: The Cartel Heist",
    "chapter": 3,
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "break the bank"
    ],
    "src": [
     {
@@ -21582,21 +21664,25 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Break the Bank"
+   }
   },
   {
    "id": "tr10",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 10,
-   "title": "Family Matters",
+   "title": "Familienangelegenheiten",
    "sub": "Bronze · Story: Child’s Play",
    "chapter": 4,
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "family matters"
    ],
    "src": [
     {
@@ -21604,7 +21690,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Family Matters"
+   }
   },
   {
    "id": "tr11",
@@ -21626,7 +21715,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "DWNFALL (bleibt englisch)"
+   }
   },
   {
    "id": "tr12",
@@ -21648,21 +21740,25 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Hi-Jacked (bleibt englisch)"
+   }
   },
   {
    "id": "tr13",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 13,
-   "title": "Snow Storm",
+   "title": "Der Schneesturm",
    "sub": "Bronze · Story: Operation Salvage Glory",
    "chapter": 5,
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "snow storm"
    ],
    "src": [
     {
@@ -21670,7 +21766,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Snow Storm"
+   }
   },
   {
    "id": "tr14",
@@ -21691,7 +21790,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "A Long Road (bleibt englisch)"
+   }
   },
   {
    "id": "tr15",
@@ -21712,20 +21814,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Cunning Stunts (bleibt englisch)"
+   }
   },
   {
    "id": "tr16",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 16,
-   "title": "Master of None",
+   "title": "Von allem etwas",
    "sub": "Bronze · Alle 9 Aktivitätsarten ausprobieren",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "master of none"
    ],
    "src": [
     {
@@ -21733,20 +21839,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Master of None"
+   }
   },
   {
    "id": "tr17",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 17,
-   "title": "The Shootist",
+   "title": "Der Scharfschütze",
    "sub": "Silber · Alle Gold-Medaillen am Schießstand",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "silber"
+    "silber",
+    "the shootist"
    ],
    "src": [
     {
@@ -21754,7 +21864,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "The Shootist"
+   }
   },
   {
    "id": "tr18",
@@ -21775,20 +21888,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Top Fun (bleibt englisch)"
+   }
   },
   {
    "id": "tr19",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 19,
-   "title": "Earn Cash, Not Kudos",
+   "title": "Cash, nicht Kudos",
    "sub": "Bronze · 20 verschiedene Rennen gewinnen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "earn cash, not kudos"
    ],
    "src": [
     {
@@ -21796,20 +21913,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Earn Cash, Not Kudos"
+   }
   },
   {
    "id": "tr20",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 20,
-   "title": "Baited My Tackle",
+   "title": "Aalflüsterer",
    "sub": "Bronze · Cal beim Angeln schlagen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "baited my tackle"
    ],
    "src": [
     {
@@ -21817,20 +21938,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Baited My Tackle"
+   }
   },
   {
    "id": "tr21",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 21,
-   "title": "Stick Fiddler",
+   "title": "Joystickakrobat",
    "sub": "Bronze · Alle Level eines Arcade-Spiels",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "stick fiddler"
    ],
    "src": [
     {
@@ -21838,20 +21963,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Stick Fiddler"
+   }
   },
   {
    "id": "tr22",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 22,
-   "title": "Road to Rehabilitation",
+   "title": "Der Weg zur Besserung",
    "sub": "Bronze · Andys letzte Quest",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "road to rehabilitation"
    ],
    "src": [
     {
@@ -21859,20 +21988,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Road to Rehabilitation"
+   }
   },
   {
    "id": "tr23",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 23,
-   "title": "This Was No Boat Accident",
+   "title": "Das war kein Bootsunfall",
    "sub": "Bronze · Maritime Dispute",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "this was no boat accident"
    ],
    "src": [
     {
@@ -21880,20 +22013,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "This Was No Boat Accident"
+   }
   },
   {
    "id": "tr24",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 24,
-   "title": "The Lone Rider",
+   "title": "Der letzte Biker",
    "sub": "Bronze · Billys letzte Quest",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "the lone rider"
    ],
    "src": [
     {
@@ -21901,14 +22038,17 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "The Lone Rider"
+   }
   },
   {
    "id": "tr25",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 25,
-   "title": "Strangers & Freaks",
+   "title": "Fremde & Freaks",
    "sub": "Silber · 8 zählende Handlungsstränge",
    "tags": [
     "trophaee",
@@ -21922,20 +22062,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Fremde & Freaks (bleibt englisch)"
+   }
   },
   {
    "id": "tr26",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 26,
-   "title": "Supply & Demand",
+   "title": "Angebot & Nachfrage",
    "sub": "Bronze · Randys letzte Quest",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "supply & demand"
    ],
    "src": [
     {
@@ -21943,7 +22087,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Supply & Demand"
+   }
   },
   {
    "id": "tr27",
@@ -21964,20 +22111,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Spin On This! (bleibt englisch)"
+   }
   },
   {
    "id": "tr28",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 28,
-   "title": "Positive Mental Attitude",
+   "title": "Positive Einstellung",
    "sub": "Bronze · Alle Meditationsorte",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "positive mental attitude"
    ],
    "src": [
     {
@@ -21985,20 +22136,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Positive Mental Attitude"
+   }
   },
   {
    "id": "tr29",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 29,
-   "title": "Fair Game",
+   "title": "Freiwild",
    "sub": "Bronze · Ein einzigartiges Tier zu Bret bringen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "fair game"
    ],
    "src": [
     {
@@ -22006,20 +22161,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Fair Game"
+   }
   },
   {
    "id": "tr30",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 30,
-   "title": "Don’t Touch My Deck",
+   "title": "Finger weg von meinem Deck",
    "sub": "Silber · 3 Kartensets",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "silber"
+    "silber",
+    "don’t touch my deck"
    ],
    "src": [
     {
@@ -22027,20 +22186,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Don’t Touch My Deck"
+   }
   },
   {
    "id": "tr31",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 31,
-   "title": "You WAiNKer!",
+   "title": "Du WAiNKer!",
    "sub": "Silber · 100 WAiNK-Scans",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "silber"
+    "silber",
+    "you wainker!"
    ],
    "src": [
     {
@@ -22048,20 +22211,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "You WAiNKer!"
+   }
   },
   {
    "id": "tr32",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 32,
-   "title": "One Last Thing",
+   "title": "Noch eine Sache",
    "sub": "Bronze · 50 Herausforderungen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "one last thing"
    ],
    "src": [
     {
@@ -22069,7 +22236,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "One Last Thing"
+   }
   },
   {
    "id": "tr33",
@@ -22090,20 +22260,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Hot Together (bleibt englisch)"
+   }
   },
   {
    "id": "tr34",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 34,
-   "title": "Retail Therapy",
+   "title": "Frustshoppen",
    "sub": "Bronze · Mit Partner 3 Läden hintereinander ausrauben, ohne die Fahndung zu verlieren",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "retail therapy"
    ],
    "src": [
     {
@@ -22111,20 +22285,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Retail Therapy"
+   }
   },
   {
    "id": "tr35",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 35,
-   "title": "Whip It Good",
+   "title": "Von 0 auf 100",
    "sub": "Bronze · 100 Fahrzeuge entdecken",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "whip it good"
    ],
    "src": [
     {
@@ -22132,20 +22310,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Whip It Good"
+   }
   },
   {
    "id": "tr36",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 36,
-   "title": "Gunslinger",
+   "title": "Revolverheld",
    "sub": "Bronze · 5 Kills in einem einzigen Kampf-Fokus",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "gunslinger"
    ],
    "src": [
     {
@@ -22153,7 +22335,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Gunslinger"
+   }
   },
   {
    "id": "tr37",
@@ -22174,20 +22359,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Catch Me If You Can (bleibt englisch)"
+   }
   },
   {
    "id": "tr38",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 38,
-   "title": "Challenging Tank",
+   "title": "Panzer-Challenge",
    "sub": "Bronze · Panzer stehlen und damit Gegner beschießen (Mile Zero)",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "challenging tank"
    ],
    "src": [
     {
@@ -22195,20 +22384,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Challenging Tank"
+   }
   },
   {
    "id": "tr39",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 39,
-   "title": "Sneakthief",
+   "title": "Diebische Elster",
    "sub": "Bronze · Juwelier unentdeckt ausrauben",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "sneakthief"
    ],
    "src": [
     {
@@ -22216,20 +22409,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Sneakthief"
+   }
   },
   {
    "id": "tr40",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 40,
-   "title": "Maximum Withdrawal",
+   "title": "Maximale Abhebung",
    "sub": "Silber · 5 Tresore ausrauben und entkommen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "silber"
+    "silber",
+    "maximum withdrawal"
    ],
    "src": [
     {
@@ -22237,20 +22434,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Maximum Withdrawal"
+   }
   },
   {
    "id": "tr41",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 41,
-   "title": "A Classic Blitz Play",
+   "title": "Eine klassische Blitzaktion",
    "sub": "Bronze · Geldtransporter überfallen und entkommen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "a classic blitz play"
    ],
    "src": [
     {
@@ -22258,20 +22459,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "A Classic Blitz Play"
+   }
   },
   {
    "id": "tr42",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 42,
-   "title": "The Goodtime State",
+   "title": "Der Goodtime State",
    "sub": "Bronze · Den Nebel auf der ganzen Karte aufdecken",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "the goodtime state"
    ],
    "src": [
     {
@@ -22279,20 +22484,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "The Goodtime State"
+   }
   },
   {
    "id": "tr43",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 43,
-   "title": "Pest Control",
+   "title": "Schädlingsbekämpfung",
    "sub": "Bronze · Je eine Gang-Operation bei allen 9 Gangs",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "pest control"
    ],
    "src": [
     {
@@ -22300,20 +22509,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Pest Control"
+   }
   },
   {
    "id": "tr44",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 44,
-   "title": "In The Beginning…",
+   "title": "Am Anfang …",
    "sub": "Bronze · Cocktail in der Ocean View Rooftop Bar",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "in the beginning…"
    ],
    "src": [
     {
@@ -22321,7 +22534,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "In The Beginning…"
+   }
   },
   {
    "id": "tr45",
@@ -22342,20 +22558,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Capital Offense (bleibt englisch)"
+   }
   },
   {
    "id": "tr46",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 46,
-   "title": "Let’s Go Bowling",
+   "title": "Lass uns bowlen gehen",
    "sub": "Bronze · 3 Wertsachen in Kingpin Bowling, dann fliehen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "let’s go bowling"
    ],
    "src": [
     {
@@ -22363,20 +22583,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Let’s Go Bowling"
+   }
   },
   {
    "id": "tr47",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 47,
-   "title": "Personal Best",
+   "title": "Persönliche Bestleistung",
    "sub": "Bronze · Maximale Stärke mit beiden Figuren",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "personal best"
    ],
    "src": [
     {
@@ -22384,20 +22608,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Personal Best"
+   }
   },
   {
    "id": "tr48",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 48,
-   "title": "Actions Speak Louder",
+   "title": "Taten sagen mehr als Worte",
    "sub": "Bronze · 500 Aktionen im kriminellen Profil",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "actions speak louder"
    ],
    "src": [
     {
@@ -22405,20 +22633,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Actions Speak Louder"
+   }
   },
   {
    "id": "tr49",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 49,
-   "title": "Bad Luck, I Guess",
+   "title": "Weil’s dumm gelaufen ist",
    "sub": "Bronze · Als Lucia erneut den Prolog-Payday-Loan ausrauben und zu Fuß fliehen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "bad luck, i guess"
    ],
    "src": [
     {
@@ -22426,20 +22658,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Bad Luck, I Guess"
+   }
   },
   {
    "id": "tr50",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 50,
-   "title": "The Truth Is Out There",
+   "title": "Die Wahrheit ist da draußen",
    "sub": "Bronze · UFO-Easter-Egg",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "the truth is out there"
    ],
    "src": [
     {
@@ -22447,20 +22683,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "The Truth Is Out There"
+   }
   },
   {
    "id": "tr51",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 51,
-   "title": "Ten Pin",
+   "title": "Strike",
    "sub": "Bronze · In 60 Sekunden 10 Passanten vom Rad treten",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "ten pin"
    ],
    "src": [
     {
@@ -22468,20 +22708,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Ten Pin"
+   }
   },
   {
    "id": "tr52",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 52,
-   "title": "Dime on the Dollar",
+   "title": "Kleinvieh macht auch Mist",
    "sub": "Bronze · 250.000 $ markierte Scheine waschen",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "dime on the dollar"
    ],
    "src": [
     {
@@ -22489,20 +22733,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Dime on the Dollar"
+   }
   },
   {
    "id": "tr53",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 53,
-   "title": "Treat Yo Self",
+   "title": "Gönn dir",
    "sub": "Bronze · 100.000 $ in Läden ausgeben",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "treat yo self"
    ],
    "src": [
     {
@@ -22510,7 +22758,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "Treat Yo Self"
+   }
   },
   {
    "id": "tr54",
@@ -22531,20 +22782,24 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Name (dt. Version)": "Little Boxes (bleibt englisch)"
+   }
   },
   {
    "id": "tr55",
    "cat": "neben",
    "group": "Trophäen / Erfolge (55)",
    "num": 55,
-   "title": "On the Spot",
+   "title": "Kommt sofort, Bro",
    "sub": "Bronze · 10 Fahrzeuge in der Scooter-Bros-App registrieren",
    "tags": [
     "trophaee",
     "erfolg",
     "achievement",
-    "bronze"
+    "bronze",
+    "on the spot"
    ],
    "src": [
     {
@@ -22552,7 +22807,10 @@
      "url": "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
     }
    ],
-   "video": true
+   "video": true,
+   "facts": {
+    "Englischer Name": "On the Spot"
+   }
   },
   {
    "id": "re0",
@@ -22824,7 +23082,7 @@
    "id": "b_wc1",
    "cat": "besten",
    "group": "Waffen",
-   "title": "Beste Revolver: Scorpio Akulus",
+   "title": "Bester Revolver: Scorpio Akulus",
    "sub": "7,0 / 4,2 / 7,6 / 6,0",
    "text": "3.000 $ bei Iron & Oak oder Big Shots. Nur eine Quelle.",
    "status": "unbestaetigt",
@@ -22919,7 +23177,7 @@
    "id": "b_wc4",
    "cat": "besten",
    "group": "Waffen",
-   "title": "Beste Sturmgewehr / taktisches Gewehr: ADB FRA",
+   "title": "Bestes Sturmgewehr / taktisches Gewehr: ADB FRA",
    "sub": "5,8 / 5,0 / 5,3 / 6,9",
    "text": "2.900 $, mehr Schaden und Reichweite als die 5,56-Karabiner. Günstige Alternative: Duke 556 (1.450 $). Eine deutsche Seite nennt die Variante „Kolt & Associates 556“.",
    "status": "unbestaetigt",
@@ -22952,7 +23210,7 @@
    "id": "b_wc5",
    "cat": "besten",
    "group": "Waffen",
-   "title": "Beste Scharfschützengewehr: Fairview FF-SR",
+   "title": "Bestes Scharfschützengewehr: Fairview FF-SR",
    "sub": "8,0 / 9,0 / 2,4 / 7,8",
    "text": "Siehe „Beste Waffe insgesamt“. Mehr Schaden: FF-50 (8,5).",
    "check": false,
@@ -22986,7 +23244,7 @@
    "id": "b_wc6",
    "cat": "besten",
    "group": "Waffen",
-   "title": "Beste Werfer: Hauners H-AT oder Deever Tech GLR40",
+   "title": "Bester Werfer: Hauners H-AT oder Deever Tech GLR40",
    "sub": "9,6 bzw. 9,2 Schaden",
    "text": "Siehe „Stärkste Waffe“. Die Quellen sind uneinig, welcher besser ist.",
    "status": "unbestaetigt",
@@ -23023,7 +23281,7 @@
    "id": "b_wc7",
    "cat": "besten",
    "group": "Waffen",
-   "title": "Beste Nahkampf: Überlebensmesser",
+   "title": "Beste Nahkampfwaffe: Überlebensmesser",
    "sub": "Nahkampfwaffen haben keine Werte",
    "text": "315 $ bei Ammu-Nation. Den Schlagring gibt es zusätzlich in „Headliners“.",
    "check": false,
@@ -23241,7 +23499,7 @@
    "group": "Fahrzeuge",
    "title": "Bestes Fahrzeug – Supersportwagen (Handling): Dantes Pegassi Vitello",
    "sub": "Supersportwagen (Handling)",
-   "text": "Laut Red Bull der Supersportwagen mit dem besten Handling. Steht in Dantes Villa auf Starfish Island, du brauchst den Key Cloner (Schlüsselkloner).",
+   "text": "Laut Red Bull der Supersportwagen mit dem besten Handling. Steht in Dantes Villa auf Starfish Island, du brauchst den Schlüsselkloner (Schlüsselkloner).",
    "check": false,
    "pos": {
     "x": 85,
@@ -23391,7 +23649,7 @@
    "group": "Fahrzeuge",
    "title": "Bestes Fahrzeug – Boot: Shitzu Squalo",
    "sub": "Boot",
-   "text": "Laut Red Bull das beste Boot. Ohne Ultimate Edition stiehlst du es mit dem Key Cloner in den Häfen von Ocean Beach oder Washington Beach.",
+   "text": "Laut Red Bull das beste Boot. Ohne Ultimate Edition stiehlst du es mit dem Schlüsselkloner in den Häfen von Ocean Beach oder Washington Beach.",
    "check": false,
    "pos": {
     "x": 88,

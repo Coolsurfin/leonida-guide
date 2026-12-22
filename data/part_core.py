@@ -290,7 +290,7 @@ EQ = [
  ('Seesack (Duffel Bag)', 'Kapitel 1 „Lab Fees“', 'Für Beute bei Überfällen.', 1), ('Kopfhörer', 'In 15 Elektronikläden kaufbar', '', None),
  ('Brechstange', 'Kapitel 3 „Meet the Heders“', '', 3), ('Trennschleifer (Cut-Off Tool)', 'Kapitel 3 „Meet the Heders“', '', 3),
  ('Masken', 'Teils in Story-Überfällen, teils in manchen Ammu-Nations', '', None), ('Metalldetektor', 'Kapitel 1 „Island Dreams“ (von Kenton)', 'Funktioniert auch unter Wasser, z. B. für Wrack-Schätze.', 1),
- ('Slim Jim', 'Kapitel 2 „Moses“', 'Zum Öffnen älterer Autos.', 2), ('Snap Gun', 'Kapitel 3 „Yasmani’s Jewelry Jobs“', 'Öffnet Schlösser.', 3),
+ ('Slim Jim', 'Kapitel 2 „Moses“', 'Zum Öffnen älterer Autos.', 2), ('Pickpistole (Snap Gun)', 'Kapitel 3 „Yasmani’s Jewelry Jobs“', 'Öffnet Schlösser.', 3),
  ('Key Cloner', 'Kapitel 3 „Clonin’ Keys, Makin’ Gs“', 'Für Keyless-Luxusautos. Ist zugleich ein Handy-Plugin.', 3), ('Farbpatronen-Störsender (Dye Pack Jammer)', 'Kapitel 3 „Credit Check“', 'Für Banküberfälle.', 3),
 ]
 for i, (nm, how, extra, ch) in enumerate(EQ):

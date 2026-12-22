@@ -43,6 +43,28 @@ for name, w in WALK.items():
         e['status'] = w['status']; e['note'] = w.get('note', e.get('note'))
     elif w.get('steps'):
         e['status'] = None; e['note'] = 'Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.'
+# ---- Deutsche Bezeichnungen ----
+import part_de as DE
+NAMES = {**DE.TROPHIES, **DE.MISSIONS}
+def _tr(v):
+    if isinstance(v, str):
+        for en, de in DE.TERMS: v = v.replace(en, de)
+        for en, de in NAMES.items(): v = v.replace('„' + en + '“', '„' + de + '“')
+        return v
+    if isinstance(v, list): return [_tr(x) for x in v]
+    if isinstance(v, dict): return {k: _tr(x) for k, x in v.items()}
+    return v
+for e in C.E:
+    for k in ('title', 'sub', 'text', 'where', 'steps', 'tips', 'note', 'facts', 'group'):
+        if k in e: e[k] = _tr(e[k])
+    en = e['title']
+    if (e['cat'] == 'missionen' or e['id'].startswith('tr')) and en in NAMES:
+        e['title'] = NAMES[en]
+        e['facts'] = {'Englischer Name': en, **(e.get('facts') or {})}
+        e['tags'] = e['tags'] + [en.lower()]
+    elif e['id'].startswith('tr'):
+        e['facts'] = {'Name (dt. Version)': en + ' (bleibt englisch)'}
+for k, v in DE.SYN.items(): C.SYN[k] = C.SYN.get(k, []) + v
 VERSION = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 URL = sys.argv[2] if len(sys.argv) > 2 else ''
 ents = []
