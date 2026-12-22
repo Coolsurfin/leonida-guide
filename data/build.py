@@ -3,6 +3,45 @@ import json, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import part_core as C
 import part_hundred  # noqa: fügt Einträge hinzu
+try:
+    from part_walk import WALK, WALK_SRC, ORDER
+except ImportError:
+    WALK, WALK_SRC, ORDER = {}, [], {}
+# Missionen nach Reihenfolge laut Komplettloesung sortieren und neu nummerieren
+_ms = [e for e in C.E if e['cat'] == 'missionen']
+_rest = [e for e in C.E if e['cat'] != 'missionen']
+_new = []
+for ch in sorted({e['chapter'] for e in _ms}):
+    lst = [e for e in _ms if e['chapter'] == ch]
+    order = ORDER.get(ch, [])
+    lst.sort(key=lambda e: order.index(e['title']) if e['title'] in order else 999)
+    _new += lst
+for i, e in enumerate(_new, 1):
+    e['num'] = i
+    cnt = sum(1 for x in _new if x['chapter'] == e['chapter'])
+    k = [x for x in _new if x['chapter'] == e['chapter']].index(e) + 1
+    e['sub'] = f"Kapitel {e['chapter']} · Mission {k}/{cnt}"
+C.E[:] = _new + _rest
+_by_title = {e['title']: e for e in C.E if e['cat'] == 'missionen'}
+for name, w in WALK.items():
+    e = _by_title.get(name)
+    if not e:
+        print('WARNUNG: Mission nicht gefunden:', name); continue
+    facts = {}
+    for k, lab in (('char', 'Figur'), ('giver', 'Auftraggeber'), ('start', 'Startpunkt'), ('reward', 'Belohnung / Freischaltung')):
+        if w.get(k): facts[lab] = w[k]
+    if facts: e['facts'] = facts
+    if w.get('intro'): e['text'] = w['intro']
+    if w.get('steps'): e['steps'] = w['steps']
+    e['tips'] = (w.get('tips') or []) + (w.get('choices') or []) + e.get('tips', [])
+    if w.get('missable'): e['tips'].append('VERPASSBAR: ' + w['missable']); e['tags'] = e['tags'] + ['verpassbar']
+    if w.get('pos'): e['pos'] = C.pos(w['pos'])
+    e['tags'] = e['tags'] + w.get('tags', [])
+    e['src'] = (w.get('src') or []) + WALK_SRC + e['src']
+    if w.get('status'):
+        e['status'] = w['status']; e['note'] = w.get('note', e.get('note'))
+    elif w.get('steps'):
+        e['status'] = None; e['note'] = 'Lösungsweg in eigenen Worten zusammengefasst aus öffentlichen Guides (siehe Quellen). Details können je nach Spielweise abweichen.'
 VERSION = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 URL = sys.argv[2] if len(sys.argv) > 2 else ''
 ents = []
